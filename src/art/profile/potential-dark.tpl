@@ -1,7 +1,6 @@
 <g fill="#141518">
-<path d="M10 35C6 19 27 10 32 4Q39-.8 41 4L42 18Q51 34 34 43L39 49 26 55Q23 54 24 44 10 44 7 37Z M15 34Q15 29 18 30L21 36Q14 39 15 34ZM16 14Q17 3 24 4Z M20 53C10 62 39 54 46 44L42 43C57 36 60 45 39 57 19 68-1 65 20 53ZM45 40 49 32 52 34Z" fill-rule="evenodd"/><g transform="translate(53 23) rotate(20) scale(.86)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z"/>
-</g><g transform="translate(8 47) scale(.52)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z"/>
-</g>
+<defs><g id="star" transform="translate(-21.5 -20)">{{star}}</g></defs>
+<path d="M10 35C6.5 20.5 26.5 10 32 4Q39-.8 41 5L42 18Q51 34 34 43L39 49 23.15 56.35 22.55 44Q11.5 44.65 6.8 37.55Z M15 34Q15 28 18.2 30L20.55 35.7Q14.6 38 15 34Z M16 14Q17 3 24 4Z M18.8 52.5C8.5 61.15 37.5 56.6 46 44L42 43C57 36 60 45 39 57C19 68 0 64 18.8 52.5Z M45 40 49 32 52 34Z" fill-rule="evenodd"/>
+<use href="#star" transform="translate(52.4 23.35) rotate(22) scale(.37)" stroke-width="6.45"/>
+<use href="#star" transform="translate(8 47) rotate(-14) scale(.26)" stroke-width="9"/>
 </g>

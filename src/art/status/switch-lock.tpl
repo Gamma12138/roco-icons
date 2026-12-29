@@ -1,3 +1,11 @@
-<circle cx="22" cy="22" r="21.4" fill="#9f4ecd"/><g transform="translate(22 22)" fill="#f5dbff" color="#f5dbff">
-<path d="M-15 8-9 5M-7 4-1 1M2-1 8-4M10-5 15-8M-11 2-3-2M0-4 8-8M-6 11 1 7M5 5 12 1" fill="none" stroke="#f5dbff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
+<g transform="translate(0 0)">
+  <g fill="#a16de1">{{status/base}}</g>
+  <g fill="#f9dfff">
+    <g transform="translate(22 22) rotate(-27)" stroke="#f9dfff" stroke-width="2.35" stroke-linecap="round" fill="none">
+      <path d="M-4.3-3.5H-11a3.5 3.5 0 1 0 0 7H-4a3.5 3.5 0 0 0 3.5-3.5"/>
+      <path d="M4.3 3.5H11a3.5 3.5 0 1 0 0-7H4A3.5 3.5 0 0 0 .5 0"/>
+      <path d="M-4.25 0H4.25" stroke="#8851bd" stroke-width="3.95"/>
+      <path d="M-4.25 0H4.25"/>
+    </g>
+  </g>
+</g>

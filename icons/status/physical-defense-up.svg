@@ -1,9 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="44" height="45" viewBox="0 0 44 45">
-  <circle cx="22" cy="22" r="21.4" fill="#79e4bb"/><g transform="translate(22 22)" fill="#19845f" color="#19845f">
-<path d="M-14-9 0-14 14-9V0Q12 11 0 15-12 10-14 0Z"/><g fill="#79e4bb">
-<g transform="scale(.62)">
-<path d="M-14 11-10 7-6 8-6 5-12 1-11-3-5 0 1-12Q5-14 13-10 17-1 10 2L1 5 4 10 1 12-3 8-10 15Z"/>
+  <g transform="translate(0 0.5)">
+  <g fill="#6ce2a9"><defs>
+  <radialGradient id="status-physical-defense-up-shadow">
+    <stop offset=".74" stop-opacity=".48"/><stop offset=".83" stop-opacity=".28"/><stop offset=".92" stop-opacity=".103"/><stop offset="1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="status-physical-defense-up-edge">
+    <stop offset=".81" stop-color="#fff" stop-opacity="0"/><stop offset=".92" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".29"/>
+  </radialGradient>
+</defs>
+<circle cx="22" cy="22" r="22" fill="url(#status-physical-defense-up-shadow)"/>
+<circle cx="22" cy="22" r="18.05"/>
+<circle cx="22" cy="22" r="18.05" fill="url(#status-physical-defense-up-edge)"/></g>
+  <g fill="#1d866b">
+    <path d="M22 9.2C24.7 11.9 29 12.9 32.9 12.9Q33.65 12.9 33.75 13.85C35.15 24.4 32.1 31.15 22.65 35.95Q22 36.25 21.35 35.95C11.9 31.15 8.85 24.4 10.25 13.85Q10.35 12.9 11.1 12.9C15 12.9 19.3 11.9 22 9.2Z"/>
+    <g fill="#95ffd7" transform="translate(20.6 23.65) rotate(45) scale(.77 .82)"><path d="M0-16Q.57-16 1.08-15.53L4.18-12.3Q5.32-11.05 5.1-9.65L3.05 2.1H-3.05L-5.1-9.65Q-5.32-11.05-4.18-12.3L-1.08-15.53Q-.57-16 0-16Z"/>
+<path d="M-7.2 1.35Q-4.1.27 0 .65 4.1.27 7.2 1.35L6.85 4.2 4.75 4.5 4.15 3.45H1.23V7.75A2.17 2.17 0 1 1-1.23 7.75V3.45H-4.15L-4.75 4.5-6.85 4.2Z"/></g>
+  </g>
 </g>
-</g>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
 </svg>

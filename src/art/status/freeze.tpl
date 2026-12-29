@@ -1,3 +1,10 @@
-<circle cx="22" cy="22" r="21.4" fill="#ff6b55"/><g transform="translate(22 22)" fill="#fff4ef" color="#fff4ef">
-<path d="M0-14V14M-4-11 0-6 4-11M-4 11 0 6 4 11 M-13-7 13 7 M-7-9-5-3-12-2 M12 2 5 3 7 9 M-13 7 13-7M-7 9-5 3-12 2M12-2 5-3 7-9" fill="none" stroke="#fff4ef" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="4"/>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
+<g transform="translate(0 0)">
+  <g fill="#ff715c">{{status/base}}</g>
+  <g fill="#fff4f4">
+    <defs><path id="branch" d="M22 22V9.1M17.85 11.5 22 15.55 26.15 11.5"/></defs>
+    <g stroke="#fff4f4" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#branch"/><use href="#branch" transform="rotate(60 22 22)"/><use href="#branch" transform="rotate(120 22 22)"/>
+      <use href="#branch" transform="rotate(180 22 22)"/><use href="#branch" transform="rotate(240 22 22)"/><use href="#branch" transform="rotate(300 22 22)"/>
+    </g><circle cx="22" cy="22" r="3.7"/>
+  </g>
+</g>

@@ -1,5 +1,2 @@
-<circle cx="24" cy="24.5" r="23.5" fill="#645f59"/><g color="#f5efe0" fill="#f5efe0">
-<g transform="translate(1 0) scale(.74)">
-{{art/stats/magic-attack}}
-</g>
-</g>
+<circle cx="24" cy="24.5" r="23.35" fill="#62605e"/>
+<g color="#f4eee1" transform="matrix(.75 0 0 .75 -.6 1)">{{art/stats/magic-attack}}</g>

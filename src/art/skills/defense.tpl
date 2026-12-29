@@ -1,5 +1,2 @@
-<circle cx="24" cy="24.5" r="23.5" fill="#645f59"/><g color="#f5efe0" fill="#f5efe0">
-<g transform="translate(-4 -4) scale(.88)">
-{{art/stats/physical-defense}}
-</g>
-</g>
+<circle cx="24" cy="24.5" r="23.35" fill="#62605e"/>
+<g color="#f4eee1" transform="matrix(.745 0 0 .735 .55 .95)">{{art/stats/physical-defense}}</g>

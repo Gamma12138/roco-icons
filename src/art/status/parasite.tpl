@@ -1,3 +1,6 @@
-<circle cx="22" cy="22" r="21.4" fill="#ff6b55"/><g transform="translate(22 22)" fill="#fff4ef" color="#fff4ef">
-<path d="M2-1Q-12 2-13-13 4-13 2-3L-7-8Z M5 3Q2-6 15-5 14 7 5 6L10 0Z M1 4 3 10Q19 16-6 16L1 10Z"/>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
+<g transform="translate(0.5 0.5)">
+  <g fill="#ff725f">{{status/base}}</g>
+  <g fill="#fff4f4">
+    <path d="M21.25 26C12.2 29.3 10.3 18.55 10.55 10.75Q26.65 11.7 24.15 21.1L16.8 17.6Q20.9 21.9 21.25 26Z M24.65 23.75Q23.45 17.2 34.7 17.45Q33.65 27.2 26.1 26.95L30.95 21.55Z M24.45 24.45Q23.8 30.65 26.5 31.15Q31.75 33.05 28 35.1H17.2Q16.65 32.4 22.3 31.15Q23.55 30.25 24.45 24.45Z"/>
+  </g>
+</g>

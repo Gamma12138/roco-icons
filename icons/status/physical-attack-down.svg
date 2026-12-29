@@ -1,5 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 45 45">
-  <circle cx="22" cy="22" r="21.4" fill="#ff6b55"/><g transform="translate(22 22)" fill="#fff4ef" color="#fff4ef">
-<path d="M-14 11-10 7-6 8-6 5-12 1-11-3-5 0 1-12Q5-14 13-10 17-1 10 2L1 5 4 10 1 12-3 8-10 15Z"/>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
+  <g transform="translate(0.5 0.5)">
+  <g fill="#ff6d58"><defs>
+  <radialGradient id="status-physical-attack-down-shadow">
+    <stop offset=".74" stop-opacity=".48"/><stop offset=".83" stop-opacity=".28"/><stop offset=".92" stop-opacity=".103"/><stop offset="1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="status-physical-attack-down-edge">
+    <stop offset=".81" stop-color="#fff" stop-opacity="0"/><stop offset=".92" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".29"/>
+  </radialGradient>
+</defs>
+<circle cx="22" cy="22" r="22" fill="url(#status-physical-attack-down-shadow)"/>
+<circle cx="22" cy="22" r="18.05"/>
+<circle cx="22" cy="22" r="18.05" fill="url(#status-physical-attack-down-edge)"/></g>
+  <g fill="#fff4f4">
+    <g transform="translate(19.8 24.7) rotate(45) scale(1.25 1.17)"><path d="M0-16Q.57-16 1.08-15.53L4.18-12.3Q5.32-11.05 5.1-9.65L3.05 2.1H-3.05L-5.1-9.65Q-5.32-11.05-4.18-12.3L-1.08-15.53Q-.57-16 0-16Z"/>
+<path d="M-7.2 1.35Q-4.1.27 0 .65 4.1.27 7.2 1.35L6.85 4.2 4.75 4.5 4.15 3.45H1.23V7.75A2.17 2.17 0 1 1-1.23 7.75V3.45H-4.15L-4.75 4.5-6.85 4.2Z"/></g>
+  </g>
+</g>
 </svg>

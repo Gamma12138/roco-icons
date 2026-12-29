@@ -1,3 +1,6 @@
-<circle cx="22" cy="22" r="21.4" fill="#ff6b55"/><g transform="translate(22 22)" fill="#fff4ef" color="#fff4ef">
-<path d="M-14 11-10 7-6 8-6 5-12 1-11-3-5 0 1-12Q5-14 13-10 17-1 10 2L1 5 4 10 1 12-3 8-10 15Z"/>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
+<g transform="translate(0.5 0.5)">
+  <g fill="#ff6d58">{{status/base}}</g>
+  <g fill="#fff4f4">
+    <g transform="translate(19.8 24.7) rotate(45) scale(1.25 1.17)">{{status/sword}}</g>
+  </g>
+</g>

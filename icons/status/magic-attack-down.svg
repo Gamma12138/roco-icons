@@ -1,5 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="44" height="45" viewBox="0 0 44 45">
-  <circle cx="22" cy="22" r="21.4" fill="#ff6b55"/><g transform="translate(22 22)" fill="#fff4ef" color="#fff4ef">
-<circle cx="8" cy="-7" r="7.6"/><path d="M-13 10-10 8-6 9-6 13-12 15Z M-10-10Q-4-12-3-7C-3 1 1 2 6 2Q11 3 11 9L2 5-5 9-7 6-3 3Z"/>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
+  <g transform="translate(0 0.5)">
+  <g fill="#ff6d58"><defs>
+  <radialGradient id="status-magic-attack-down-shadow">
+    <stop offset=".74" stop-opacity=".48"/><stop offset=".83" stop-opacity=".28"/><stop offset=".92" stop-opacity=".103"/><stop offset="1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="status-magic-attack-down-edge">
+    <stop offset=".81" stop-color="#fff" stop-opacity="0"/><stop offset=".92" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".29"/>
+  </radialGradient>
+</defs>
+<circle cx="22" cy="22" r="22" fill="url(#status-magic-attack-down-shadow)"/>
+<circle cx="22" cy="22" r="18.05"/>
+<circle cx="22" cy="22" r="18.05" fill="url(#status-magic-attack-down-edge)"/></g>
+  <g fill="#fff4f4">
+    <g transform="translate(21.3 23.1) rotate(45) scale(1.12)"><circle cy="-9" r="5.8"/>
+<path d="M-9.5-2.55Q-7.6-4.6-5.5-4.35Q0 1.05 5.5-4.35Q7.6-4.6 9.5-2.55L9.3-.15Q6.8-.8 5.2.1L1.25 2.45V7H-1.25V2.45L-5.2.1Q-6.8-.8-9.3-.15Z"/>
+<circle cy="10.8" r="2.35"/></g>
+  </g>
+</g>
 </svg>

@@ -1,9 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="44" height="45" viewBox="0 0 44 45">
-  <circle cx="22" cy="22" r="21.4" fill="#79e4bb"/><g transform="translate(22 22)" fill="#19845f" color="#19845f">
-<path d="M-14-9 0-14 14-9V0Q12 11 0 15-12 10-14 0Z"/><g transform="rotate(44)" fill="#79e4bb">
-<g transform="translate(0 -3) scale(.66) rotate(-44)">
-<circle cx="8" cy="-7" r="7.6"/><path d="M-13 10-10 8-6 9-6 13-12 15Z M-10-10Q-4-12-3-7C-3 1 1 2 6 2Q11 3 11 9L2 5-5 9-7 6-3 3Z"/>
+  <g transform="translate(0 0.5)">
+  <g fill="#6ce2a9"><defs>
+  <radialGradient id="status-magic-defense-up-shadow">
+    <stop offset=".74" stop-opacity=".48"/><stop offset=".83" stop-opacity=".28"/><stop offset=".92" stop-opacity=".103"/><stop offset="1" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="status-magic-defense-up-edge">
+    <stop offset=".81" stop-color="#fff" stop-opacity="0"/><stop offset=".92" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".29"/>
+  </radialGradient>
+</defs>
+<circle cx="22" cy="22" r="22" fill="url(#status-magic-defense-up-shadow)"/>
+<circle cx="22" cy="22" r="18.05"/>
+<circle cx="22" cy="22" r="18.05" fill="url(#status-magic-defense-up-edge)"/></g>
+  <g fill="#1d866b">
+    <path d="M22 9.2C24.7 11.9 29 12.9 32.9 12.9Q33.65 12.9 33.75 13.85C35.15 24.4 32.1 31.15 22.65 35.95Q22 36.25 21.35 35.95C11.9 31.15 8.85 24.4 10.25 13.85Q10.35 12.9 11.1 12.9C15 12.9 19.3 11.9 22 9.2Z"/>
+    <g fill="#95ffd7" transform="translate(22.9 22.4) rotate(45) scale(.72)"><circle cy="-9" r="5.8"/>
+<path d="M-9.5-2.55Q-7.6-4.6-5.5-4.35Q0 1.05 5.5-4.35Q7.6-4.6 9.5-2.55L9.3-.15Q6.8-.8 5.2.1L1.25 2.45V7H-1.25V2.45L-5.2.1Q-6.8-.8-9.3-.15Z"/>
+<circle cy="10.8" r="2.35"/></g>
+  </g>
 </g>
-</g>
-</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>
 </svg>

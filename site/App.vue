@@ -25,7 +25,7 @@ const sections = [
   ]],
   ['战斗',[
     ['symbols','属性符号',Orbit],['enhance','属性强化',Zap],['resist','属性抗性',Shield],
-    ['energy','势能',WandSparkles],['battle','战斗属性',Sword],['skills','技能分类',Layers],
+    ['energy','发光属性',WandSparkles],['battle','战斗属性',Sword],['skills','技能分类',Layers],
     ['commands','战斗指令',Compass],['weather','天气与场地',CloudSun],['status','战斗状态',SwatchBook]
   ]]
 ] as const

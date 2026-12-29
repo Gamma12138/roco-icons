@@ -1,17 +1,15 @@
-<g color="#c6c3b7" fill="#c6c3b7">
-<g transform="translate(34 32) rotate(-10) scale(1.51)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z"/>
-</g><circle cx="34" cy="32" r="25.7" fill="none"/><circle cx="34" cy="32" r="25.8" stroke="currentColor" stroke-width="8" fill="none"/><g transform="translate(59 40) scale(.9)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z"/>
-</g><g transform="translate(12 16) scale(.7)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z"/>
-</g><g transform="translate(11 44) scale(.69)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z"/>
+<g color="#c6c3b7" stroke="#192338" stroke-width="1.8" paint-order="stroke">
+<defs><g id="star" transform="translate(-21.5 -20)">{{star}}</g></defs>
+<g fill="currentColor">
+  <circle cx="34" cy="32.5" r="26.2" fill="none" stroke="currentColor" stroke-width="8.15"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.1" stroke="#182130">
+    <path d="M23 9Q29 6.15 34 6.15 M39.8 6.95Q55.3 10.5 59.4 24.8 M8.45 26.65Q7 31 8.35 37.35 M17.85 53.1Q24.75 58.4 32.55 58.7 M38.65 58.3Q49 56.35 54.85 48.7"/>
+  </g>
+  <use href="#star" transform="translate(34 32.25) rotate(-10) scale(.81)" stroke="#182130" stroke-width="4.7" stroke-linejoin="round"/>
+  <g stroke="#182130" stroke-linejoin="round" stroke-width="6.2">
+    <use href="#star" transform="translate(12.2 16.5) rotate(10) scale(.355)"/>
+    <use href="#star" transform="translate(9.8 44.6) rotate(-12) scale(.365)"/>
+    <use href="#star" transform="translate(59.3 40.4) rotate(13) scale(.37)"/>
+  </g>
 </g>
-</g><path d="M20 10Q30 4 38 6M43 8Q56 13 59 25M6 37Q5 28 8 24M18 52Q24 58 33 58M38 58Q48 56 52 51" fill="none" stroke="#182130" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(59 40) scale(.63)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z" fill="#c6c3b7" stroke="#1c2738" stroke-width="2"/>
-</g><g transform="translate(11 17) scale(.62)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z" fill="#c6c3b7" stroke="#1c2738" stroke-width="2"/>
-</g><g transform="translate(10 44) scale(.64)">
-<path d="M0-9Q1-9 3-4L8-3Q10-2 6 2L5 3Q7 11 2 8L0 7-4 9Q-7 9-5 3L-9-1Q-10-4-3-4L-1-8Q-.6-9 0-9Z" fill="#c6c3b7" stroke="#1c2738" stroke-width="2"/>
 </g>
