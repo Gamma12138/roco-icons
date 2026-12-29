@@ -132,12 +132,16 @@ npm run site:dev
 
 ### 静态部署
 
+预览站通过 [Deploy GitHub Pages](.github/workflows/deploy-pages.yml) 自动发布到 [GitHub Pages](https://gamma12138.github.io/roco-icons/)。推送到 `main` 或手动触发工作流后，Actions 会安装依赖、运行测试、构建预览站，并将 `site-dist/` 上传到 Pages
+
+本地可以构建并预览
+
 ```sh
 npm run site:build
 npm run site:preview
 ```
 
-将 `site-dist/` 内的全部文件部署到静态服务器，保留 `assets/` 和 `icons/` 的目录结构。站点使用相对资源路径，支持域名根目录和子目录部署
+将 `site-dist/` 内的全部文件部署到其他静态服务器时，保留 `assets/` 和 `icons/` 的目录结构。站点使用相对资源路径，支持域名根目录和子目录部署
 
 ## 素材说明
 

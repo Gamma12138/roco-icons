@@ -21,6 +21,7 @@
 | Vue 组件和类型 | `src/vue/`、`tools/vue.mjs` | `dist/vue/` 由安装或构建生成，禁止手改和提交 |
 | 预览站 | `site/App.vue`、`site/style.css`、`site/vite.config.ts` | 新分类同步更新 `sections` 和 `order`，构建产物为 `site-dist/` |
 | 自动验证 | `tests/verify.mjs`、`tests/imports.ts` | 接口和构建规则变更应同步覆盖运行时与类型测试 |
+| GitHub Pages 部署 | `.github/workflows/deploy-pages.yml` | 推送到 `main` 或手动触发，运行测试并发布 `site-dist/`。Pages 使用 GitHub Actions 发布，构建产物不入库 |
 
 ## 绘制与复用
 
