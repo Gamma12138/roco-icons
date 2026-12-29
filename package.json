@@ -2,9 +2,11 @@
   "name": "roco-icons",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "sideEffects": false,
   "files": [
+    "NOTICE.md",
     "icons",
     "catalog.json",
     "dist/vue"
