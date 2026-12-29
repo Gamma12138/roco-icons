@@ -1,9 +1,9 @@
 # roco-icons
 
-[![SVG 350](https://img.shields.io/badge/SVG-350-4c1?style=flat)](icons/)
-[![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat)](package.json)
-[![TypeScript 5.9.3](https://img.shields.io/badge/TypeScript-5.9.3-3178c6?style=flat)](tsconfig.json)
-[![Vite 7.3.8](https://img.shields.io/badge/Vite-7.3.8-646cff?style=flat)](site/vite.config.ts)
+[![SVG 350](https://img.shields.io/badge/SVG-350-4c1?style=flat&logo=svg&logoColor=white)](icons/)
+[![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
+[![TypeScript 5.9.3](https://img.shields.io/badge/TypeScript-5.9.3-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
+[![Vite 7.3.8](https://img.shields.io/badge/Vite-7.3.8-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
 《洛克王国：世界》非官方图标库，收录 22 类、350 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue 3 中按需导入或按名称加载
 
