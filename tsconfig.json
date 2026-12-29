@@ -12,6 +12,9 @@
     "resolveJsonModule": true,
     "skipLibCheck": false
   },
+  "contentMappers": [
+    { "package": "@vue/content-mapper", "extensions": [".vue"] }
+  ],
   "include": [
     "site/*.ts",
     "site/*.vue",

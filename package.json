@@ -30,7 +30,7 @@
     "site:build": "vite build site --base ./ --outDir ../site-dist --emptyOutDir",
     "site:preview": "vite preview site --outDir ../site-dist",
     "verify": "node tools/generate.mjs --check && node tests/verify.mjs",
-    "test": "npm run verify && vue-tsc --noEmit"
+    "test": "npm run verify && tsc --noEmit --runExternalCode"
   },
   "peerDependencies": {
     "vue": "^3.5.0"
@@ -39,10 +39,10 @@
     "@lucide/vue": "^1.96.0",
     "@types/node": "^24.19.5",
     "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/content-mapper": "4.0.0-alpha.20",
     "pinyin-pro": "^3.29.5",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "vite": "^7.2.0",
-    "vue": "^3.5.0",
-    "vue-tsc": "^3.4.5"
+    "vue": "^3.5.0"
   }
 }

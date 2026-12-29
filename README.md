@@ -2,14 +2,14 @@
 
 [![SVG 350](https://img.shields.io/badge/SVG-350-4c1?style=flat&logo=svg&logoColor=white)](icons/)
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
-[![TypeScript 5.9.3](https://img.shields.io/badge/TypeScript-5.9.3-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
+[![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
 [![Vite 7.3.8](https://img.shields.io/badge/Vite-7.3.8-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
 《洛克王国：世界》非官方图标库，收录 22 类、350 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue 3 中按需导入或按名称加载
 
-| 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 神兽血脉标签 |
+| 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 首领血脉标签 |
 | :---: | :---: | :---: | :---: | :---: |
-| ![草系](icons/types/grass.svg) | ![草系血脉](icons/bloodlines/grass.svg) | ![普通咕噜球](icons/guluqiu/normal.svg) | ![炫彩](icons/marks/chroma.svg) | ![神兽血脉标签](icons/bloodline-labels/shenshou.svg) |
+| ![草系](icons/types/grass.svg) | ![草系血脉](icons/bloodlines/grass.svg) | ![普通咕噜球](icons/guluqiu/normal.svg) | ![炫彩](icons/marks/chroma.svg) | ![首领血脉标签](icons/bloodline-labels/leader.svg) |
 
 [浏览 SVG](icons/) · [查看图标索引](catalog.json) · [启动预览站](#启动预览站)
 
@@ -108,7 +108,7 @@ const selected = ref<IconName>('types/grass')
 | 草系血脉 | `bloodlines/grass` | `BloodlineGrass` | [grass.svg](icons/bloodlines/grass.svg) |
 | 六维速度 | `stats/speed` | `StatSpeed` | [speed.svg](icons/stats/speed.svg) |
 | 搭档速度 | `partners/speed` | `PartnerSpeed` | [speed.svg](icons/partners/speed.svg) |
-| 神兽血脉标签 | `bloodline-labels/shenshou` | `BloodlineLabelShenshou` | [shenshou.svg](icons/bloodline-labels/shenshou.svg) |
+| 首领血脉标签 | `bloodline-labels/leader` | `BloodlineLabelLeader` | [leader.svg](icons/bloodline-labels/leader.svg) |
 
 在 Vite 项目里也可以直接导入索引和 SVG 地址
 
