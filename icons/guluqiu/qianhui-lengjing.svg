@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <path id="guluqiu-qianhui-lengjing-petal" fill="#a5fbca" d="M-9-20-3-27Q0-30 3-27L9-20 0-13Z"/>
+  </defs>
+  <ellipse cx="31.5" cy="32" rx="31.5" ry="32" fill="#75932a"/>
+  <g transform="translate(31.5 32.35)">
+    <use xlink:href="#guluqiu-qianhui-lengjing-petal"/>
+    <use xlink:href="#guluqiu-qianhui-lengjing-petal" transform="rotate(90)"/>
+    <use xlink:href="#guluqiu-qianhui-lengjing-petal" transform="rotate(180)"/>
+    <use xlink:href="#guluqiu-qianhui-lengjing-petal" transform="rotate(270)"/>
+    <path fill="#ffddee" d="M0-16.5C-11-31-31-11-16.5 0-31 11-11 31 0 16.5 11 31 31 11 16.5 0 31-11 11-31 0-16.5Z"/>
+    <path fill="#a2bc31" d="M0-10.5C-5.65-21.4-12-18.2-12.55-12.55-18.2-12-21.4-5.65-10.5 0
+      -21.4 5.65-18.2 12-12.55 12.55-12 18.2-5.65 21.4 0 10.5
+      5.65 21.4 12 18.2 12.55 12.55 18.2 12 21.4 5.65 10.5 0
+      21.4-5.65 18.2-12 12.55-12.55 12-18.2 5.65-21.4 0-10.5Z"/>
+    <path fill="#e5736d" d="M0-8.35 6.9-3.8V3.8L0 8.35-6.9 3.8V-3.8Z"/>
+  </g>
+  <g fill="#fc879b">
+    <path d="M5.5 7.2C7.85 1.15 13.6 4.6 15.05 13.45Q15.65 16.45 12.4 16C3.6 15.2-.2 9.7 5.5 7.2Z
+      M57.5 7.2C55.15 1.15 49.4 4.6 47.95 13.45Q47.35 16.45 50.6 16C59.4 15.2 63.2 9.7 57.5 7.2Z
+      M6.45 57.4C.4 55.05 3.85 49.3 12.7 47.85Q15.7 47.25 15.25 50.5C14.45 59.3 8.95 63.1 6.45 57.4Z
+      M56.55 57.4C62.6 55.05 59.15 49.3 50.3 47.85Q47.3 47.25 47.75 50.5C48.55 59.3 54.05 63.1 56.55 57.4Z"/>
+  </g>
+</svg>

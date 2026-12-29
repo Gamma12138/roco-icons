@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="guluqiu-kuanghuan-lengjing-enamel" x2="0" y2="1">
+      <stop stop-color="#c52d3a"/>
+      <stop offset=".56" stop-color="#ce3139"/>
+      <stop offset="1" stop-color="#b82439"/>
+    </linearGradient>
+    <linearGradient id="guluqiu-kuanghuan-lengjing-gold" x1="0" y1=".5" x2="1" y2=".5">
+      <stop stop-color="#e5ae55"/>
+      <stop offset=".4" stop-color="#e7b55a"/>
+      <stop offset=".7" stop-color="#f3bd62"/>
+      <stop offset="1" stop-color="#e6b25c"/>
+    </linearGradient>
+    <g id="guluqiu-kuanghuan-lengjing-side">
+      <path fill="#503d3d" d="M10.1 18A26.5 26.5 0 0 1 20.75 8L25.2 12.4 13.3 24.6Z
+        M3.15 40.9Q2.25 34 4.5 27.2L9.25 31.5 7.55 42.5Z
+        M13.7 53.15Q18.75 58.45 24.7 61.1L27.95 57.7 28.55 50.1 18.8 51.35Z"/>
+      <path fill="#543838" d="M29.2 14.1 27.4 22.1 20.25 29.8 21.6 36.1 24.1 39.3 24.1 42.6
+        23.1 45.5 25.8 50.4 15 51.2 9.45 38.4 12.5 26.35 22 17Z"/>
+      <path fill="#c73838" d="M11.1 35.8 17.5 27.05 17.5 30.75 11.4 37.6Z
+        M11.45 38.3 19.4 45.9 15.95 49 11.45 44.4Z
+        M22 45.05 24.25 42.6 27.85 46.4 24.8 49.3Z"/>
+      <path fill="url(#guluqiu-kuanghuan-lengjing-gold)" d="M4.6 16.05Q1.95 19.7 1 24.8L7.05 30.7
+        Q5.9 34.9 6.1 39.75L1.95 42.15Q2.1 45.4 5.65 48.85L7.65 45.95
+        C14.85 55.95 21.05 55.35 29.4 51.05L29 47.8
+        C22.4 52.1 16.55 50.25 13.65 44.5
+        C8.5 34.45 15.2 21.85 28.67 16.45L28.98 15.4 29.15 13.65 25.7 12.9
+        Q14.6 17 9.45 27.2Z"/>
+      <path fill="#e8ba5c" d="M23.9 42.4 28.15 41.3 31.75 46.8 30 51.8 23.45 50.6 26.55 45.15Z"/>
+    </g>
+  </defs>
+  <ellipse cx="32.45" cy="31.55" rx="31.55" ry="31.45" fill="url(#guluqiu-kuanghuan-lengjing-enamel)"/>
+  <use xlink:href="#guluqiu-kuanghuan-lengjing-side"/>
+  <use xlink:href="#guluqiu-kuanghuan-lengjing-side" transform="translate(65 0) scale(-1 1)"/>
+  <path fill="#e6b25c" d="M23.3 11.05 28.6 7.3 31.3 3.2Q32.5 2.45 33.7 3.2
+    L36.4 7.3 41.7 11.05 39.7 14.85 36.4 14.85 33.5 19.4H31.5L28.6 14.85H25.3Z
+    M28.35 43.45 32.5 44.6 36.65 43.45 35.45 55.55 41.4 60.8 38.3 62.95H26.7L23.6 60.8 29.55 55.55Z"/>
+  <path fill="#e0f3fe" d="M32.5 20.65 22.1 29.85
+    C17.25 34.35 20.1 43.45 29.95 40.6L31.5 45.75H33.5L35.05 40.6
+    C44.9 43.45 47.75 34.35 42.9 29.85Z"/>
+</svg>

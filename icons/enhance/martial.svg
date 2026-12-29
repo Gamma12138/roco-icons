@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="45" viewBox="0 0 48 45" color="#fff" fill="currentColor">
+  <defs><mask id="enhance-martial-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="54" height="48"><rect width="54" height="48" fill="white"/><g transform="translate(39.5 33.5)">
+<path d="M-11 2Q-7-6 0-9L12-4V15H-7L-6 4Z" fill="black"/>
+</g></mask></defs>
+<g mask="url(#enhance-martial-gap)">
+<g transform="translate(18.7 22.1) scale(1.06) translate(-27.97 -28.13)">
+<path  d="M17.9 39.75Q8.1 29.6 13.85 20.55L16.9 29.7C14.6 13.45 18.6 6.5 29.5 8.15 43.4 9.25 48.5 13.5 40.25 39.75Z M29.6 15.3 32.5 20.2 38.3 21.35 34.15 25.55 34.85 31.55 29.6 28.95 24.35 31.55 25.05 25.55 20.9 21.35 26.7 20.2Z M20.2 42H38.2Q41.05 42 41.05 45.15T38.2 48.35H20.2Q17.35 48.35 17.35 45.15T20.2 42Z" fill-rule="evenodd"/>
+</g>
+</g><g transform="translate(39.5 33.5)">
+<path d="M-8 2Q-5-3 0-7Q5-3 8 2Q8.5 3.25 4.1 3.05L5 9.5Q5 10.9 3 11H-3Q-5 10.9-5 9.5L-4.1 3.05Q-8.6 3.25-8 2Z"/>
+</g>
+</svg>

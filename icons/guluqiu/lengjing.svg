@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="guluqiu-lengjing-orb"><ellipse cx="31.1" cy="31.4" rx="31.3" ry="31.45"/></clipPath>
+  </defs>
+  <g clip-path="url(#guluqiu-lengjing-orb)">
+    <path fill="#fba28a" d="M0 0H64V64H0Z"/>
+    <path fill="#fdb4a3" d="M0 10 8 1 20 9.8 31.2 3 42.4 9.8 54.4 1 64 10V32H0Z"/>
+    <path fill="#ffddaa" d="M0 11 9 19.5 20 9.8 31.2 19.25 42.4 9.8 53.4 19.5 64 11V40H0Z"/>
+    <path fill="#e8ef59" d="M-2 23 1.6 29 9 19.5 21.8 32.5 31.2 25 40.6 32.5 53.4 19.5 60.8 29 64 23V47H0Z"/>
+    <path fill="#55ee88" d="M0 30 9 41.5 19 32 31.2 39 43.4 32 53.4 41.5 64 30V55H0Z"/>
+    <path fill="#4a84c6" d="M-1 52 9 41.5 20 52.8 31.2 41.8 42.4 52.8 53.4 41.5 64 52V64H0Z"/>
+    <path fill="#223388" d="M10 61 20 52.8 29 60.4 38.25 55.5 42.4 52.8 52.4 61V64H10Z"/>
+    <path fill="#fff" d="M27.3 17.15Q31.2 13 35.1 17.15L37.15 21.4 45.45 21.65Q50.6 22 47.2 26.75
+      L44.15 32 47.2 37.5Q50.6 42.25 45.45 42.7L37.15 42.95 35.1 47.2Q31.2 54.45 27.3 47.2L25.25 42.95 16.95 42.7
+      Q11.8 42.25 15.2 37.5L18.25 32 15.2 26.75Q11.8 22 16.95 21.65L25.25 21.4Z"/>
+    <path stroke="#55ee88" stroke-width="1.85" stroke-linejoin="round" fill="none" d="M23.1 29.05H39.3L31.2 40.45Z"/>
+    <g fill="#ffffee">
+      <circle cx="10.15" cy="32.8" r="1.2"/>
+      <circle cx="11.75" cy="38.2" r="2.15"/>
+      <circle cx="50.7" cy="37.8" r="1.55"/>
+      <circle cx="41.95" cy="15.6" r="1.4"/>
+    </g>
+    <circle cx="12.3" cy="49.3" r="2.7" fill="#ccaaff"/>
+    <circle cx="21.2" cy="50.4" r="1.75" fill="#ffff99"/>
+    <circle cx="28" cy="56.45" r="2.95" fill="#ff869c"/>
+    <circle cx="38.5" cy="56.65" r="2.9" fill="#2825d9"/>
+    <circle cx="43.6" cy="49.4" r="1.2" fill="#ff7a99"/>
+    <circle cx="48" cy="46.8" r="2.75" fill="#00ddee"/>
+    <path fill="#fffda3" d="M25 51H26V53H25Z"/>
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+<path d="M14 11 10 2Q19 2 24 7 27 0 32 4L29 10C53 16 45 49 22 48-1 46-4 18 14 11Z" fill="#f7efdd" stroke="#242427" stroke-width="4" stroke-linejoin="round"/><path d="M9 24Q9 13 20 11Z" fill="#272727"/>

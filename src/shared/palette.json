@@ -1,0 +1,20 @@
+{
+  "normal": "#4089b4",
+  "grass": "#4ebc72",
+  "fire": "#df571e",
+  "water": "#62a8ff",
+  "light": "#4fc0fe",
+  "earth": "#987d44",
+  "ice": "#64aedc",
+  "dragon": "#e84a5f",
+  "electric": "#e5cb00",
+  "poison": "#ba62df",
+  "bug": "#9ecf21",
+  "martial": "#ff9430",
+  "wing": "#3fc6cb",
+  "cute": "#ff7bb1",
+  "ghost": "#9445eb",
+  "dark": "#ce4678",
+  "mechanical": "#24b9a5",
+  "illusion": "#9ca9ff"
+}

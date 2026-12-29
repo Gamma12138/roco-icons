@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <defs>
+  <linearGradient id="a52chrome" x1=".15" y1=".1" x2=".85" y2=".85">
+  <stop offset="0" stop-color="#959cc3"/>
+  <stop offset="0.14" stop-color="#f7f7f3"/>
+  <stop offset="0.29" stop-color="#b5d3dc"/>
+  <stop offset="0.43" stop-color="#909db5"/>
+  <stop offset="0.56" stop-color="#414760"/>
+  <stop offset="0.73" stop-color="#24253f"/>
+  <stop offset="0.94" stop-color="#353247"/>
+  <stop offset="1" stop-color="#495a64"/>
+  </linearGradient>
+  <linearGradient id="a52night" x1=".17" y1=".2" x2=".37" y2=".97">
+  <stop offset="0" stop-color="#98b3b6"/>
+  <stop offset="0.35" stop-color="#242137"/>
+  <stop offset="0.62" stop-color="#28233d"/>
+  <stop offset="0.9" stop-color="#3f3948"/>
+  <stop offset="1" stop-color="#494c55"/>
+  </linearGradient>
+  </defs>
+  <g>
+  <clipPath id="a52top">
+  <path d="M0 0H54Q50 44 23 60H0Z"/>
+  </clipPath>
+  <g clip-path="url(#a52top)">
+  <path fill="url(#a52chrome)" d="M7.5 36C11.2 30.2 16.75 30.55 18.4 23.15 21.85 7 28.2 1.9 39.95 9.85 48.8 15.85 48.45 20.85 41.5 17.45 31.2 10.6 30.55 12.25 26 25.6 24.2 31.15 16.45 31.5 16.1 41.95 15.7 49.9 30.7 47.65 30.25 54.7 29.75 61.15 22.1 58.75 13.5 54.65 6.25 51.35 3.7 42.8 7.5 36Z"/>
+  <path fill="url(#a52chrome)" d="M38.1 22.45 45.4 28.25 56.05 30.15Q59.95 30.9 57.2 34.6L50.3 43.5 48.7 53.55Q47.85 57.85 44.2 54.25L39.15 49.3 27.35 47.15Q22.4 46.6 25.2 42.25L33.65 34.15 35 24.1Q35.8 20.15 38.1 22.45Z"/>
+  <circle cx="11.35" cy="47.25" r="1.15" fill="#fff"/>
+  <circle cx="14.2" cy="48.5" r="0.52" fill="#fff"/>
+  <circle cx="59.6" cy="22.85" r="0.8" fill="#ccc"/>
+  <circle cx="39.05" cy="44.85" r="0.48" fill="#fff"/>
+  </g>
+  <path fill="#ffc84d" d="M51.65 14.9C55.5 3.2 69.4 2.6 63 20.7 77.35 23.35 74.65 32.8 70.05 39.1 64.75 46.2 65.95 48.4 63.8 55.75 59 72.85 50.05 75.05 33.35 64.7 18.3 78.15 7.45 74.25 13 59.55 17.6 77.25 53.2 38.45 56.35 17.15Q57.65 10.4 51.65 14.9Z M59.85 26.2Q58.7 34.35 52.8 40.1L50.15 51.35Q49.4 56.25 44.65 51.6L40.25 56.7Q54 66.75 56.7 48.65C58.5 37.1 71.2 33.5 59.85 26.2Z" fill-rule="evenodd"/>
+  </g>
+</svg>

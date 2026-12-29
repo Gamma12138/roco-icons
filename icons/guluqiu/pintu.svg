@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="guluqiu-pintu-rim"><ellipse cx="31.4" cy="31.9" rx="31.4" ry="31.85"/></clipPath>
+    <g id="guluqiu-pintu-shard">
+      <path d="M-8.65 0 0-2.75 8.65 0 0 2.75Z"/>
+      <circle r="3.5" fill="currentColor"/>
+    </g>
+  </defs>
+  <g clip-path="url(#guluqiu-pintu-rim)">
+    <path fill="#f6f5fc" d="M0 0H64V64H0Z"/>
+    <path fill="#b8c3d9" d="M18-1H64V18L55 25 44.5 17 26 14Z M0 24 9 25 22 13 33 48 12 53 0 48Z M41 64 64 39V64Z"/>
+    <path fill="#e1e4eb" d="M9 24 25 8 33 14 26 29 49 20 51 36 36 51 23 51 12 41Z"/>
+    <path fill="#fff" d="M1 26 11 5 23 1 16 9 22 12 9 24 5 24 5 30Z M10 55 17 51 29 60 39 60 48 52 59 46 44 64H10Z"/>
+    <path fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round" d="M7 37 25.25 17V7.5L46 26H55L36 46.6V56L16 37Z"/>
+    <path fill="#555566" d="M26 8 45.5 27H26Z M17.25 36H26.25V46Z"/>
+    <path fill="#343440" d="M17 36H26V37.6H20.25L26 44V46.2Z"/>
+    <path fill="#494958" d="M26 25.25 43.6 25.25 45.5 27H26Z"/>
+    <path fill="#bfc0ce" d="M26 36H36.25V55.45L26 46.1Z M45 27H55L45 37Z"/>
+    <path fill="#c2d4de" d="M26 36.8H36.25V48.25L26 38.4Z"/>
+    <path fill="#7e7a8b" d="M36 27H45V37H36Z"/>
+    <path fill="#c9285e" d="M26 37H45L36.25 46.2Z"/>
+    <path fill="#fe5c6e" d="M7.5 37 26 17V37Z"/>
+    <path fill="#e1e4eb" d="M26 27H36V37H26Z"/>
+    <path fill="#f4f4f4" d="M26 27H36V37H26Z M27.3 28.4V35.4H34.7V28.4Z" fill-rule="evenodd"/>
+    <g fill="#555566" color="#7e7a8b">
+      <use xlink:href="#guluqiu-pintu-shard" transform="translate(13.4 14.8) rotate(-47)"/>
+      <use xlink:href="#guluqiu-pintu-shard" transform="translate(48.3 49.6) rotate(-47)"/>
+    </g>
+    <g fill="#e94662" color="#fe6678">
+      <use xlink:href="#guluqiu-pintu-shard" transform="translate(48.3 14.5) rotate(45)"/>
+      <use xlink:href="#guluqiu-pintu-shard" transform="translate(13.7 49.2) rotate(45)"/>
+    </g>
+    <circle cx="32.5" cy="62.4" r="2.8" fill="#b8c3d9"/>
+  </g>
+</svg>

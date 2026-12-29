@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <g id="arc">
+      <path fill="#bc8600" d="M3.1 17.05C6 4.7 18.35 7 24.2 20L21.15 31.8 15.45 31.8C17 19.25 9.4 10.2 3.1 17.05Z
+        M4 46.9C8.2 54 16.65 45.1 15.6 32.1H21.15L24.2 45C18.25 58.4 5 61.6 4 46.9Z"/>
+      <path fill="#c9a033" d="M3.1 17.05C6.3 6 17.85 8.1 23.4 20.05L20.6 31.85H16C17.65 19.4 9.2 9.15 3.1 17.05Z
+        M4 46.9C8.9 55.6 17.5 45 16 32.1H20.6L23.4 44.65C18.3 57.05 5.65 60.9 4 46.9Z"/>
+      <path fill="#c9a033" stroke="#bc8600" stroke-width=".55" stroke-linejoin="round" d="M1.2 31.9 6.45 29.3 8.1 24 10.2 29.3 16.1 31.9 10.2 34.1 8.1 39.3 6.45 34.1Z"/>
+    </g>
+  </defs>
+  <ellipse cx="32.5" cy="31.65" rx="31.3" ry="31.6" fill="#fff"/>
+  <path fill="#eff4f5" d="M9.3 11.1Q18.95-.8 34.75.3L33.65 10H24.1L20.55 17Z M5.3 17.5 15.1 21.95 14.95 43.2 5.95 47.65Q-3.5 33.4 5.3 17.5Z"/>
+  <path fill="#dfe6e8" d="M23.4 12.5H39.8L45 22.45V41.2L40.1 49.2H24.1L19.1 41.2V22.45Z"/>
+  <path fill="none" stroke="#3b3b3b" stroke-width="6.75" stroke-linecap="round" d="M39.4 6.75A26 26 0 0 1 42.1 55.65M26.95 56.55Q15.9 54.15 10.25 45.8"/>
+  <path fill="none" stroke="#5a5a5a" stroke-width="5.05" stroke-linecap="round" d="M39.4 6.75A26 26 0 0 1 42.1 55.65M26.95 56.55Q15.9 54.15 10.25 45.8"/>
+  <circle cx="41.6" cy="7" r="1.45" fill="#fff"/>
+  <use xlink:href="#arc"/>
+  <use xlink:href="#arc" transform="translate(65 0) scale(-1 1)"/>
+  <path fill="#c9a033" stroke="#fff" stroke-width="3.8" stroke-linejoin="round" d="M32.5 19.1 35.9 23.25 43.35 23.25 41 29.45 45.7 34.6 39.7 36.8 38.4 43.9 32.5 40.65 26.6 43.9 25.3 36.8 19.3 34.6 24 29.45 21.65 23.25 29.1 23.25Z"/>
+  <path fill="#c9a033" stroke="#bc8600" stroke-width="1" stroke-linejoin="round" d="M32.5 19.1 35.9 23.25 43.35 23.25 41 29.45 45.7 34.6 39.7 36.8 38.4 43.9 32.5 40.65 26.6 43.9 25.3 36.8 19.3 34.6 24 29.45 21.65 23.25 29.1 23.25Z"/>
+</svg>

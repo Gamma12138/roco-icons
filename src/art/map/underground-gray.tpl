@@ -1,0 +1,1 @@
+<path d="M3 20Q10 8 18 3 29 9 35 18L20 36Q11 32 3 20Z" fill="#898785" stroke="#fff4e5" stroke-width="3.5" stroke-linejoin="round"/><path d="M9 14 15 18 15 27H10V23L14 24Q9 20 9 14ZM10 13 14 10 17 13 15 17Z M16 9H22L19 13Z M21 13 24 10 28 13 23 17Z M28 14 23 18 23 27H28V23L24 24Q28 20 28 14Z" fill="#fff2df"/>

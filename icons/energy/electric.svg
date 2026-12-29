@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="109" viewBox="0 0 94 109">
+  <defs>
+  <linearGradient id="energy-electric-surface" x2="0" y2="1"><stop stop-color="#fffde5"/><stop offset=".48" stop-color="#fffde5"/><stop offset="1" stop-color="#ffe3ac"/></linearGradient>
+  <filter id="energy-electric-glow" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="soft"/>
+    <feFlood flood-color="#ffc44c"/><feComposite in2="soft" operator="in"/>
+    <feMerge><feMergeNode/><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g fill="url(#energy-electric-surface)" filter="url(#energy-electric-glow)" transform="translate(47 54.5) scale(0.94)"><g transform="translate(0 0) scale(2.12) translate(-27.89 -27.7)">
+<path  d="M30.35 7.9Q32.1 6 32.1 8.6V25.35H42.1Q44.15 25.35 42.55 27.45L25.45 47.3Q23.55 49.55 23.55 46.7V30.8H13.85Q11.5 30.8 13.3 28.65Z" fill-rule="evenodd"/>
+</g></g>
+</svg>

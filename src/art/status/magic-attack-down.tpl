@@ -1,0 +1,3 @@
+<circle cx="22" cy="22" r="21.4" fill="#ff6b55"/><g transform="translate(22 22)" fill="#fff4ef" color="#fff4ef">
+<circle cx="8" cy="-7" r="7.6"/><path d="M-13 10-10 8-6 9-6 13-12 15Z M-10-10Q-4-12-3-7C-3 1 1 2 6 2Q11 3 11 9L2 5-5 9-7 6-3 3Z"/>
+</g><circle cx="22" cy="22" r="20.8" fill="none" stroke="white" stroke-width="1.1" opacity=".25"/>

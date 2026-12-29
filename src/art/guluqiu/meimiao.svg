@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="63" viewBox="0 0 63 63">
+  <defs>
+    <clipPath id="rim"><circle cx="31.95" cy="31.45" r="31.25"/></clipPath>
+  </defs>
+  <g clip-path="url(#rim)">
+    <path fill="#ffde00" d="M0 0H63V63H0Z"/>
+    <rect x="23.5" y="-3" width="12.2" height="16.5" rx="2.6" fill="#aae2e2"/>
+    <rect x="47" y="3.4" width="11.3" height="13.5" rx="2.3" transform="rotate(21 52.65 10)" fill="#f9b97b"/>
+    <rect x="53.7" y="25" width="13.7" height="12.4" rx="2" fill="#c3e585"/>
+    <rect x="39" y="45.6" width="14" height="15.2" rx="2.2" transform="rotate(41 46 53.2)" fill="#bddede"/>
+    <rect x="13.5" y="44" width="11" height="12.6" rx="2.3" transform="rotate(32 19 50.3)" fill="#bbddcc"/>
+    <rect x="2" y="17.7" width="15.5" height="17" rx="3.4" transform="rotate(-14 9.75 26.2)" fill="#f98e7b"/>
+  </g>
+  <path fill="#ffd8d2" stroke="#dd4466" stroke-width="7.3" stroke-linejoin="round" d="M32.3 12.8 38.45 24.35 51.05 26.15 41.8 35.6 44.35 47.5 32.3 41.45 20.2 47.5 22.75 35.6 13.5 26.15 26.1 24.35Z"/>
+  <path fill="#ffd8d2" stroke="#f98e7b" stroke-width="3.1" stroke-linejoin="round" d="M32.3 15.55 37.6 25.35 48.1 27.1 40.35 35.1 42.45 45.3 32.3 40.05 22.1 45.3 24.2 35.1 16.45 27.1 26.95 25.35Z"/>
+</svg>

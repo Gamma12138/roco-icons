@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="72" viewBox="0 0 154 72">
+  <path d="M26 16H149Q152 16 152 21V56Q152 60 148 60H26Z" fill="#191824" transform="translate(2 4)"/><path d="M26 15H149Q152 15 152 20V54Q152 58 148 58H26Z" fill="#5fb6db"/><path d="M38 15H91L60 58H38Z" fill="#ed3a83"/><path d="M89 15H113L91 58H58Z" fill="#efc429"/><path d="M112 15H135L125 58H90Z" fill="#62d679"/><path d="M135 15H149Q152 15 152 19V30Z" fill="#3b83bd"/><g transform="translate(4 2)">
+<path d="M29 2 43 12 57 16 54 34 57 49 42 54 30 65 15 55 2 49 5 33 2 18 17 11Z" fill="#f1ebda" stroke="#fff5e3" stroke-width="9" stroke-linejoin="round"/><defs>
+  <clipPath id="handbook-qiyi-label-blood-rare">
+  <path d="M27.25 1.25Q29.5-.2 31.75 1.25 38.1 5.55 42.25 11.25 50.7 11.85 56.95 15.5Q58.8 16.6 58.5 19 58 26.65 55.15 33.5 58 40.35 58.5 48 58.8 50.4 56.95 51.5 50.7 55.15 42.25 55.75 38.1 61.45 31.75 65.75 29.5 67.2 27.25 65.75 20.9 61.45 16.75 55.75 8.3 55.15 2.05 51.5.2 50.4.5 48 1 40.35 3.85 33.5 1 26.65.5 19 .2 16.6 2.05 15.5 8.3 11.85 16.75 11.25 20.9 5.55 27.25 1.25Z"/>
+  </clipPath>
+  </defs>
+  <g clip-path="url(#handbook-qiyi-label-blood-rare)">
+  <path fill="#ec4285" d="M0 0H59V67H0Z"/>
+  <path fill="#eb9233" d="M29.5 33.5V0H59V34Z"/>
+  <path fill="#ebc62f" d="M29.5 33.5 59 18V52Z"/>
+  <path fill="#5fdf7b" d="M29.5 33.5 59 51V67H29.5Z"/>
+  <path fill="#52b5e8" d="M29.5 33.5 30 67H0V47Z"/>
+  <path fill="#ef4455" d="M29.5 33.5 0 47V18Z"/>
+  </g>
+  <g transform="translate(1.5 5.4)">
+  <path fill="#f5eee3" d="M28 4.8 39.25 21.4Q41.3 24.3 38.8 26.7L33.8 31.9 50.55 25.5 42.8 42.2 28 36.3 13.2 42.2 5.45 25.5 22.2 31.9 17.2 26.7Q14.7 24.3 16.75 21.4Z M24.65 22.7C24.65 14.7 31.35 14.7 31.35 22.7S24.65 30.7 24.65 22.7Z M28 38.45 34 43 28 48.45 22 43Z" fill-rule="evenodd"/>
+  </g>
+</g>
+</svg>

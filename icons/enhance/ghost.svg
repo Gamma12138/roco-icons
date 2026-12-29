@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="43" viewBox="0 0 50 43" color="#fff" fill="currentColor">
+  <defs><mask id="enhance-ghost-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="54" height="48"><rect width="54" height="48" fill="white"/><g transform="translate(41.5 31.3)">
+<path d="M-11 2Q-7-6 0-9L12-4V15H-7L-6 4Z" fill="black"/>
+</g></mask></defs>
+<g mask="url(#enhance-ghost-gap)">
+<g transform="translate(20.5 21.4) scale(1.11) translate(-28 -26.48)">
+<path  d="M14.4 26.7V21.9C14.4 3.85 41.6 3.85 41.6 21.9V26.7Q49 27.8 41.6 32.6L43.4 42.25 36.25 41.5 32.7 44.6 28 41.7 23.3 44.6 19.75 41.5 12.6 42.25 14.4 32.6Q7 27.8 14.4 26.7Z M21.65 22.95C21.65 17.45 25.15 17.45 25.15 22.95S21.65 28.45 21.65 22.95Z M30.85 22.95C30.85 17.45 34.35 17.45 34.35 22.95S30.85 28.45 30.85 22.95Z" fill-rule="evenodd"/>
+</g>
+</g><g transform="translate(41.5 31.3)">
+<path d="M-8 2Q-5-3 0-7Q5-3 8 2Q8.5 3.25 4.1 3.05L5 9.5Q5 10.9 3 11H-3Q-5 10.9-5 9.5L-4.1 3.05Q-8.6 3.25-8 2Z"/>
+</g>
+</svg>
