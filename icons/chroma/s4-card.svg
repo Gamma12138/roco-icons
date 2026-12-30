@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279" height="156" viewBox="0 0 279 156">
+  <defs>
+    <path id="chroma-s4-card-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-s4-card-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+    <pattern id="chroma-s4-card-dust" width="29" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(13)">
+    <g fill="#fff">
+      <circle cx="2" cy="4" r=".83"/><circle cx="18" cy="11" r="1"/><circle cx="9" cy="21" r=".82"/>
+      <circle cx="12" cy="7" r=".43"/><circle cx="25" cy="1" r=".44"/><circle cx="24" cy="18" r=".54"/>
+    </g>
+    <path d="M7 2h.1M10 4h.1M3 6h.1M15 1h.1M6 17h.1M27 13h.1M21 16h.1M11 11h.1M26 7h.1M1 12h.1M26 4h.1M2 18h.1M8 9h.1M28 20h.1M17 4h.1M5 11h.1M10 16h.1M7 5h.1M14 19h.1M8 15h.1M17 22h.1M23 9h.1M19 5h.1M4 22h.1M22 12h.1M9 13h.1M3 15h.1M22 3h.1M17 15h.1M4 10h.1M12 9h.1M10 2h.1M14 13h.1M20 20h.1M13 16h.1M15 6h.1M27 16h.1M22 6h.1M12 20h.1" stroke="white" stroke-linecap="round" stroke-width="1.1" opacity=".7"/>
+  </pattern>
+  <pattern id="chroma-s4-card-mist" href="#chroma-s4-card-dust" patternTransform="rotate(-19) scale(.73)"/>
+    <linearGradient id="chroma-s4-card-gold" x2=".2" y2="1"><stop stop-color="#f0d486"/><stop offset="1" stop-color="#dbbc6e"/></linearGradient>
+    <g id="chroma-s4-card-sun" fill="url(#chroma-s4-card-gold)"><path d="M30.5 2Q32-.1 33.5 2L41 12.7L54 12Q56.6 11.9 56 14.5L52.4 27L61.1 36.7Q62.9 38.7 60.5 39.7L48.4 44.6L46.2 57.4Q45.8 60 43.6 58.7L32 52.4L20.4 58.7Q18.2 60 17.8 57.4L15.6 44.6L3.5 39.7Q1.1 38.7 2.9 36.7L11.6 27L8 14.5Q7.4 11.9 10 12L23 12.7Z" transform="translate(0 1.5)"/></g>
+  </defs>
+  <g transform="scale(1 1.013)">
+    <use href="#chroma-s4-card-base" fill="#aab9cc"/>
+    <use href="#chroma-s4-card-wave" fill="#dbe2ed"/>
+    <use href="#chroma-s4-card-base" fill="url(#chroma-s4-card-dust)" opacity=".93"/>
+    <use href="#chroma-s4-card-base" fill="url(#chroma-s4-card-mist)" opacity=".62"/>
+  </g>
+  <g fill="#fff" opacity=".63">
+    <circle cx="33" cy="61" r="1.6"/><circle cx="87" cy="15" r="1.9"/><circle cx="198" cy="127" r="1.5"/>
+    <circle cx="160" cy="38" r="2"/><circle cx="213" cy="11" r="1.6"/><circle cx="32" cy="111" r="1.5"/>
+    <circle cx="160" cy="111" r="1.4"/><circle cx="79" cy="74" r="1.4"/><circle cx="243" cy="66" r="1.6"/>
+  </g>
+  <use href="#chroma-s4-card-sun" transform="translate(58.4 32.4) rotate(-5) scale(.36) translate(-32 -32)"/>
+  <use href="#chroma-s4-card-sun" transform="translate(63 106) rotate(23) scale(.59) translate(-32 -32)"/>
+  <use href="#chroma-s4-card-sun" transform="translate(122 66) rotate(-16) scale(1 .99) translate(-32 -32)"/>
+  <use href="#chroma-s4-card-sun" transform="translate(186.7 93.6) rotate(11) scale(.53) translate(-32 -32)"/>
+  <use href="#chroma-s4-card-sun" transform="translate(226 40.7) rotate(4) scale(.46) translate(-32 -32)"/>
+  <use href="#chroma-s4-card-sun" transform="translate(226.6 124.4) rotate(1) scale(.36) translate(-32 -32)"/>
+</svg>

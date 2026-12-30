@@ -20,3 +20,15 @@ const solidIcon = SolidTypeGrass({ size: 30, class: 'icon' })
 const svelteIcon: typeof SvelteTypeGrass = SvelteTypeGrass
 void solidIcon
 void svelteIcon
+
+import { RocoIcon as VueBall, type IconName as BallName } from 'roco-icons/vue/dynamic/guluqiu'
+import { RocoIcon as ReactChroma, type IconName as ChromaName } from 'roco-icons/react/dynamic/chroma'
+
+const ball: BallName = 'guluqiu/normal'
+const card: ChromaName = 'chroma/s5-card'
+h(VueBall, { name: ball, size: 36 })
+createElement(ReactChroma, { name: card, size: 36, fallback: '暂无图标' })
+// @ts-expect-error 分类入口仅接受本分类的完整 ID
+h(VueBall, { name: card })
+// @ts-expect-error 分类入口仅接受本分类的完整 ID
+createElement(ReactChroma, { name: ball })

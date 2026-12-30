@@ -1,7 +1,7 @@
 {
   "name": "roco-icons",
   "version": "0.2.0",
-  "description": "《洛克王国：世界》非官方 SVG 图标库，收录 352 张重绘图标，支持 Vue、React、Preact、Solid 和 Svelte 组件",
+  "description": "《洛克王国：世界》非官方 SVG 图标库，收录 376 张重绘图标，支持 Vue、React、Preact、Solid 和 Svelte 组件",
   "private": false,
   "license": "MIT",
   "keywords": [
@@ -32,6 +32,10 @@
       "types": "./dist/vue/index.d.ts",
       "import": "./dist/vue/index.js"
     },
+    "./vue/dynamic/*": {
+      "types": "./dist/vue/dynamic/*.d.ts",
+      "import": "./dist/vue/dynamic/*.js"
+    },
     "./vue/dynamic": {
       "types": "./dist/vue/dynamic.d.ts",
       "import": "./dist/vue/dynamic.js"
@@ -39,6 +43,10 @@
     "./react": {
       "types": "./dist/react/index.d.ts",
       "import": "./dist/react/index.js"
+    },
+    "./react/dynamic/*": {
+      "types": "./dist/react/dynamic/*.d.ts",
+      "import": "./dist/react/dynamic/*.js"
     },
     "./react/dynamic": {
       "types": "./dist/react/dynamic.d.ts",
@@ -69,7 +77,7 @@
     "site:build": "vite build site --base ./ --outDir ../site-dist --emptyOutDir",
     "site:preview": "vite preview site --outDir ../site-dist",
     "verify": "node tools/generate.mjs --check && node tests/verify.mjs",
-    "test": "npm run verify && tsc --noEmit --runExternalCode && node tests/frameworks.test.mjs && node --conditions=browser tests/client-frameworks.test.mjs",
+    "test": "npm run verify && tsc --noEmit --runExternalCode && node tests/category-build.test.mjs && node tests/frameworks.test.mjs && node --conditions=browser tests/client-frameworks.test.mjs",
     "prepublishOnly": "npm run build && npm test"
   },
   "peerDependencies": {

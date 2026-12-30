@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="154" viewBox="0 0 280 154" color="#fff" fill="currentColor">
+  <defs><g id="chroma-heart-pattern-heart"><path d="M32 11C20-10 1 4 1 17.2C1 24.8 4 28.4 13 38C19 44.4 25 49.9 30 54Q32 55.7 34 54C39 49.9 45 44.4 51 38C60 28.4 63 24.8 63 17.2C63 4 44-10 32 11Z"/></g></defs>
+  <use href="#chroma-heart-pattern-heart" transform="translate(55.2 40.6) scale(.48 .5) translate(-32 -28)"/>
+  <use href="#chroma-heart-pattern-heart" transform="translate(62.3 108.8) scale(.74 .76) translate(-32 -28)"/>
+  <use href="#chroma-heart-pattern-heart" transform="translate(124.6 69.8) scale(1.02) translate(-32 -28)"/>
+  <use href="#chroma-heart-pattern-heart" transform="translate(191.8 95.7) scale(.6 .61) translate(-32 -28)"/>
+  <use href="#chroma-heart-pattern-heart" transform="translate(222.7 45.7) scale(.59 .61) translate(-32 -28)"/>
+  <use href="#chroma-heart-pattern-heart" transform="translate(229.8 124.7) scale(.34 .35) translate(-32 -28)"/>
+</svg>

@@ -78,16 +78,16 @@ watch(dark,v=>{document.documentElement.classList.toggle('dark',v);localStorage.
 declare const __ASSET_ROOT__: string
 const base = import.meta.env.DEV ? '/@fs/'+__ASSET_ROOT__+'/' : import.meta.env.BASE_URL
 const url=(file:string)=>base+file
-const size=ref(96), color=ref('#ffffff'), surface=ref('grid'), format=ref<'static'|'dynamic'|'svg'>('static'), toast=ref('')
+const size=ref(96), color=ref('#ffffff'), surface=ref('grid'), format=ref<Format>('static'), toast=ref('')
 const frameworkOptions=['Vue','React','Preact','Solid','Svelte'] as const
 type Framework=typeof frameworkOptions[number]
-type Format='static'|'dynamic'|'svg'
+type Format='static'|'category'|'dynamic'|'svg'
 const savedFramework=localStorage.getItem('framework')
 const framework=ref<Framework>(frameworkOptions.find(item=>item===savedFramework)??'Vue')
 const dynamicFrameworks:Framework[]=['Vue','React']
 const formatOptions=computed<Array<{id:Format,label:string}>>(()=>[
   {id:'static',label:'静态'},
-  ...(dynamicFrameworks.includes(framework.value)?[{id:'dynamic' as Format,label:'动态'}]:[]),
+  ...(dynamicFrameworks.includes(framework.value)?[{id:'category' as Format,label:'分类动态'},{id:'dynamic' as Format,label:'全库动态'}]:[]),
   {id:'svg',label:'路径'},
 ])
 watch(framework,value=>{
@@ -99,10 +99,11 @@ const supported=computed(()=>current.value.mono)
 const isDarkIcon = (i:Entry) => /^profile\/.+-dark$/.test(i.id)
 const detailSize=computed(()=>Math.min(size.value,244*current.value.height/current.value.width))
 const displayedColor=computed(()=>supported.value&&color.value!=='#ffffff'?' color="'+color.value+'"':'')
+const isDynamic=computed(()=>format.value==='category'||format.value==='dynamic')
 const snippet=computed(()=>{
   const i=current.value
   if(format.value==='svg')return i.file
-  if(format.value==='dynamic'){
+  if(isDynamic.value){
     if(framework.value==='React')return '<RocoIcon name="'+i.id+'" size={'+size.value+'}'+displayedColor.value+' />'
     return '<RocoIcon name="'+i.id+'" :size="'+size.value+'"'+displayedColor.value+' />'
   }
@@ -110,20 +111,21 @@ const snippet=computed(()=>{
   return '<'+i.component+' size={'+size.value+'}'+displayedColor.value+' />'
 })
 const usageNote=computed(()=>{
-  if(framework.value==='React'&&format.value==='dynamic')return {text:'仅限客户端渲染'}
+  if(framework.value==='React'&&isDynamic.value)return {text:'仅限客户端渲染'}
   if(framework.value==='Preact')return {text:'需配置 React 兼容别名',href:'https://preactjs.com/guide/v10/getting-started/'}
   return null
 })
 const code=computed(()=>{
   if(format.value==='svg')return snippet.value
-  const component=format.value==='dynamic'?'RocoIcon':current.value.component
+  const suffix=format.value==='category'?'/dynamic/'+groupOf(current.value):isDynamic.value?'/dynamic':''
+  const component=isDynamic.value?'RocoIcon':current.value.component
   if(framework.value==='Vue'){
-    const entry='roco-icons/vue'+(format.value==='dynamic'?'/dynamic':'')
+    const entry='roco-icons/vue'+suffix
     return '<script setup>\nimport { '+component+" } from '"+entry+"'\n<\/script>\n\n<template>\n  "+snippet.value+'\n</template>'
   }
   if(framework.value==='Svelte')return '<script lang="ts">\nimport { '+component+" } from 'roco-icons/svelte'\n<\/script>\n\n"+snippet.value
-  const entry='roco-icons/'+(framework.value==='Solid'?'solid':'react')+(framework.value==='React'&&format.value==='dynamic'?'/dynamic':'')
-  return (framework.value==='React'&&format.value==='dynamic'?"'use client'\n\n":'')+'import { '+component+" } from '"+entry+"'\n\nexport function IconExample() {\n  return "+snippet.value+'\n}'
+  const entry='roco-icons/'+(framework.value==='Solid'?'solid':'react')+suffix
+  return (framework.value==='React'&&isDynamic.value?"'use client'\n\n":'')+'import { '+component+" } from '"+entry+"'\n\nexport function IconExample() {\n  return "+snippet.value+'\n}'
 })
 function reset() {
   size.value=96;color.value='#ffffff';surface.value=supported.value?'ink':isDarkIcon(current.value)?'gray':'grid'

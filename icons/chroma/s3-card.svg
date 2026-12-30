@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279" height="154" viewBox="0 0 279 154">
+  <defs>
+    <path id="chroma-s3-card-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-s3-card-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+    <pattern id="chroma-s3-card-dust" width="29" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(13)">
+    <g fill="#fff">
+      <circle cx="2" cy="4" r=".83"/><circle cx="18" cy="11" r="1"/><circle cx="9" cy="21" r=".82"/>
+      <circle cx="12" cy="7" r=".43"/><circle cx="25" cy="1" r=".44"/><circle cx="24" cy="18" r=".54"/>
+    </g>
+    <path d="M7 2h.1M10 4h.1M3 6h.1M15 1h.1M6 17h.1M27 13h.1M21 16h.1M11 11h.1M26 7h.1M1 12h.1M26 4h.1M2 18h.1M8 9h.1M28 20h.1M17 4h.1M5 11h.1M10 16h.1M7 5h.1M14 19h.1M8 15h.1M17 22h.1M23 9h.1M19 5h.1M4 22h.1M22 12h.1M9 13h.1M3 15h.1M22 3h.1M17 15h.1M4 10h.1M12 9h.1M10 2h.1M14 13h.1M20 20h.1M13 16h.1M15 6h.1M27 16h.1M22 6h.1M12 20h.1" stroke="white" stroke-linecap="round" stroke-width="1.1" opacity=".7"/>
+  </pattern>
+  <pattern id="chroma-s3-card-mist" href="#chroma-s3-card-dust" patternTransform="rotate(-19) scale(.73)"/>
+    <g id="chroma-s3-card-clover"><path d="M32 4C42-3 53 2 44 20C62 11 67 22 60 32C67 42 62 53 44 44C53 62 42 67 32 60C22 67 11 62 20 44C2 53-3 42 4 32C-3 22 2 11 20 20C11 2 22-3 32 4Z"/></g>
+    <linearGradient id="chroma-s3-card-pink" x2=".32" y2="1"><stop stop-color="#edbbbd"/><stop offset="1" stop-color="#ffc6d5"/></linearGradient>
+    <clipPath id="chroma-s3-card-bounds"><use href="#chroma-s3-card-base"/></clipPath>
+    <path id="chroma-s3-card-seam" d="M0 77C47 47 97 32 139 77C177 118 222 117 279 82"/>
+    <linearGradient id="chroma-s3-card-lemon" x2=".17" y2="1"><stop stop-color="#ffff8c"/><stop offset=".84" stop-color="#faf78c"/><stop offset="1" stop-color="#ffe6ab"/></linearGradient>
+  </defs>
+  <use href="#chroma-s3-card-base" fill="url(#chroma-s3-card-pink)"/>
+  <use href="#chroma-s3-card-wave" fill="url(#chroma-s3-card-lemon)"/>
+  <g clip-path="url(#chroma-s3-card-bounds)" fill="none" stroke="#ffe4bb">
+    <use href="#chroma-s3-card-seam" stroke-width="16" opacity=".26"/>
+    <use href="#chroma-s3-card-seam" stroke-width="9" opacity=".4"/>
+    <use href="#chroma-s3-card-seam" stroke-width="4" opacity=".55"/>
+  </g>
+  <use href="#chroma-s3-card-base" fill="url(#chroma-s3-card-dust)" opacity=".73"/>
+  <use href="#chroma-s3-card-base" fill="url(#chroma-s3-card-mist)" opacity=".68"/>
+  <g fill="#fffbe1">
+    <use href="#chroma-s3-card-clover" transform="translate(56.8 37) rotate(-21) scale(.45) translate(-32 -32)"/>
+    <use href="#chroma-s3-card-clover" transform="translate(62.8 105.5) rotate(-16) scale(.62) translate(-32 -32)"/>
+    <use href="#chroma-s3-card-clover" transform="translate(117.8 67) rotate(-12) scale(1.06) translate(-32 -32)"/>
+    <use href="#chroma-s3-card-clover" transform="translate(182.7 94.8) rotate(6) scale(.51) translate(-32 -32)"/>
+    <use href="#chroma-s3-card-clover" transform="translate(222.3 43) rotate(18) scale(.63) translate(-32 -32)"/>
+    <use href="#chroma-s3-card-clover" transform="translate(227.4 121) rotate(-33) scale(.38) translate(-32 -32)"/>
+  </g>
+</svg>

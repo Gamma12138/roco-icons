@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="154" viewBox="0 0 280 154" color="#fff" fill="currentColor">
+  <defs><g id="chroma-sparkle-pattern-sparkle"><path d="M19.42 1.6Q20 .3 20.58 1.6C24.37 20.1 26 24.77 38.22 31.4Q39.35 32 38.22 32.6C26 39.23 24.37 43.9 20.58 62.4Q20 63.7 19.42 62.4C15.63 43.9 14 39.23 1.78 32.6Q.65 32 1.78 31.4C14 24.77 15.63 20.1 19.42 1.6Z"/></g></defs>
+  <use href="#chroma-sparkle-pattern-sparkle" transform="translate(58.5 31.7) scale(.53 .52) translate(-20 -32)"/>
+  <use href="#chroma-sparkle-pattern-sparkle" transform="translate(61 105) scale(.96 .95) translate(-20 -32)"/>
+  <use href="#chroma-sparkle-pattern-sparkle" transform="translate(123.6 63.5) scale(1.47) translate(-20 -32)"/>
+  <use href="#chroma-sparkle-pattern-sparkle" transform="translate(190.5 94) scale(.88) translate(-20 -32)"/>
+  <use href="#chroma-sparkle-pattern-sparkle" transform="translate(224.2 42.7) scale(.75 .76) translate(-20 -32)"/>
+  <use href="#chroma-sparkle-pattern-sparkle" transform="translate(228.9 125.3) scale(.45) translate(-20 -32)"/>
+</svg>

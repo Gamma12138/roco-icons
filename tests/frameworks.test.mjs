@@ -67,6 +67,13 @@ assert.ok(ids(solidPair).length>0)
 assert.equal(new Set(ids(solidPair)).size,ids(solidPair).length)
 verify(solidPair,repeatedIcon,{size:24},'solid')
 
+for (const group of new Set(entries.map(item => item.id.split('/')[0]))) {
+  const { RocoIcon } = await import('roco-icons/react/dynamic/' + group)
+  const item = entries.find(item => item.id.startsWith(group + '/'))
+  const props = {name:item.id, size:24}
+  assert.equal(renderReact(createElement(RocoIcon, props)), renderReact(createElement(ReactDynamic, props)))
+}
+
 const placeholder = renderReact(createElement(ReactDynamic,{name:'types/grass',size:24}))
 assert(placeholder.includes('height:24px') && placeholder.includes('width:23.57894736842105px'))
 assert(!placeholder.includes('<svg'))

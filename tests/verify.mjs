@@ -25,6 +25,13 @@ const failed = await renderToString(createSSRApp({render:()=>h(RocoIcon,{name:re
 loaders[retryKey] = originalLoader
 assert(failed.includes('加载失败'))
 assert((await render(RocoIcon,{name:retryKey})).includes('<svg'))
+const categoryIcons = new Map()
+for (const group of new Set(entries.map(item => item.id.split('/')[0]))) {
+  const { RocoIcon } = await import('roco-icons/vue/dynamic/' + group)
+  categoryIcons.set(group, RocoIcon)
+  const other = entries.find(item => !item.id.startsWith(group + '/'))
+  assert((await render(RocoIcon, {name:other.id, size:37})).includes('height:37px'))
+}
 for (const item of entries) {
   const {id, component, file, width, height, mono} = item
   assert.equal(file,'icons/'+id+'.svg')
@@ -52,6 +59,8 @@ for (const item of entries) {
   const dynamic = await render(RocoIcon,{...props,name:id})
   const normalize = s=>s.replace(/v-(?:\d+-)+/g,'instance-')
   assert.equal(normalize(direct),normalize(dynamic),id)
+  const category = await render(categoryIcons.get(id.split('/')[0]), {...props,name:id})
+  assert.equal(normalize(direct),normalize(category),id)
   for(const ref of refs(dynamic))assert(ids(dynamic).includes(ref),id)
   assert(direct.includes('height="32"'),id)
   assert.equal(direct.includes('color="#3488cc"'),mono,id)

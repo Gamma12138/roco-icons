@@ -1,6 +1,6 @@
 # roco-icons
 
-[![SVG 352](https://img.shields.io/badge/SVG-352-4c1?style=flat&logo=svg&logoColor=white)](icons/)
+[![SVG 376](https://img.shields.io/badge/SVG-376-4c1?style=flat&logo=svg&logoColor=white)](icons/)
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
 [![React >=18 <20](https://img.shields.io/badge/React-%3E%3D18%20%3C20-61dafb?style=flat&logo=react&logoColor=20232a)](package.json)
 [![Preact >=10.11 <12](https://img.shields.io/badge/Preact-%3E%3D10.11%20%3C12-673ab8?style=flat&logo=preact&logoColor=white)](package.json)
@@ -9,13 +9,13 @@
 [![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
 [![Vite 8.4.6](https://img.shields.io/badge/Vite-8.4.6-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
-《洛克王国：世界》非官方图标库，收录 22 类、352 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
+《洛克王国：世界》非官方图标库，收录 22 类、376 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
 
 | 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 首领血脉标签 |
 | :---: | :---: | :---: | :---: | :---: |
 | ![草系](icons/types/grass.svg) | ![草系血脉](icons/bloodlines/grass.svg) | ![普通咕噜球](icons/guluqiu/normal.svg) | ![炫彩](icons/marks/chroma.svg) | ![首领血脉标签](icons/bloodline-labels/leader.svg) |
 
-[浏览 SVG](icons/) · [查看图标索引](catalog.json) · [启动预览站](#启动预览站)
+[浏览 SVG](icons/) · [查看图标索引](catalog.json) · [命名规则](#命名规则) · [启动预览站](#启动预览站)
 
 ## 直接使用 SVG
 
@@ -68,6 +68,12 @@ npm install ../roco-icons/roco-icons-0.2.0.tgz
 
 静态入口适合页面中固定使用的图标，单项导入只加载该项组件。需要根据数据选择图标时，Vue 和 React 可以分别使用各自的动态入口
 
+### 按分类动态加载
+
+图标来自同一分类时，在动态入口后加上分类名。例如咕噜球使用 `roco-icons/vue/dynamic/guluqiu` 或 `roco-icons/react/dynamic/guluqiu`。首次使用时加载该分类的全部图标，后续切换复用已加载的模块。`name` 保留完整 ID，入口导出的 `IconName` 仅包含该分类
+
+需要在任意分类间切换时，使用 `roco-icons/vue/dynamic` 或 `roco-icons/react/dynamic`。这两个入口按单张图标加载，构建时会包含全库的加载表和分块。只需少数固定图标时，优先静态导入
+
 ## 在 Vue 中使用
 
 Vue 实例继续使用现有的 `roco-icons/vue` 和 `roco-icons/vue/dynamic`，组件名称、属性与类型保持兼容。下面的草系图标保留原色，速度图标显示为蓝色
@@ -88,8 +94,7 @@ import { TypeGrass, StatSpeed } from 'roco-icons/vue'
 ```vue
 <script setup lang="ts">
 import { ref } from 'vue'
-import type { IconName } from 'roco-icons/vue'
-import { RocoIcon } from 'roco-icons/vue/dynamic'
+import { RocoIcon, type IconName } from 'roco-icons/vue/dynamic/types'
 
 const selected = ref<IconName>('types/grass')
 </script>
@@ -122,12 +127,12 @@ export function PartyIcons() {
 }
 ```
 
-图标由数据决定时使用 `roco-icons/react/dynamic`。动态组件在浏览器挂载后加载图标，仅支持客户端渲染。服务端渲染时输出等尺寸占位，首屏 HTML 需要完整图标时使用静态组件
+动态组件在浏览器挂载后加载图标，仅支持客户端渲染。服务端渲染时输出等尺寸占位，首屏 HTML 需要完整图标时使用静态组件
 
 ```tsx
 'use client'
 
-import { RocoIcon } from 'roco-icons/react/dynamic'
+import { RocoIcon } from 'roco-icons/react/dynamic/types'
 
 export function DynamicIcon() {
   return <RocoIcon name="types/fire" size={32} fallback={<span>暂无图标</span>} />
@@ -227,7 +232,7 @@ npm install --save-dev @sveltejs/ts-content-mapper
 | 参数 | 类型 | 用法 |
 | --- | --- | --- |
 | `size` | `number \| string` | 设置高度，宽度按原始比例计算。省略时使用索引中的原始高度 |
-| `color` | `string` | 仅对索引中 `mono: true` 的 82 张单色图标生效。默认白色，彩色图标保留原色 |
+| `color` | `string` | 仅对索引中 `mono: true` 的 100 张单色图标生效。默认白色，彩色图标保留原色 |
 | `label` | `string` | 提供无障碍名称，输出 `role="img"` 和 `aria-label`。省略时对读屏软件隐藏 |
 | `name` | `IconName` | 仅动态 `RocoIcon` 必填，格式为 `分类/名称`。加载期间或失败后的回退由各框架接口提供 |
 | 其他 SVG 属性 | 对应框架的原生属性 | 可以传入 `class`、`className`、`style`、事件等。`color`、`size` 和 `label` 由组件统一处理 |
@@ -237,6 +242,14 @@ Vue 的 `RocoIcon` 使用 `fallback` 插槽提供回退内容。React 的 `RocoI
 组件为每个实例的 SVG 内部引用添加独立前缀。同一页面多次使用带渐变、裁剪或遮罩的图标时，引用不会互相覆盖
 
 ## 查找图标
+
+### 命名规则
+
+图标 ID 使用 `分类/名称`，由小写字母、数字和短横线组成。中文名优先采用游戏内文案。英文标识优先使用可核实的官方译名，缺少译名时，通用概念用英文，游戏专有名词用无声调拼音
+
+例如地系、武系和首领血脉分别为 `types/earth`、`types/martial` 和 `bloodlines/leader`。奇异血脉使用 `bloodlines/qiyi`，光合球使用 `guluqiu/guanghe`。普通和高级咕噜球沿用通用名称 `normal` 和 `advanced`
+
+### 索引与文件
 
 [索引](catalog.json) 中的 `id`、`component` 和 `file` 分别对应动态组件名称、独立组件名和仓库相对路径。同名图标可以通过分类区分
 
@@ -255,6 +268,12 @@ import catalog from 'roco-icons/catalog.json'
 import grassUrl from 'roco-icons/icons/types/grass.svg?url'
 ```
 
+### 炫彩粒子与色卡
+
+[炫彩目录](icons/chroma/) 中的14 个单独粒子的 ID 以 `-particle` 结尾。四角星、爱心、方块和镂空五角星另有 `-pattern` 透明粒子层，可叠加在自定义底色上。两种图形均支持 `color`
+
+黑白与 S1–S5 的 `-card` 色卡保留固定配色和粒子布局。例如 `chroma/s2-card` 是狂欢怪谈色卡，`chroma/s2-particle` 是梅花，红桃、方片和黑桃分别使用 `s2-heart-particle`、`s2-diamond-particle` 和 `s2-spade-particle`
+
 ## 启动预览站
 
 建议使用 Node.js 22.12 或更高版本和 npm。首次使用时克隆仓库，进入项目目录后安装依赖并启动预览站，打开终端显示的地址
@@ -268,7 +287,7 @@ npm run site:dev
 
 预览站支持中文、英文标识和拼音搜索。例如输入「速度」、`speed` 或 `sudu`。选择图标后可以调整尺寸、背景和单色图标的颜色，复制 SVG、路径或组件代码
 
-使用方式区域可以切换 Vue、React、Preact、Solid、Svelte。Vue 和 React 提供静态与动态示例，Preact、Solid、Svelte 提供静态示例。预览站会记住上次选择的框架。React 动态示例标明仅限客户端，Preact 示例提供兼容配置链接。下载的文件保留所选尺寸和颜色，背景只用于预览
+使用方式区域可以切换 Vue、React、Preact、Solid、Svelte。Vue 和 React 提供静态、分类动态和全库动态示例，Preact、Solid、Svelte 提供静态示例。预览站会记住上次选择的框架。React 动态示例标明仅限客户端，Preact 示例提供兼容配置链接。下载的文件保留所选尺寸和颜色，背景只用于预览
 
 ### 静态部署
 
@@ -293,11 +312,11 @@ npm test
 npm run site:build
 ```
 
-`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、352 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
+`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、376 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
 
 ## 素材说明
 
-图标按游戏画面重绘，部分细节为小尺寸显示做了简化。中文名称优先采用游戏内文案，缺少可核实英文译名时，通用概念使用英文，游戏专有名词使用拼音。分类名称如「发光属性」用于检索，不代表游戏内的正式机制名称
+图标按游戏画面重绘，部分细节为小尺寸显示做了简化。分类名称如「发光属性」用于检索，不代表游戏内的正式机制名称
 
 仓库仅收录矢量图标及相关代码，不包含游戏原始位图、图集或解包数据
 

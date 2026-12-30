@@ -57,6 +57,17 @@ assert.equal(dynamicTarget.querySelector('svg').getAttribute('viewBox'),'0 0 '+b
 await renderDynamic({name:'missing/icon',size:37})
 assert.equal(dynamicTarget.querySelector('span').style.width,'37px')
 assert.equal(dynamicTarget.querySelector('span').style.height,'37px')
+const { RocoIcon: Chroma } = await import('roco-icons/react/dynamic/chroma')
+const showChroma = name => act(async () => {
+  dynamicRoot.render(React.createElement(Chroma, {name, label:name, color:'#357ea8', fallback:'暂无图标'}))
+})
+await showChroma('chroma/s5-card')
+for (let i=0; i<100 && !dynamicTarget.querySelector('svg'); i++) await act(tick)
+assert.equal(dynamicTarget.querySelector('svg')?.getAttribute('aria-label'), 'chroma/s5-card')
+await showChroma('chroma/heart-particle')
+assert.equal(dynamicTarget.querySelector('svg')?.getAttribute('color'), '#357ea8')
+await showChroma('types/grass')
+assert.equal(dynamicTarget.textContent, '暂无图标')
 await act(async()=>{dynamicRoot.unmount()})
 dynamicTarget.remove()
 
