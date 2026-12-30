@@ -18,10 +18,11 @@
 | 组合图形 | `src/art/<id>.tpl` | 只写根节点内部内容，构建时补齐画布。同一 ID 同时存在两种源文件时，生成器优先读取 `.svg` |
 | 共用图形、底板、颜色和位置 | `src/shared/` | 先查清所有引用，修改后检查受影响的每种变体 |
 | SVG、索引生成规则 | `tools/generate.mjs` | 生成 `icons/` 和 `catalog.json`，这两项随源文件提交 |
-| Vue 组件和类型 | `src/vue/`、`tools/vue.mjs` | `dist/vue/` 由安装或构建生成，禁止手改和提交 |
+| 框架组件、类型与共享运行时 | `src/core/`、`src/vue/`、`src/react/`、`src/solid/`、`src/svelte/`、`tools/*.mjs` | `dist/` 由安装或构建生成，禁止手改和提交。`src/solid/runtime.jsx` 保留 `../../core/runtime.js` 引用路径供编译产物使用 |
 | 预览站 | `site/App.vue`、`site/style.css`、`site/vite.config.ts` | 新分类同步更新 `sections` 和 `order`，构建产物为 `site-dist/` |
-| 自动验证 | `tests/verify.mjs`、`tests/imports.ts` | 接口和构建规则变更应同步覆盖运行时与类型测试 |
+| 自动验证 | `tests/verify.mjs`、`tests/frameworks.test.mjs`、`tests/client-frameworks.test.mjs`、`tests/imports.ts` | 接口和构建规则变更应同步覆盖各框架的导出、服务端渲染、客户端更新、动态加载和类型测试 |
 | GitHub Pages 部署 | `.github/workflows/deploy-pages.yml` | 推送到 `main` 或手动触发，运行测试并发布 `site-dist/`。Pages 使用 GitHub Actions 发布，构建产物不入库 |
+| npm 发布 | `.github/workflows/publish-npm.yml`、`package.json` | 仅 `workflow_dispatch` 手动触发。首次由维护者登录后本地发布，后续使用 npm Trusted Publishing。推送分支或创建标签均不发布 npm 包 |
 
 ## 绘制与复用
 
@@ -31,7 +32,7 @@
 - 搭档六维和技能分类优先引用 `src/art/stats/` 的图形。中毒和技能封禁共用 `src/shared/status/skull.svg`，保留下缘齿缝，不加嘴线。禁止更换保留两端链节
 - 普通模板中，`{{art/stats/speed}}` 读取 `src/art/stats/speed.svg`，`{{status/skull}}` 读取 `src/shared/status/skull.svg`。生成器只插入 SVG 根节点内部内容，外层变换和颜色写在引用处。普通模板不递归展开其他模板
 - 单色图标默认白色，使用 `currentColor`，并显式标记 `mono: true`。彩色图标可以局部使用 `currentColor`，换色能力由索引决定。检查白色图标在浅色预览中的可见性，预览背景不得写入 SVG
-- 独立 SVG 必须可单独复制使用。禁止嵌入位图、脚本、事件处理器、外链或本机路径。内部引用使用双引号属性和本地标识，如 `id="rim"`、`url(#rim)`、`href="#rim"`。由生成器添加图标前缀，Vue 运行时再添加实例前缀
+- 独立 SVG 必须可单独复制使用。禁止嵌入位图、脚本、事件处理器、外链或本机路径。内部引用使用双引号属性和本地标识，如 `id="rim"`、`url(#rim)`、`href="#rim"`。由生成器添加图标前缀，各框架运行时再添加实例前缀
 
 ## 描边、留白与投影
 
@@ -47,24 +48,29 @@
 - 中文名以游戏内文案和用户确认的名称为准。英文优先使用可核实的官方译名，缺少译名时通用概念用英文，游戏专有名词用无声调拼音。不要直接采用解包文件名、资源编号或内部常量
 - 使用小写字母、数字和短横线组成 `分类/名称`。公开 ID、文件路径和组件名忽略大小写后仍须唯一。将改名视为接口变更，检查旧路径、动态名称、导出、站点和示例。仅需修正显示文字时优先保持 ID 稳定
 - 已确认的地图名称为「魔力之源」和「守护地」。`energy` 分类显示为「发光属性」，内部资源名不能证明游戏机制的正式名称
-- 保持 `roco-icons/vue` 的静态导出与 `roco-icons/vue/dynamic` 的动态加载表分离。组件的 `size` 表示高度，横向标签按原比例计算宽度
+- 五个框架共用 `src/core/runtime.js` 的尺寸、配色、无障碍属性和实例引用规则。Vue、React、Solid、Svelte 提供独立静态入口。Preact 通过 `preact/compat` 复用 `roco-icons/react`，不再新增 `roco-icons/preact`
+- Vue 与 React 的静态导出和动态加载表分离。`roco-icons/react/dynamic` 仅面向客户端，服务端只输出等尺寸占位，不在服务端加载图标模块。Vue 动态入口保持现有服务端和客户端行为
+- Solid 同时生成浏览器和服务端入口，Svelte 分别编译同名组件的客户端与服务端代码。两者的 `exports` 条件决定入口，不能只验证其中一种渲染环境。组件的 `size` 表示高度，横向标签按原比例计算宽度
 - 仅在用户调整范围时收录此前排除的巨兽、黑魔法、异核及奖牌。新增或删除图标后，按生成索引核对 README 中的数量和示例
 
 ## 构建与验收
 
-首次安装或锁文件变化时运行 `npm ci`。安装阶段的 `prepare` 只构建 Vue 组件。修改图标源文件或源索引后，在仓库根目录依次运行
+首次安装或锁文件变化时运行 `npm ci`。安装阶段的 `prepare` 构建全部框架组件。修改图标源文件、组件运行时、编译器配置或源索引后，在仓库根目录依次运行
 
 ```sh
 npm run generate
-npm run build:vue
+npm run build
 npm test
 npm run site:build
 ```
 
 - `npm run generate` 写入独立 SVG 和索引。删除或改名时，核对并移除对应的旧成品，避免遗留文件。不要直接修补生成结果
-- `npm run verify` 只读核对生成结果，检查文件、索引、导出、内部引用和两种组件渲染。`npm test` 还执行 TypeScript 检查。只改文档时，核对链接、命令、示例和相关接口即可
+- `npm run build` 生成 `dist/core/` 及各框架产物。Vue、React、Solid 的单项文件由同一模板生成，共享核心改动必须重新构建全部框架。Svelte 由编译器生成客户端和服务端两套文件，Solid 由 Babel 的 Solid 预设编译。生成器应清理旧产物，避免残留已删除的组件
+- `npm run verify` 只读核对生成结果，检查文件、索引、Vue 导出、内部引用和两种 Vue 组件渲染。`npm test` 还检查 TypeScript、React 与 Preact 共用入口、Solid、Svelte 的服务端渲染，以及在 `happy-dom` 中运行 React 动态加载、Svelte 与 Solid 客户端更新。只改文档时，核对链接、命令、示例和相关接口即可
 - 用 `npm run site:dev` 调试，或在构建后用 `npm run site:preview` 查看静态站。修改图形后，逐张对照原尺寸和两倍尺寸，必要时进一步放大检查曲线、接缝、裁切、孔洞、阴影和方向。对照图标明左侧原图、右侧 SVG，存放在仓库外
-- 修改共享部件时检查所有引用者。修改 Vue 运行时或打包方式时，验证单图导入、动态切换、加载失败、同页重复挂载和移除后的渐变与裁剪。修改部署配置时验证根路径和子目录下的资源加载与下载
+- 修改共享部件时检查所有引用者。修改运行时或打包方式时，验证单图导入、动态切换、加载失败、同页重复挂载和移除后的渐变与裁剪。React 与 Preact 共用 `roco-icons/react`，Preact 项目不应安装 React 或 `@types/react`。Solid 当前验证范围为 1.9.16 及以上 1.x，升级到 Solid 2 前先确认官方编译器支持
+- 发布包由 `npm pack` 或 `npm publish` 从 `package.json` 的 `files` 和 `exports` 生成。发布检查须在仓库外安装实际 `.tgz`，核对五个框架的类型、构建和运行，同时确认包内只有 SVG、索引、组件产物、许可证与文档。不要将 `node_modules/`、`site-dist/`、`dist/` 或 `.tgz` 提交入库
+- 修改部署配置时验证根路径和子目录下的资源加载与下载
 - 测试结果和视觉复核结果分别报告。说明实际检查范围、未验证项和仍有差异的部分
 
 ## 提交边界
@@ -72,4 +78,5 @@ npm run site:build
 - 原始位图、图集、解包配置、原名映射、对照图和本机路径留在仓库外。构建过程不得依赖原始素材目录
 - 不提交 `node_modules/`、`dist/`、`site-dist/`、安装包或部署压缩包。更新用户已有交付包时，在仓库外核对包内 SVG 与本次成品一致
 - 提交前检查 `git diff --cached --check` 和暂存清单，遵循用户的 Git 身份与邮箱要求。仅在用户明确授权后推送、发布或部署
+- npm 的首次发布由维护者完成身份验证后手动执行。后续发布只通过 `publish-npm.yml` 的 `workflow_dispatch` 手动触发，使用 npm Trusted Publishing 的 OIDC 身份。禁止把 npm Token 写入仓库、日志或工作流。发布前核对 `package.json` 版本和 npm 上是否已存在同一版本
 - 提交信息遵循 Conventional Commits，使用中文描述和可选的作用域，例如 `fix(icons): 修正地图图标描边与投影裁切`

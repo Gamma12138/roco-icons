@@ -1,6 +1,8 @@
 import { mkdirSync, readFileSync, writeFileSync, copyFileSync, readdirSync, unlinkSync } from 'node:fs'
 const catalog = JSON.parse(readFileSync('catalog.json','utf8'))
 const out='dist/vue/'
+mkdirSync('dist/core',{recursive:true})
+copyFileSync('src/core/runtime.js','dist/core/runtime.js')
 mkdirSync(out+'icons',{recursive:true})
 const modules = new Set(catalog.map(item=>item.component+'.js'))
 for(const file of readdirSync(out+'icons')){

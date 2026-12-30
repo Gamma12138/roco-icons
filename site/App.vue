@@ -78,7 +78,22 @@ watch(dark,v=>{document.documentElement.classList.toggle('dark',v);localStorage.
 declare const __ASSET_ROOT__: string
 const base = import.meta.env.DEV ? '/@fs/'+__ASSET_ROOT__+'/' : import.meta.env.BASE_URL
 const url=(file:string)=>base+file
-const size=ref(96), color=ref('#ffffff'), surface=ref('grid'), format=ref('Vue'), toast=ref('')
+const size=ref(96), color=ref('#ffffff'), surface=ref('grid'), format=ref<'static'|'dynamic'|'svg'>('static'), toast=ref('')
+const frameworkOptions=['Vue','React','Preact','Solid','Svelte'] as const
+type Framework=typeof frameworkOptions[number]
+type Format='static'|'dynamic'|'svg'
+const savedFramework=localStorage.getItem('framework')
+const framework=ref<Framework>(frameworkOptions.find(item=>item===savedFramework)??'Vue')
+const dynamicFrameworks:Framework[]=['Vue','React']
+const formatOptions=computed<Array<{id:Format,label:string}>>(()=>[
+  {id:'static',label:'静态'},
+  ...(dynamicFrameworks.includes(framework.value)?[{id:'dynamic' as Format,label:'动态'}]:[]),
+  {id:'svg',label:'路径'},
+])
+watch(framework,value=>{
+  localStorage.setItem('framework',value)
+  if(!formatOptions.value.some(option=>option.id===format.value))format.value='static'
+})
 const surfaces=[['grid','透明'],['white','白色'],['gray','浅灰'],['ink','深色']]
 const supported=computed(()=>current.value.mono)
 const isDarkIcon = (i:Entry) => /^profile\/.+-dark$/.test(i.id)
@@ -86,11 +101,30 @@ const detailSize=computed(()=>Math.min(size.value,244*current.value.height/curre
 const displayedColor=computed(()=>supported.value&&color.value!=='#ffffff'?' color="'+color.value+'"':'')
 const snippet=computed(()=>{
   const i=current.value
-  if(format.value==='Vue')return '<'+i.component+' :size="'+size.value+'"'+displayedColor.value+' />'
-  if(format.value==='动态')return '<RocoIcon name="'+i.id+'" :size="'+size.value+'"'+displayedColor.value+' />'
-  return i.file
+  if(format.value==='svg')return i.file
+  if(format.value==='dynamic'){
+    if(framework.value==='React')return '<RocoIcon name="'+i.id+'" size={'+size.value+'}'+displayedColor.value+' />'
+    return '<RocoIcon name="'+i.id+'" :size="'+size.value+'"'+displayedColor.value+' />'
+  }
+  if(framework.value==='Vue')return '<'+i.component+' :size="'+size.value+'"'+displayedColor.value+' />'
+  return '<'+i.component+' size={'+size.value+'}'+displayedColor.value+' />'
 })
-const code=computed(()=>format.value==='路径'?snippet.value:'<script setup>\nimport { '+(format.value==='Vue'?current.value.component:'RocoIcon')+" } from 'roco-icons/vue"+(format.value==='动态'?'/dynamic':'')+"'\n<\/script>\n\n<template>\n  "+snippet.value+"\n</template>")
+const usageNote=computed(()=>{
+  if(framework.value==='React'&&format.value==='dynamic')return {text:'仅限客户端渲染'}
+  if(framework.value==='Preact')return {text:'需配置 React 兼容别名',href:'https://preactjs.com/guide/v10/getting-started/'}
+  return null
+})
+const code=computed(()=>{
+  if(format.value==='svg')return snippet.value
+  const component=format.value==='dynamic'?'RocoIcon':current.value.component
+  if(framework.value==='Vue'){
+    const entry='roco-icons/vue'+(format.value==='dynamic'?'/dynamic':'')
+    return '<script setup>\nimport { '+component+" } from '"+entry+"'\n<\/script>\n\n<template>\n  "+snippet.value+'\n</template>'
+  }
+  if(framework.value==='Svelte')return '<script lang="ts">\nimport { '+component+" } from 'roco-icons/svelte'\n<\/script>\n\n"+snippet.value
+  const entry='roco-icons/'+(framework.value==='Solid'?'solid':'react')+(framework.value==='React'&&format.value==='dynamic'?'/dynamic':'')
+  return (framework.value==='React'&&format.value==='dynamic'?"'use client'\n\n":'')+'import { '+component+" } from '"+entry+"'\n\nexport function IconExample() {\n  return "+snippet.value+'\n}'
+})
 function reset() {
   size.value=96;color.value='#ffffff';surface.value=supported.value?'ink':isDarkIcon(current.value)?'gray':'grid'
 }
@@ -196,7 +230,9 @@ onUnmounted(()=>{window.removeEventListener('hashchange',fromHash);window.remove
   <div class="actions"><button class="primary" @click="exportSVG(false)"><Copy/>复制 SVG</button><button @click="exportSVG(true)"><Download/>下载</button></div>
   <section class="usage">
     <div class="line"><strong>使用方式</strong><button class="mini" aria-label="复制代码" @click="copy(code)"><Copy/></button></div>
-    <div class="tabs"><button v-for="tab in ['Vue','动态','路径']" :key="tab" :aria-pressed="format===tab" @click="format=tab">{{ tab }}</button></div>
+    <div class="tabs frameworks" aria-label="组件框架"><button v-for="item in frameworkOptions" :key="item" :aria-pressed="framework===item" @click="framework=item">{{ item }}</button></div>
+    <div class="tabs" aria-label="调用方式"><button v-for="tab in formatOptions" :key="tab.id" :aria-pressed="format===tab.id" @click="format=tab.id">{{ tab.label }}</button></div>
+    <p v-if="usageNote" class="usage-note"><a v-if="usageNote.href" :href="usageNote.href" target="_blank" rel="noreferrer">{{ usageNote.text }}</a><template v-else>{{ usageNote.text }}</template></p>
     <pre>{{ code }}</pre>
   </section>
   <div class="meta"><div class="line"><small>分类</small>{{ groupName(current.id) }}</div><div class="line"><small>原始尺寸</small>{{ current.width }} × {{ current.height }}</div></div>

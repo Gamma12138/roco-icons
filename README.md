@@ -2,10 +2,14 @@
 
 [![SVG 352](https://img.shields.io/badge/SVG-352-4c1?style=flat&logo=svg&logoColor=white)](icons/)
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
+[![React >=18 <20](https://img.shields.io/badge/React-%3E%3D18%20%3C20-61dafb?style=flat&logo=react&logoColor=20232a)](package.json)
+[![Preact >=10.11 <12](https://img.shields.io/badge/Preact-%3E%3D10.11%20%3C12-673ab8?style=flat&logo=preact&logoColor=white)](package.json)
+[![Solid >=1.9.16 <2](https://img.shields.io/badge/Solid-%3E%3D1.9.16%20%3C2-446b9e?style=flat&logo=solid&logoColor=white)](package.json)
+[![Svelte ^5.20.0](https://img.shields.io/badge/Svelte-%5E5.20.0-ff3e00?style=flat&logo=svelte&logoColor=white)](package.json)
 [![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
 [![Vite 7.3.8](https://img.shields.io/badge/Vite-7.3.8-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
-《洛克王国：世界》非官方图标库，收录 22 类、352 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue 3 中按需导入或按名称加载
+《洛克王国：世界》非官方图标库，收录 22 类、352 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
 
 | 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 首领血脉标签 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -21,40 +25,52 @@
 <img src="/icons/types/grass.svg" alt="草系" height="32">
 ```
 
-只指定高度即可保留原始宽高比。单色图标默认白色，适合放在深色背景上。通过 `<img>` 引用时，页面的 `color` 不会传入 SVG。需要改色时，可以从预览站下载调色后的文件，或使用 Vue 组件
+只指定高度即可保留原始宽高比。单色图标默认白色，适合放在深色背景上。通过 `<img>` 引用时，页面的 `color` 不会传入 SVG。需要改色时，可以从预览站下载调色后的文件，或使用下方组件
 
-## 在 Vue 中使用
+## 安装
 
-使用 Vue 3.5 及以上的 3.x 版本，组件以 ES 模块提供，附带 TypeScript 类型声明
+在已有项目中从 npm 安装
 
-### 安装
+```sh
+npm install roco-icons
+```
 
-在已有的 Vue 项目中，可以通过 Git 安装
+安装包包含独立 SVG、图标索引和各框架编译后的组件与类型声明。各框架运行时由应用提供，`roco-icons` 的五个框架依赖均为可选对等依赖，不会额外安装其他框架
+
+也可以通过 Git 安装
 
 ```sh
 npm install "git+https://github.com/Gamma12138/roco-icons.git"
 ```
 
-需要固定版本时，在地址末尾追加 `#` 和提交哈希。从 Git 安装时，npm 需要执行 `prepare` 来构建组件
+需要固定版本时，在地址末尾追加 `#` 和提交哈希。从 Git 安装时，npm 会临时安装开发依赖并执行 `prepare` 构建组件
 
-### 使用本地安装包
-
-安装环境禁用脚本时，可以在允许构建的环境中进入图标库根目录打包
+安装环境禁用脚本或需要离线安装时，可以进入图标库根目录打包
 
 ```sh
 npm ci
 npm pack
 ```
 
-在与 `roco-icons` 同级的 Vue 项目根目录安装。以下示例使用当前版本的文件名，其他版本以 `npm pack` 输出为准
+在与 `roco-icons` 同级的目标项目中安装。以下文件名以当前版本为例，其他版本以 `npm pack` 输出为准
 
 ```sh
 npm install ../roco-icons/roco-icons-1.0.0.tgz
 ```
 
-### 固定图标
+| 框架 | 导入入口 | 运行要求 | 静态导入 | 动态加载 |
+| --- | --- | --- | :---: | :---: |
+| Vue | `roco-icons/vue`、`roco-icons/vue/dynamic` | Vue 3.5 及以上的 3.x | ✓ | ✓ |
+| React | `roco-icons/react`、`roco-icons/react/dynamic` | React 18 或 19 | ✓ | 仅客户端 |
+| Preact | `roco-icons/react` | Preact 10.11 及以上，低于 12 | ✓ | — |
+| Solid | `roco-icons/solid` | Solid 1.9.16 及以上，低于 2 | ✓ | — |
+| Svelte | `roco-icons/svelte` | Svelte 5.20 及以上，低于 6 | ✓ | — |
 
-图标在编写页面时已确定，可以直接导入对应组件。下面的草系图标保留原色，速度图标显示为蓝色
+静态入口适合页面中固定使用的图标，单项导入只加载该项组件。需要根据数据选择图标时，Vue 和 React 可以分别使用各自的动态入口
+
+## 在 Vue 中使用
+
+Vue 实例继续使用现有的 `roco-icons/vue` 和 `roco-icons/vue/dynamic`，组件名称、属性与类型保持兼容。下面的草系图标保留原色，速度图标显示为蓝色
 
 ```vue
 <script setup>
@@ -67,9 +83,7 @@ import { TypeGrass, StatSpeed } from 'roco-icons/vue'
 </template>
 ```
 
-### 按名称加载
-
-图标由数据决定时，给 `RocoIcon` 传入索引中的 `id`。例如修改下拉框选项时，组件会按需加载对应属性图标
+由数据决定图标时，给 `RocoIcon` 传入索引中的 `id`
 
 ```vue
 <script setup lang="ts">
@@ -91,12 +105,134 @@ const selected = ref<IconName>('types/grass')
 </template>
 ```
 
-| 参数 | 用法 |
-| --- | --- |
-| `size` | 设置高度，宽度按比例计算。省略时使用原始尺寸。像素值写作 `:size="32"`，相对单位可写作 `size="1.5em"` |
-| `color` | 仅对索引中 `mono: true` 的 82 张单色图标生效。默认白色，彩色图标保留原色 |
-| `label` | 提供无障碍名称。图标旁已有同义文字时可省略，组件默认对读屏软件隐藏 |
-| `name` | 仅 `RocoIcon` 必填，格式为 `分类/名称`。名称无效或加载失败时可通过 `fallback` 插槽提供替代内容 |
+## 在 React 中使用
+
+React 18 和 19 可以使用静态组件。组件以 ES 模块提供，附带 TypeScript 类型声明
+
+```tsx
+import { TypeGrass, StatSpeed } from 'roco-icons/react'
+
+export function PartyIcons() {
+  return (
+    <div>
+      <TypeGrass size={32} label="草系" />
+      <StatSpeed size={24} color="#2866ff" label="速度" />
+    </div>
+  )
+}
+```
+
+图标由数据决定时使用 `roco-icons/react/dynamic`。动态组件在浏览器挂载后加载图标，仅支持客户端渲染。服务端渲染时输出等尺寸占位，首屏 HTML 需要完整图标时使用静态组件
+
+```tsx
+'use client'
+
+import { RocoIcon } from 'roco-icons/react/dynamic'
+
+export function DynamicIcon() {
+  return <RocoIcon name="types/fire" size={32} fallback={<span>暂无图标</span>} />
+}
+```
+
+Next.js App Router 中，动态入口需要在客户端组件中使用。`fallback` 会在加载期间或加载失败时显示。省略 `fallback` 时显示等尺寸占位，布局保持稳定。动态入口包含按名称索引的加载表，静态入口不引用这张表
+
+## 在 Preact 中使用
+
+Preact 通过 [官方 React 兼容层](https://preactjs.com/guide/v10/getting-started/)复用 `roco-icons/react`，只提供静态组件
+
+```tsx
+import { TypeGrass, TypeFire } from 'roco-icons/react'
+
+export function Attributes() {
+  return (
+    <div>
+      <TypeGrass size={32} label="草系" />
+      <TypeFire size={40} color="#ff8800" label="火系" />
+    </div>
+  )
+}
+```
+
+使用 Vite 时，`@preact/preset-vite` 默认配置 `react` 和 `react-dom` 到 `preact/compat` 的别名。其他构建工具需要按 Preact 指南配置运行时别名
+
+使用 TypeScript 7 时，可以在 `tsconfig.json` 中把包的类型导入映射到 Preact 兼容层。TypeScript 7 已移除 `baseUrl`，`paths` 直接相对于配置文件解析
+
+```json
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "paths": {
+      "react": ["./node_modules/preact/compat/"],
+      "react-dom": ["./node_modules/preact/compat/"]
+    }
+  }
+}
+```
+
+## 在 Solid 中使用
+
+Solid 使用独立的适配层，支持响应式属性更新。当前版本支持 Solid 1.9.16 及以上、2.0 以下的 1.x 版本
+
+```tsx
+import { TypeGrass, StatSpeed } from 'roco-icons/solid'
+
+export function PartyIcons() {
+  return (
+    <div>
+      <TypeGrass size={32} label="草系" />
+      <StatSpeed size={24} color="#2866ff" label="速度" />
+    </div>
+  )
+}
+```
+
+Solid 使用 `class` 设置样式类。打包入口会按运行环境选择浏览器构建或服务端构建，服务端输出可用于 `renderToString`
+
+## 在 Svelte 中使用
+
+Svelte 5 按需导入编译后的组件，行为与其他框架一致
+
+```svelte
+<script lang="ts">
+  import { TypeGrass, StatSpeed } from 'roco-icons/svelte'
+</script>
+
+<TypeGrass size={32} label="草系" />
+<StatSpeed size={24} color="#2866ff" label="速度" />
+```
+
+使用 TypeScript 7 运行 `svelte-check` 时，安装 `@sveltejs/ts-content-mapper` 并在 `tsconfig.json` 顶层配置。该配置与项目根目录 [tsconfig.json](tsconfig.json) 中的 `contentMappers` 结构一致
+
+```sh
+npm install --save-dev @sveltejs/ts-content-mapper
+```
+
+```json
+{
+  "contentMappers": [
+    { "package": "@sveltejs/ts-content-mapper" }
+  ]
+}
+```
+
+组件会区分浏览器与服务端构建。SvelteKit 等服务端渲染环境从服务端入口生成 HTML，客户端入口负责挂载和水合
+
+## 组件属性
+
+五种框架使用相同的图标名称、尺寸、配色和无障碍规则
+
+| 参数 | 类型 | 用法 |
+| --- | --- | --- |
+| `size` | `number \| string` | 设置高度，宽度按原始比例计算。省略时使用索引中的原始高度 |
+| `color` | `string` | 仅对索引中 `mono: true` 的 82 张单色图标生效。默认白色，彩色图标保留原色 |
+| `label` | `string` | 提供无障碍名称，输出 `role="img"` 和 `aria-label`。省略时对读屏软件隐藏 |
+| `name` | `IconName` | 仅动态 `RocoIcon` 必填，格式为 `分类/名称`。加载期间或失败后的回退由各框架接口提供 |
+| 其他 SVG 属性 | 对应框架的原生属性 | 可以传入 `class`、`className`、`style`、事件等。`color`、`size` 和 `label` 由组件统一处理 |
+
+Vue 的 `RocoIcon` 使用 `fallback` 插槽提供回退内容。React 的 `RocoIcon` 使用名为 `fallback` 的属性，类型为 `ReactNode`。无效名称和加载失败均会显示回退内容，加载失败后再次选择该图标会重新请求
+
+组件为每个实例的 SVG 内部引用添加独立前缀。同一页面多次使用带渐变、裁剪或遮罩的图标时，引用不会互相覆盖
 
 ## 查找图标
 
@@ -128,7 +264,9 @@ npm ci
 npm run site:dev
 ```
 
-预览站支持中文、英文标识和拼音搜索。例如输入「速度」、`speed` 或 `sudu`，选择图标后可以调整尺寸、背景和单色图标的颜色，复制 SVG、路径或 Vue 代码。下载的文件保留所选尺寸和颜色，背景只用于预览
+预览站支持中文、英文标识和拼音搜索。例如输入「速度」、`speed` 或 `sudu`。选择图标后可以调整尺寸、背景和单色图标的颜色，复制 SVG、路径或组件代码
+
+使用方式区域可以切换 Vue、React、Preact、Solid、Svelte。Vue 和 React 提供静态与动态示例，Preact、Solid、Svelte 提供静态示例。预览站会记住上次选择的框架。React 动态示例标明仅限客户端，Preact 示例提供兼容配置链接。下载的文件保留所选尺寸和颜色，背景只用于预览
 
 ### 静态部署
 
@@ -142,6 +280,40 @@ npm run site:preview
 ```
 
 将 `site-dist/` 内的全部文件部署到其他静态服务器时，保留 `assets/` 和 `icons/` 的目录结构。站点使用相对资源路径，支持域名根目录和子目录部署
+
+## 本地开发与校验
+
+首次拉取或锁文件变化后运行 `npm ci`。`prepare` 会生成全部框架组件。修改源文件或构建工具后运行
+
+```sh
+npm run build
+npm test
+npm run site:build
+```
+
+`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、352 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
+
+## 发布到 npm
+
+发布包来源于仓库的当前版本。`npm publish` 会执行 `prepublishOnly`，先构建组件并运行完整测试
+
+首次发布由维护者在本地手动完成，需要已登录拥有发布权限的 npm 账号
+
+```sh
+npm login
+npm whoami
+npm publish --access public
+```
+
+首次发布成功后，在 npm 的 `roco-icons` 包设置中配置 Trusted Publisher，选择 GitHub Actions，填写组织或用户 `Gamma12138`、仓库 `roco-icons` 和工作流文件名 `publish-npm.yml`。后续发布使用账号的 OIDC 身份，不需要保存 npm Token
+
+后续版本流程
+
+1. 更新 `package.json` 与锁文件中的版本号，提交并推送到 `main`
+2. 在 GitHub Actions 中选择 [Publish npm package](.github/workflows/publish-npm.yml)，对 `main` 手动运行工作流
+3. 工作流安装锁定依赖，运行测试，确认目标版本尚未发布，再发布到 `registry.npmjs.org`
+
+推送分支和创建 Git 标签不会触发 npm 发布。GitHub Pages 部署保持原有流程
 
 ## 素材说明
 

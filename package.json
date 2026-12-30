@@ -1,15 +1,17 @@
 {
   "name": "roco-icons",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
   "files": [
     "NOTICE.md",
+    "README.md",
+    "LICENSE",
     "icons",
     "catalog.json",
-    "dist/vue"
+    "dist"
   ],
   "exports": {
     "./icons/*": "./icons/*",
@@ -22,29 +24,96 @@
       "types": "./dist/vue/dynamic.d.ts",
       "import": "./dist/vue/dynamic.js"
     },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "import": "./dist/react/index.js"
+    },
+    "./react/dynamic": {
+      "types": "./dist/react/dynamic.d.ts",
+      "import": "./dist/react/dynamic.js"
+    },
+    "./solid": {
+      "types": "./dist/solid/index.d.ts",
+      "node": "./dist/solid/server/index.js",
+      "browser": "./dist/solid/client/index.js",
+      "default": "./dist/solid/client/index.js"
+    },
+    "./svelte": {
+      "types": "./dist/svelte/index.d.ts",
+      "browser": "./dist/svelte/client/index.js",
+      "default": "./dist/svelte/server/index.js"
+    },
     "./package.json": "./package.json"
   },
   "scripts": {
     "generate": "node tools/generate.mjs",
-    "prepare": "npm run build:vue",
+    "prepare": "npm run build",
     "build:vue": "node tools/vue.mjs",
+    "build:react": "node tools/react.mjs",
+    "build:solid": "node tools/solid.mjs",
+    "build:svelte": "node tools/svelte.mjs",
+    "build": "node tools/build.mjs",
     "site:dev": "vite site",
     "site:build": "vite build site --base ./ --outDir ../site-dist --emptyOutDir",
     "site:preview": "vite preview site --outDir ../site-dist",
     "verify": "node tools/generate.mjs --check && node tests/verify.mjs",
-    "test": "npm run verify && tsc --noEmit --runExternalCode"
+    "test": "npm run verify && tsc --noEmit --runExternalCode && node tests/frameworks.test.mjs && node --conditions=browser tests/client-frameworks.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
   },
   "peerDependencies": {
-    "vue": "^3.5.0"
+    "vue": "^3.5.0",
+    "react": ">=18.0.0 <20.0.0",
+    "preact": ">=10.11.0 <12.0.0",
+    "solid-js": ">=1.9.16 <2.0.0",
+    "svelte": ">=5.20.0 <6.0.0"
   },
   "devDependencies": {
+    "@babel/core": "^7.29.21",
     "@lucide/vue": "^1.96.0",
+    "@preact/preset-vite": "^2.10.6",
+    "@sveltejs/vite-plugin-svelte": "^6.2.4",
     "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/content-mapper": "4.0.0-alpha.20",
+    "babel-preset-solid": "^1.9.19",
+    "happy-dom": "^21.0.4",
     "pinyin-pro": "^3.29.5",
+    "preact": "^11.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "solid-js": "^1.9.21",
+    "svelte": "^5.63.1",
     "typescript": "^7.1.2",
     "vite": "^7.2.0",
+    "vite-plugin-solid": "^2.11.10",
     "vue": "^3.5.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "preact": {
+      "optional": true
+    },
+    "solid-js": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gamma12138/roco-icons.git"
   }
 }
