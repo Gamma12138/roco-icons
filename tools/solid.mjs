@@ -1,6 +1,5 @@
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
-import { transformSync } from '@babel/core'
-import solidPreset from 'babel-preset-solid'
+import { transform } from '@solidjs/compiler'
 const catalog = JSON.parse(readFileSync('catalog.json','utf8'))
 const out='dist/solid/'
 rmSync(out,{recursive:true,force:true})
@@ -11,9 +10,8 @@ const exportsList=[], types=[]
 for(const mode of ['client','server']){
   const directory=out+mode+'/'
   mkdirSync(directory,{recursive:true})
-  const generated=transformSync(source,{
-    filename:'runtime.jsx', configFile:false, babelrc:false, sourceType:'module',
-    presets:[[solidPreset,{generate:mode==='client'?'dom':'ssr',hydratable:true}]],
+  const generated=transform(source,{
+    filename:'runtime.jsx', generate:mode==='client'?'dom':'ssr', hydratable:true,
   })
   writeFileSync(directory+'runtime.js',generated.code+'\n')
   const save=(path,lines)=>writeFileSync(directory+path,lines.join('\n')+'\n')
@@ -29,6 +27,7 @@ for(const mode of ['client','server']){
   }
   save('index.js',exportsList)
 }
-writeFileSync(out+'index.d.ts',["import type { Component, JSX } from 'solid-js'",
+writeFileSync(out+'index.d.ts',["import type { Component } from 'solid-js'",
+ "import type { JSX } from '@solidjs/web'",
  "export type IconProps = Omit<JSX.SvgSVGAttributes<SVGSVGElement>,'color'> & {size?: number|string; color?: string; label?: string}",
  ...types].join('\n')+'\n')

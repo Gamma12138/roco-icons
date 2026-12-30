@@ -4,10 +4,10 @@
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
 [![React >=18 <20](https://img.shields.io/badge/React-%3E%3D18%20%3C20-61dafb?style=flat&logo=react&logoColor=20232a)](package.json)
 [![Preact >=10.11 <12](https://img.shields.io/badge/Preact-%3E%3D10.11%20%3C12-673ab8?style=flat&logo=preact&logoColor=white)](package.json)
-[![Solid >=1.9.16 <2](https://img.shields.io/badge/Solid-%3E%3D1.9.16%20%3C2-446b9e?style=flat&logo=solid&logoColor=white)](package.json)
+[![Solid >=2.0.6 <3](https://img.shields.io/badge/Solid-%3E%3D2.0.6%20%3C3-446b9e?style=flat&logo=solid&logoColor=white)](package.json)
 [![Svelte ^5.20.0](https://img.shields.io/badge/Svelte-%5E5.20.0-ff3e00?style=flat&logo=svelte&logoColor=white)](package.json)
 [![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
-[![Vite 7.3.8](https://img.shields.io/badge/Vite-7.3.8-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
+[![Vite 8.4.6](https://img.shields.io/badge/Vite-8.4.6-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
 《洛克王国：世界》非官方图标库，收录 22 类、352 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
 
@@ -55,7 +55,7 @@ npm pack
 在与 `roco-icons` 同级的目标项目中安装。以下文件名以当前版本为例，其他版本以 `npm pack` 输出为准
 
 ```sh
-npm install ../roco-icons/roco-icons-0.1.1.tgz
+npm install ../roco-icons/roco-icons-0.2.0.tgz
 ```
 
 | 框架 | 导入入口 | 运行要求 | 静态导入 | 动态加载 |
@@ -63,7 +63,7 @@ npm install ../roco-icons/roco-icons-0.1.1.tgz
 | Vue | `roco-icons/vue`、`roco-icons/vue/dynamic` | Vue 3.5 及以上的 3.x | ✓ | ✓ |
 | React | `roco-icons/react`、`roco-icons/react/dynamic` | React 18 或 19 | ✓ | 仅客户端 |
 | Preact | `roco-icons/react` | Preact 10.11 及以上，低于 12 | ✓ | — |
-| Solid | `roco-icons/solid` | Solid 1.9.16 及以上，低于 2 | ✓ | — |
+| Solid | `roco-icons/solid` | Solid 2.0.6 及以上，低于 3 | ✓ | — |
 | Svelte | `roco-icons/svelte` | Svelte 5.20 及以上，低于 6 | ✓ | — |
 
 静态入口适合页面中固定使用的图标，单项导入只加载该项组件。需要根据数据选择图标时，Vue 和 React 可以分别使用各自的动态入口
@@ -172,7 +172,7 @@ export function Attributes() {
 
 ## 在 Solid 中使用
 
-Solid 使用独立的适配层，支持响应式属性更新。当前版本支持 Solid 1.9.16 及以上、2.0 以下的 1.x 版本
+Solid 使用独立的适配层，支持响应式属性更新。当前版本支持 Solid 2.0.6 及以上、3.0 以下的 2.x 版本，应用需要同时安装 `solid-js` 和 `@solidjs/web`
 
 ```tsx
 import { TypeGrass, StatSpeed } from 'roco-icons/solid'
@@ -187,7 +187,9 @@ export function PartyIcons() {
 }
 ```
 
-Solid 使用 `class` 设置样式类。打包入口会按运行环境选择浏览器构建或服务端构建，服务端输出可用于 `renderToString`
+Solid 项目使用官方 `@solidjs/vite-plugin` 编译 JSX。该插件要求 Node.js 22.12 或更高版本和 Vite 8 或 9。TypeScript 配置将 `jsxImportSource` 设为 `@solidjs/web`
+
+Solid 使用 `class` 设置样式类。打包入口会按运行环境选择浏览器构建或服务端构建，服务端输出可用于 `@solidjs/web` 的 `renderToString`
 
 ## 在 Svelte 中使用
 

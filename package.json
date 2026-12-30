@@ -1,6 +1,6 @@
 {
   "name": "roco-icons",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "《洛克王国：世界》非官方 SVG 图标库，收录 352 张重绘图标，支持 Vue、React、Preact、Solid 和 Svelte 组件",
   "private": false,
   "license": "MIT",
@@ -76,31 +76,33 @@
     "vue": "^3.5.0",
     "react": ">=18.0.0 <20.0.0",
     "preact": ">=10.11.0 <12.0.0",
-    "solid-js": ">=1.9.16 <2.0.0",
+    "solid-js": ">=2.0.6 <3.0.0",
+    "@solidjs/web": ">=2.0.6 <3.0.0",
     "svelte": ">=5.20.0 <6.0.0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.21",
     "@lucide/vue": "^1.96.0",
     "@preact/preset-vite": "^2.10.6",
-    "@sveltejs/vite-plugin-svelte": "^6.2.4",
+    "@solidjs/compiler": "^2.0.5",
+    "@solidjs/vite-plugin": "^3.0.1",
+    "@solidjs/web": "^2.0.6",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^5.2.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/content-mapper": "4.0.0-alpha.20",
-    "babel-preset-solid": "^1.9.19",
     "happy-dom": "^21.0.4",
     "pinyin-pro": "^3.29.5",
     "preact": "^11.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "solid-js": "^1.9.21",
+    "solid-js": "^2.0.6",
     "svelte": "^5.63.1",
     "typescript": "^7.1.2",
-    "vite": "^7.2.0",
-    "vite-plugin-solid": "^2.11.10",
+    "vite": "^8.4.6",
     "vue": "^3.5.0"
   },
   "peerDependenciesMeta": {
@@ -114,6 +116,9 @@
       "optional": true
     },
     "solid-js": {
+      "optional": true
+    },
+    "@solidjs/web": {
       "optional": true
     },
     "svelte": {
