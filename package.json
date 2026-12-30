@@ -1,8 +1,20 @@
 {
   "name": "roco-icons",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "description": "《洛克王国：世界》非官方 SVG 图标库，收录 352 张重绘图标，支持 Vue、React、Preact、Solid 和 Svelte 组件",
   "private": false,
   "license": "MIT",
+  "keywords": [
+    "roco-icons",
+    "洛克王国世界",
+    "svg",
+    "icons",
+    "vue",
+    "react",
+    "preact",
+    "solid",
+    "svelte"
+  ],
   "type": "module",
   "sideEffects": false,
   "files": [
@@ -115,5 +127,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Gamma12138/roco-icons.git"
+  },
+  "homepage": "https://gamma12138.github.io/roco-icons/",
+  "bugs": {
+    "url": "https://github.com/Gamma12138/roco-icons/issues"
   }
 }

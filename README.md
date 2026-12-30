@@ -55,7 +55,7 @@ npm pack
 在与 `roco-icons` 同级的目标项目中安装。以下文件名以当前版本为例，其他版本以 `npm pack` 输出为准
 
 ```sh
-npm install ../roco-icons/roco-icons-0.1.0.tgz
+npm install ../roco-icons/roco-icons-0.1.1.tgz
 ```
 
 | 框架 | 导入入口 | 运行要求 | 静态导入 | 动态加载 |
@@ -292,28 +292,6 @@ npm run site:build
 ```
 
 `npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、352 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
-
-## 发布到 npm
-
-发布包来源于仓库的当前版本。`npm publish` 会执行 `prepublishOnly`，先构建组件并运行完整测试
-
-首次发布由维护者在本地手动完成，需要已登录拥有发布权限的 npm 账号
-
-```sh
-npm login
-npm whoami
-npm publish --access public
-```
-
-首次发布成功后，在 npm 的 `roco-icons` 包设置中配置 Trusted Publisher，选择 GitHub Actions，填写组织或用户 `Gamma12138`、仓库 `roco-icons` 和工作流文件名 `publish-npm.yml`。后续发布使用账号的 OIDC 身份，不需要保存 npm Token
-
-后续版本流程
-
-1. 更新 `package.json` 与锁文件中的版本号，提交并推送到 `main`
-2. 在 GitHub Actions 中选择 [Publish npm package](.github/workflows/publish-npm.yml)，对 `main` 手动运行工作流
-3. 工作流安装锁定依赖，运行测试，确认目标版本尚未发布，再发布到 `registry.npmjs.org`
-
-推送分支和创建 Git 标签不会触发 npm 发布。GitHub Pages 部署保持原有流程
 
 ## 素材说明
 
