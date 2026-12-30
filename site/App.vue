@@ -46,9 +46,12 @@ const dense=ref(false), mobileNav=ref(false), mobileDetail=ref(false)
 const current=ref(all[0])
 const title=computed(()=> group.value==='all'?'全部图标':group.value==='saved'?'我的收藏':groupName(group.value))
 const normalize = (s:string)=>s.toLowerCase().replace(/[-_\s./·]/g,'')
+const shinyNightmareNames = ['异色污染','污染异色','异色噩梦','噩梦异色','yisewuran','wuranyise','yiseemeng','emengyise']
+const searchTerm = computed(()=>normalize(query.value))
 const results=computed(()=>all.filter(i=>{
   if(group.value==='saved'?!saved.value.includes(i.id):group.value!=='all'&&groupOf(i)!==group.value) return false
-  return [i.name,i.id,i.component,i.pinyin,groupName(i.id)].some(key=>key&&normalize(key).includes(normalize(query.value)))
+  if(i.id.includes('/shiny-nightmare')&&shinyNightmareNames.some(name=>name.includes(searchTerm.value)))return true
+  return [i.name,i.id,i.component,i.pinyin,groupName(i.id)].some(key=>key&&normalize(key).includes(searchTerm.value))
 }))
 function favorite(id:string){
   saved.value=saved.value.includes(id)?saved.value.filter(x=>x!==id):[...saved.value,id]

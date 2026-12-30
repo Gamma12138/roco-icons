@@ -1,5 +1,13 @@
-<path d="M37 15H207q4 0 4 5v34q0 5-5 5H37Z" fill="#161625" transform="translate(1 4)"/><path d="M38 15H207q4 0 4 5v34q0 5-5 5H38Z" fill="#ff369e"/><path d="M196 15h10q5 0 5 5v13Z" fill="#b23376"/><g transform="translate(2 3)" style="filter:brightness(0.15)">
-<circle cx="30" cy="32" r="28" fill="#f1ebda"/><circle cx="63" cy="51" r="15.3" fill="#f1ebda"/>
-</g><circle cx="30" cy="32" r="28" fill="#f1ebda"/><circle cx="63" cy="51" r="15.3" fill="#f1ebda"/><g transform="translate(-1 -3)">
-{{art/marks/nightmare}}
+<path fill="#272727" d="M38 17.5H208Q213 17.5 213 22.5V56Q213 61 208 61H38Z"/>
+<path fill="#ff36a2" d="M38 13.5H204Q209 13.5 209 18.5V51.5Q209 56.5 204 56.5H38Z"/>
+<path fill="#b53a79" d="M194 13.5H204Q209 13.5 209 18.5V31Z"/>
+<defs>
+  <g id="bubbles" transform="translate(31.5 31) rotate(5.8) translate(-31.4 -40.8)">
+    {{art/marks/nightmare}}
+  </g>
+</defs>
+<g stroke-width="9.6" stroke-linejoin="round">
+  <use href="#bubbles" stroke="#272727" x="2" y="3.8"/>
+  <use href="#bubbles" stroke="#f7f0e4"/>
 </g>
+<use href="#bubbles"/>
