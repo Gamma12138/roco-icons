@@ -1,0 +1,35 @@
+{
+  "colors": {
+    "blue": ["蓝", "#3c32cf"],
+    "green": ["绿", "#83d256"],
+    "cyan": ["青", "#3ed7d7"],
+    "purple": ["紫", "#b869ed"],
+    "red": ["红", "#e5576f"],
+    "orange": ["橙", "#f9c924"],
+    "light-blue": ["浅蓝", "#bac8fb"],
+    "light-green": ["浅绿", "#aedfae"],
+    "light-cyan": ["浅青", "#a8e5e5"],
+    "light-purple": ["浅紫", "#dbbceb"],
+    "light-red": ["浅红", "#fdcdd3"],
+    "light-orange": ["浅橙", "#f1d397"]
+  },
+  "pairs": {
+    "blue": ["green", "cyan", "purple", "red", "orange"],
+    "green": ["cyan", "purple", "red", "orange"],
+    "cyan": ["purple", "red", "orange"],
+    "purple": ["red", "orange"],
+    "red": ["orange"],
+    "light-blue": ["blue", "green", "cyan", "purple", "red", "orange"],
+    "light-green": ["blue", "cyan", "purple", "red"],
+    "light-cyan": ["green", "purple", "red", "orange"],
+    "light-purple": ["cyan", "purple", "red", "orange"],
+    "light-red": ["blue", "purple", "orange"],
+    "light-orange": ["blue", "green", "cyan"]
+  },
+  "particles": {
+    "sparkle": "四角星",
+    "heart": "爱心",
+    "diamond": "方块",
+    "hollow-star": "镂空五角星"
+  }
+}

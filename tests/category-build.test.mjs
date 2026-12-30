@@ -4,9 +4,9 @@ import { fileURLToPath } from 'node:url'
 import { build } from 'vite'
 
 const catalog = JSON.parse(readFileSync('catalog.json', 'utf8'))
-const balls = catalog.filter(item => item.id.startsWith('guluqiu/')).map(item => item.component).sort()
-for (const framework of ['vue', 'react']) {
-  const input = fileURLToPath(import.meta.resolve('roco-icons/' + framework + '/dynamic/guluqiu'))
+async function checkCategory(framework, category) {
+  const expected = catalog.filter(item => item.id.startsWith(category + '/')).map(item => item.component).sort()
+  const input = fileURLToPath(import.meta.resolve('roco-icons/' + framework + '/dynamic/' + category))
   const { output } = await build({
     configFile: false,
     logLevel: 'error',
@@ -20,10 +20,13 @@ for (const framework of ['vue', 'react']) {
   assert.equal(lazy.length, 1, framework)
   const components = chunk => Object.keys(chunk.modules)
     .map(path => path.replaceAll('\\','/').match(/\/icons\/([^/]+)\.js$/)?.[1]).filter(Boolean).sort()
-  assert.deepEqual(components(lazy[0]), balls, framework)
+  assert.deepEqual(components(lazy[0]), expected, framework)
   for (const chunk of chunks) {
     if (chunk !== lazy[0]) assert.deepEqual(components(chunk), [], framework)
     assert(!chunk.code.includes('weather/'), framework)
   }
 }
-console.log('Vue 和 React 咕噜球分类入口均只生成一个图标分块')
+for (const framework of ['vue','react']) {
+  for (const group of ['guluqiu','chroma','chroma-cards']) await checkCategory(framework, group)
+}
+console.log('Vue 和 React 咕噜球、炫彩、常规色卡分类入口均只生成一个图标分块')

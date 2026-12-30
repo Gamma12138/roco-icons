@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="154" viewBox="0 0 280 154">
+  <defs>
+    <path id="chroma-pollution-card-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-pollution-card-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  </defs>
+  <g transform="translate(.5 0)">
+    <use href="#chroma-pollution-card-base" fill="#cd4579"/>
+    <use href="#chroma-pollution-card-wave" fill="#772478"/>
+  </g>
+  <g fill="#cd4579">
+    <circle cx="81.5" cy="56.5" r="35"/>
+    <circle cx="168.5" cy="27" r="9.5"/>
+    <circle cx="219" cy="64" r="14.5"/>
+    <circle cx="187" cy="98.5" r="24"/>
+  </g>
+  <g fill="#772478">
+    <circle cx="81.5" cy="56.5" r="26"/>
+    <circle cx="68.5" cy="119" r="19"/>
+    <circle cx="126" cy="109.5" r="11.5"/>
+  </g>
+</svg>

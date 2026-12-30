@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="154" viewBox="0 0 280 154">
+  <defs>
+    <path id="chroma-cards-light-red-purple-heart-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-cards-light-red-purple-heart-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  </defs>
+  <g transform="translate(.5 0)">
+    <use href="#chroma-cards-light-red-purple-heart-base" fill="#b869ed"/>
+    <use href="#chroma-cards-light-red-purple-heart-wave" fill="#fdcdd3"/>
+  </g>
+  <g fill="#f5eee3">
+    <defs><g id="chroma-cards-light-red-purple-heart-heart"><path d="M32 11C20-10 1 4 1 17.2C1 24.8 4 28.4 13 38C19 44.4 25 49.9 30 54Q32 55.7 34 54C39 49.9 45 44.4 51 38C60 28.4 63 24.8 63 17.2C63 4 44-10 32 11Z"/></g></defs>
+  <use href="#chroma-cards-light-red-purple-heart-heart" transform="translate(55.2 40.6) scale(.48 .5) translate(-32 -28)"/>
+  <use href="#chroma-cards-light-red-purple-heart-heart" transform="translate(62.3 108.8) scale(.74 .76) translate(-32 -28)"/>
+  <use href="#chroma-cards-light-red-purple-heart-heart" transform="translate(124.6 69.8) scale(1.02) translate(-32 -28)"/>
+  <use href="#chroma-cards-light-red-purple-heart-heart" transform="translate(191.8 95.7) scale(.6 .61) translate(-32 -28)"/>
+  <use href="#chroma-cards-light-red-purple-heart-heart" transform="translate(222.7 45.7) scale(.59 .61) translate(-32 -28)"/>
+  <use href="#chroma-cards-light-red-purple-heart-heart" transform="translate(229.8 124.7) scale(.34 .35) translate(-32 -28)"/>
+  </g>
+</svg>

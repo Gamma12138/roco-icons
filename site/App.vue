@@ -7,7 +7,7 @@ import {
   Sparkles, BookOpen, MapPin, Orbit, CircleDot, PawPrint, Zap, Activity,
   Sword, Shield, HeartPulse, WandSparkles, CloudSun, Compass, SlidersHorizontal,
   Star, RotateCcw, Copy, Download, Check, Menu,
-  Layers, Grid2X2, Grid3X3, SwatchBook
+  Palette, Layers, Grid2X2, Grid3X3, SwatchBook
 } from '@lucide/vue'
 import catalog from '../catalog.json'
 import logo from './logo.svg'
@@ -20,7 +20,8 @@ const sections = [
     ['flowers','花种',Flower2],['handbook','图鉴按钮',BookOpen],['marks','特殊标记',Star]
   ]],
   ['收集与探索',[
-    ['guluqiu','咕噜球',CircleDot],['chroma','炫彩',Sparkles],['map','地图导航',MapPin],
+    ['guluqiu','咕噜球',CircleDot],['chroma','炫彩',Sparkles],['chroma-cards','常规色卡',Palette],
+    ['map','地图导航',MapPin],
     ['management','精灵管理',SlidersHorizontal]
   ]],
   ['战斗',[
@@ -34,7 +35,7 @@ const groupName = (id:string) => groups.find(([key])=>key===id.split('/')[0])?.[
 const front=['types/grass','types/fire','types/water','types/light','types/electric','types/ice',
 'types/dragon','types/poison','types/earth','types/bug','types/wing','types/cute',
 'types/ghost','types/dark','types/normal','types/martial','types/mechanical','types/illusion']
-const order = ['types','bloodlines','guluqiu','marks','chroma','flowers','energy','map','weather','status','commands','skills','handbook','bloodline-labels','management','profile','stats','partners','symbols','enhance','resist','battle']
+const order = ['types','bloodlines','guluqiu','marks','chroma','chroma-cards','flowers','energy','map','weather','status','commands','skills','handbook','bloodline-labels','management','profile','stats','partners','symbols','enhance','resist','battle']
 const groupOf=(item:Entry)=>item.id.split('/')[0]
 const rank = (item:Entry)=>order.indexOf(groupOf(item))*100+front.indexOf(item.id)
 const all = [...catalog].sort((a,b)=>rank(a)-rank(b))
@@ -48,8 +49,16 @@ const title=computed(()=> group.value==='all'?'全部图标':group.value==='save
 const normalize = (s:string)=>s.toLowerCase().replace(/[-_\s./·]/g,'')
 const shinyNightmareNames = ['异色污染','污染异色','异色噩梦','噩梦异色','yisewuran','wuranyise','yiseemeng','emengyise']
 const searchTerm = computed(()=>normalize(query.value))
+const cardNames=all.filter(i=>groupOf(i)==='chroma-cards').map(i=>i.name.split('·'))
+const palettes=[...new Set(cardNames.map(([palette])=>palette))]
+const particles=[...new Set(cardNames.map(([,particle])=>particle))]
+const palette=ref(''), particle=ref('')
 const results=computed(()=>all.filter(i=>{
   if(group.value==='saved'?!saved.value.includes(i.id):group.value!=='all'&&groupOf(i)!==group.value) return false
+  if(group.value==='chroma-cards'){
+    if(palette.value&&!i.name.startsWith(palette.value+'·'))return false
+    if(particle.value&&!i.name.endsWith('·'+particle.value))return false
+  }
   if(i.id.includes('/shiny-nightmare')&&shinyNightmareNames.some(name=>name.includes(searchTerm.value)))return true
   return [i.name,i.id,i.component,i.pinyin,groupName(i.id)].some(key=>key&&normalize(key).includes(searchTerm.value))
 }))
@@ -58,7 +67,7 @@ function favorite(id:string){
   localStorage.setItem('saved',JSON.stringify(saved.value))
 }
 function selectGroup(key:string) {
-  query.value=''; group.value=key; mobileNav.value=false
+  query.value=''; palette.value=''; particle.value=''; group.value=key; mobileNav.value=false
   nextTick(()=>{if(results.value[0]) select(results.value[0],false)})
 }
 function select(item:Entry,open=true){
@@ -169,7 +178,7 @@ async function exportSVG(download:boolean){
 }
 function keydown(e:KeyboardEvent) {
   if(e.key==='Escape'){mobileNav.value=false;mobileDetail.value=false;input.value?.blur()}
-  if(e.key==='/'&&!['INPUT','TEXTAREA'].includes((e.target as HTMLElement).tagName)){
+  if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes((e.target as HTMLElement).tagName)){
     e.preventDefault();input.value?.focus()
   }
 }
@@ -202,6 +211,16 @@ onUnmounted(()=>{window.removeEventListener('hashchange',fromHash);window.remove
   <div class="line heading">
     <h1>{{ title }} <span>{{ results.length }}</span></h1>
     <div class="density"><button aria-label="宽松排列" :aria-pressed="!dense" @click="dense=false"><Grid2X2/></button><button aria-label="紧凑排列" :aria-pressed="dense" @click="dense=true"><Grid3X3/></button></div>
+  </div>
+  <div v-if="group==='chroma-cards'" class="card-filters">
+    <select v-model="palette" aria-label="色卡配色">
+      <option value="">全部配色</option>
+      <option v-for="name in palettes" :key="name" :value="name">{{ name }}</option>
+    </select>
+    <select v-model="particle" aria-label="色卡粒子">
+      <option value="">全部粒子</option>
+      <option v-for="name in particles" :key="name" :value="name">{{ name }}</option>
+    </select>
   </div>
   <div class="viewport" ref="grid">
     <div v-if="!results.length" class="empty"><Search/><strong>{{ group==='saved'&&!query?'暂无收藏':'未找到图标' }}</strong><button @click="selectGroup('all')">查看全部</button></div>

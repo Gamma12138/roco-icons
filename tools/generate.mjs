@@ -18,10 +18,39 @@ const offsets = JSON.parse(read('src/shared/offsets.json'))
 const plate = read('src/shared/bloodline-base.tpl')
 const inner = xml => xml.replace(/^<svg[^>]*>|<\/svg>$/g,'').trim()
 const cap = word => word[0].toUpperCase() + word.slice(1)
-const prefixes = {types:'type',bloodlines:'bloodline', 'bloodline-labels':'bloodline-label',
+const prefixes = {'chroma-cards':'chroma-card',types:'type',bloodlines:'bloodline', 'bloodline-labels':'bloodline-label',
  stats:'stat',partners:'partner',flowers:'flower',symbols:'symbol',skills:'skill',commands:'command',marks:'mark'}
+function expandTemplate(source) {
+  return source.replace(/\{\{([\w/-]+)\}\}/g, (_,part) => {
+    const content=inner(read((part.startsWith('art/')?'src/':'src/shared/')+part+'.svg'))
+    return part.startsWith('types/') ? content.replaceAll('fill="#f5eee3"','') : content
+  })
+}
+
+function buildChromaCards({colors, pairs, particles}) {
+  const template = read('src/shared/chroma-regular.tpl')
+  const patterns = Object.entries(particles).map(([key, name]) => ({
+    key, name, pattern: read('src/art/chroma/'+key+'-pattern.tpl')
+  }))
+  const cards = {}
+  for (const [top, bottoms] of Object.entries(pairs)) {
+    const [topName, topColor] = colors[top]
+    for (const bottom of bottoms) {
+      const [bottomName, bottomColor] = colors[bottom]
+      for (const {key, name, pattern} of patterns) {
+        const id = 'chroma-cards/'+top+'-'+bottom+'-'+key
+        if (Object.hasOwn(cards,id) || Object.hasOwn(records,id)) throw Error('重复色卡 '+id)
+        const body = template.replace('{{bottom}}',bottomColor).replace('{{top}}',topColor).replace('{{pattern}}',pattern)
+        cards[id] = [topName+bottomName+'·'+name, 280, 154, false, body]
+      }
+    }
+  }
+  return cards
+}
+
+const cards = buildChromaCards(JSON.parse(read('src/catalog/chroma-cards.json')))
 const list = []
-for (const [id, [name,width,height,mono]] of Object.entries(records)) {
+for (const [id, [name,width,height,mono,template]] of Object.entries({...records, ...cards})) {
   if (!/^[a-z][a-z0-9-]*\/[a-z0-9-]+$/.test(id)) throw Error(id)
   const [group,key] = id.split('/')
   const file = 'icons/'+id+'.svg'
@@ -38,10 +67,7 @@ for (const [id, [name,width,height,mono]] of Object.entries(records)) {
     const src = 'src/art/'+id
     if (existsSync(src+'.svg')) svg = read(src+'.svg')
     else {
-      const body=read(src+'.tpl').replace(/\{\{([\w/-]+)\}\}/g,(_,part)=>{
-        const content=inner(read((part.startsWith('art/')?'src/':'src/shared/')+part+'.svg'))
-        return part.startsWith('types/') ? content.replaceAll('fill="#f5eee3"','') : content
-      })
+      const body=expandTemplate(template ?? read(src+'.tpl'))
       svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'"'+(mono?' color="#fff" fill="currentColor"':'')+'>\n  '+body+'\n</svg>'
     }
   }

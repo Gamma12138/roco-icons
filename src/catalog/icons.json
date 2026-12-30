@@ -184,6 +184,7 @@
   "chroma/heart-pattern": ["爱心粒子层", 280, 154, true],
   "chroma/diamond-pattern": ["方块粒子层", 280, 154, true],
   "chroma/hollow-star-pattern": ["镂空五角星粒子层", 280, 154, true],
+  "chroma/pollution-card": ["污染色卡", 280, 154, false],
   "chroma/monochrome-card": ["黑白·炫彩色卡", 279, 154, false],
   "chroma/s1-card": ["暗夜拾光·炫彩色卡", 279, 154, false],
   "chroma/s2-card": ["狂欢怪谈·炫彩色卡", 279, 154, false],

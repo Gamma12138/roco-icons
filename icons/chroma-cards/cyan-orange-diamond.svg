@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="154" viewBox="0 0 280 154">
+  <defs>
+    <path id="chroma-cards-cyan-orange-diamond-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-cards-cyan-orange-diamond-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  </defs>
+  <g transform="translate(.5 0)">
+    <use href="#chroma-cards-cyan-orange-diamond-base" fill="#f9c924"/>
+    <use href="#chroma-cards-cyan-orange-diamond-wave" fill="#3ed7d7"/>
+  </g>
+  <g fill="#f5eee3">
+    <defs><g id="chroma-cards-cyan-orange-diamond-diamond"><path d="M26.4 1.8Q28 0 29.6 1.8L54.2 30.4Q55.6 32 54.2 33.6L29.6 62.2Q28 64 26.4 62.2L1.8 33.6Q.4 32 1.8 30.4Z"/></g></defs>
+  <use href="#chroma-cards-cyan-orange-diamond-diamond" transform="translate(56 33.5) scale(.51) translate(-28 -32)"/>
+  <use href="#chroma-cards-cyan-orange-diamond-diamond" transform="translate(62 106) scale(.78) translate(-28 -32)"/>
+  <use href="#chroma-cards-cyan-orange-diamond-diamond" transform="translate(124 66.2) scale(1.08 1.06) translate(-28 -32)"/>
+  <use href="#chroma-cards-cyan-orange-diamond-diamond" transform="translate(191.6 91.3) scale(.69 .68) translate(-28 -32)"/>
+  <use href="#chroma-cards-cyan-orange-diamond-diamond" transform="translate(223.1 42.8) scale(.63) translate(-28 -32)"/>
+  <use href="#chroma-cards-cyan-orange-diamond-diamond" transform="translate(229.6 122) scale(.38) translate(-28 -32)"/>
+  </g>
+</svg>

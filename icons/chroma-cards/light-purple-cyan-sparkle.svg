@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="154" viewBox="0 0 280 154">
+  <defs>
+    <path id="chroma-cards-light-purple-cyan-sparkle-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-cards-light-purple-cyan-sparkle-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  </defs>
+  <g transform="translate(.5 0)">
+    <use href="#chroma-cards-light-purple-cyan-sparkle-base" fill="#3ed7d7"/>
+    <use href="#chroma-cards-light-purple-cyan-sparkle-wave" fill="#dbbceb"/>
+  </g>
+  <g fill="#f5eee3">
+    <defs><g id="chroma-cards-light-purple-cyan-sparkle-sparkle"><path d="M19.42 1.6Q20 .3 20.58 1.6C24.37 20.1 26 24.77 38.22 31.4Q39.35 32 38.22 32.6C26 39.23 24.37 43.9 20.58 62.4Q20 63.7 19.42 62.4C15.63 43.9 14 39.23 1.78 32.6Q.65 32 1.78 31.4C14 24.77 15.63 20.1 19.42 1.6Z"/></g></defs>
+  <use href="#chroma-cards-light-purple-cyan-sparkle-sparkle" transform="translate(58.5 31.7) scale(.53 .52) translate(-20 -32)"/>
+  <use href="#chroma-cards-light-purple-cyan-sparkle-sparkle" transform="translate(61 105) scale(.96 .95) translate(-20 -32)"/>
+  <use href="#chroma-cards-light-purple-cyan-sparkle-sparkle" transform="translate(123.6 63.5) scale(1.47) translate(-20 -32)"/>
+  <use href="#chroma-cards-light-purple-cyan-sparkle-sparkle" transform="translate(190.5 94) scale(.88) translate(-20 -32)"/>
+  <use href="#chroma-cards-light-purple-cyan-sparkle-sparkle" transform="translate(224.2 42.7) scale(.75 .76) translate(-20 -32)"/>
+  <use href="#chroma-cards-light-purple-cyan-sparkle-sparkle" transform="translate(228.9 125.3) scale(.45) translate(-20 -32)"/>
+  </g>
+</svg>

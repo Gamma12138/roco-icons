@@ -32,3 +32,11 @@ createElement(ReactChroma, { name: card, size: 36, fallback: '暂无图标' })
 h(VueBall, { name: card })
 // @ts-expect-error 分类入口仅接受本分类的完整 ID
 createElement(ReactChroma, { name: ball })
+
+import { ChromaCardBlueGreenHeart, ChromaPollutionCard } from 'roco-icons/vue'
+import { RocoIcon as VueChromaCard } from 'roco-icons/vue/dynamic/chroma-cards'
+h(ChromaCardBlueGreenHeart, { size: 40 })
+h(ChromaPollutionCard, { size: 40 })
+h(VueChromaCard, { name: 'chroma-cards/light-purple-purple-hollow-star' })
+// @ts-expect-error 污染色卡不属于常规色卡
+h(VueChromaCard, { name: 'chroma/pollution-card' })
