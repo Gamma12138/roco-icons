@@ -4,7 +4,7 @@
   </g>
   <path fill="#4bb6dd" d="M20 17H150Q154 17 154 21V56Q154 60 150 60H20Q17 60 17 56V21Q17 17 20 17Z"/>
   <path fill="#399cc6" d="M139 17H150Q154 17 154 21V35Z"/>
-  <g transform="translate(-4.1 -10.4) scale(1.034)">
+  <g transform="translate(-3.45 -10.4) scale(1.034)">
   <g transform="translate(2.45 3.2)">
   <path fill="#22232a" d="M19 44 58 26 48 43 25 53Z"/>
   <path fill="#22232a" d="M18 43 28.7 32 31.65 18.7Q33.8 12.8 38.55 16.1L49 26.65 58.75 28.6Q47.75 42.2 26.6 49.7C18.7 49.8 15.55 47 18 43Z" stroke="#22232a" stroke-width="9" stroke-linejoin="round"/>

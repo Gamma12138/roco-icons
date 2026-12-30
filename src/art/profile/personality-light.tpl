@@ -9,7 +9,7 @@
   <g stroke="#182130" stroke-linejoin="round" stroke-width="6.2">
     <use href="#star" transform="translate(12.2 16.5) rotate(10) scale(.355)"/>
     <use href="#star" transform="translate(9.8 44.6) rotate(-12) scale(.365)"/>
-    <use href="#star" transform="translate(59.3 40.4) rotate(13) scale(.37)"/>
+    <use href="#star" transform="translate(58.95 40.4) rotate(13) scale(.37)"/>
   </g>
 </g>
 </g>

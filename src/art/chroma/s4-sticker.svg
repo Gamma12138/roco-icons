@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="49" height="51" viewBox="0 0 49 51">
-  <g transform="translate(1.85 2.45)" opacity=".9">
+  <g transform="translate(1.4 1.85)" opacity=".9">
   <g transform="translate(3.4 3) scale(.525 .536)">
   <path fill="#24242b" d="M28 2.75Q29.65-.95 32.6 2.5L43.8 13.95Q62.85 7.25 63.25 9.95T61 29.4Q78.2 39.2 76.8 42T60.5 52.65Q64.35 71 60.6 72.9 59.2 73.4 43.25 66.1 29.8 81.45 27.2 78.8T20.75 60.7Q2.1 59.7 1.65 56.2T11.75 39.1Q.5 22.9 3.65 20.85T22.05 18.75Z" stroke="#24242b" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
   </g>

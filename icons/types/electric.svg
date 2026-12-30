@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="56" height="57" viewBox="0 0 56 57">
-  <circle cx="27.9" cy="28.25" r="27.6" fill="#e5cb00"/>
+  <circle cx="28" cy="28.5" r="27.7" fill="#e5cb00"/>
   <g transform="translate(0 .5)">
   <path fill="#f5eee3" d="M30.35 7.9Q32.1 6 32.1 8.6V25.35H42.1Q44.15 25.35 42.55 27.45L25.45 47.3Q23.55 49.55 23.55 46.7V30.8H13.85Q11.5 30.8 13.3 28.65Z" fill-rule="evenodd"/>
   </g>

@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="62" height="58" viewBox="0 0 62 58">
-  <g transform="translate(1.85 3)">
+  <g transform="translate(1.35 .55) scale(.96)">
+  <g transform="translate(1.85 3.35)">
   <path fill="#282828" d="M10.75 15C5.75 10.65 11.25 2.5 21 4.55Q29.95-1.7 39.05 4.55C49 2.5 54.4 10.65 49.1 15Q49.45 19.1 54.2 21.9C62.9 28.1 59.8 43.75 49.1 49.85 39.5 55.45 20.25 55.45 10.8 49.85.15 43.75-3 28.1 5.75 21.9Q10.4 19.1 10.75 15Z" stroke="#282828" stroke-width="2.9" stroke-linejoin="round"/>
   </g>
   <path fill="#433f85" d="M10.75 15C5.75 10.65 11.25 2.5 21 4.55Q29.95-1.7 39.05 4.55C49 2.5 54.4 10.65 49.1 15Q49.45 19.1 54.2 21.9C62.9 28.1 59.8 43.75 49.1 49.85 39.5 55.45 20.25 55.45 10.8 49.85.15 43.75-3 28.1 5.75 21.9Q10.4 19.1 10.75 15Z" stroke="#f5eee3" stroke-width="2.9" stroke-linejoin="round"/>
-  <circle cx="29.95" cy="44.75" r="10.6" fill="#f5eee3"/>
+  <path fill="#f5eee3" d="M19.8 52.35A10.5 10.5 0 1 1 40.1 52.35Q29.95 54.35 19.8 52.35Z"/>
   <circle cx="21.95" cy="18.3" r="6.5" fill="#f5eee3"/>
   <circle cx="37.95" cy="18.3" r="6.5" fill="#f5eee3"/>
   <circle cx="21.95" cy="18.3" r="3.65" fill="#433f85"/>
   <circle cx="37.95" cy="18.3" r="3.65" fill="#433f85"/>
   <path fill="#f5eee3" d="M6.65 46Q5 36 10.55 29.2 6.75 44.35 14.3 50Z M53.25 46Q54.9 36 49.35 29.2 53.15 44.35 45.6 50Z M20 4.95Q27 3.4 29.95 8.1 32.9 3.4 39.9 4.95 34 6.1 29.95 11.45 26 6.1 20 4.95Z"/>
-  <path fill="none" d="M25 15.55H34.7L32.8 24 29.95 27 27.1 24Z" stroke="#f5eee3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path fill="none" d="M27.4 16H32.5L32.4 23 29.95 26 27.5 23Z" stroke="#f5eee3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

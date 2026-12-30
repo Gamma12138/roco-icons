@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="63" height="63" viewBox="0 0 63 63">
   <defs>
-    <clipPath id="rim"><circle cx="31.95" cy="31.4" r="31.3"/></clipPath>
+    <clipPath id="rim"><circle cx="31.5" cy="31.5" r="31.3"/></clipPath>
   </defs>
   <g clip-path="url(#rim)">
     <path fill="#46c7c9" d="M0 0H63V63H0Z"/>

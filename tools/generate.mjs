@@ -28,7 +28,11 @@ for (const [id, [name,width,height,mono]] of Object.entries(records)) {
   const component = (prefixes[group]??group).split('-').concat(key.split('-')).map(cap).join('')
   let svg
   if (palette[key] && ['types','bloodlines','bloodline-labels'].includes(group)) {
-    const vars = {width,height,base:palette[key],symbol:inner(read('src/shared/types/'+key+'.svg')),offset:offsets[key][Number(group==='bloodlines')]}
+    const vars = {
+      width, height, cx: width / 2, cy: height / 2, radius: Math.min(width, height) / 2 - .3,
+      base: palette[key], symbol: inner(read('src/shared/types/'+key+'.svg')),
+      offset: offsets[key][Number(group==='bloodlines')]
+    }
     svg = read('src/shared/'+group+'.tpl').replace('{{plate}}',plate).replace(/\{\{(\w+)\}\}/g, (_,n)=>vars[n])
   } else {
     const src = 'src/art/'+id

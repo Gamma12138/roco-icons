@@ -1,3 +1,3 @@
-<g transform="translate(-1 -1) scale(.465)">
+<g transform="translate(.65 .2) scale(.49)">
 {{art/handbook/shiny-active}}
 </g>

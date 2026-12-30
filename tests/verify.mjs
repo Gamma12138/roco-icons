@@ -33,6 +33,14 @@ for (const item of entries) {
   assert(xml.includes('viewBox="0 0 '+width+' '+height+'"'),id)
   assert(xml.includes('width="'+width+'" height="'+height+'"'),id)
   assert(/<(?:path|circle|ellipse|rect)\b/.test(xml),id)
+  if(id.startsWith('types/')){
+    const plate=xml.match(/<circle\b[^>]*>/)?.[0]
+    assert(plate,id)
+    const value=key=>Number(plate.match(new RegExp('\\b'+key+'="([^"]+)"'))?.[1])
+    assert.equal(value('cx'),width/2,id)
+    assert.equal(value('cy'),height/2,id)
+    assert(value('r')>0&&value('r')<=Math.min(width,height)/2,id)
+  }
   const names=ids(xml)
   for(const name of names){
     assert(!lookup.has(name),name)

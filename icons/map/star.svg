@@ -4,7 +4,7 @@
  C35.95 38.16 32.71 40.72 29.2 38.92L21.5 34.95L13.8 38.92
  C10.29 40.72 7.05 38.16 7.7 34.22L9.14 25.42L2.85 19.23
  C-.17 16.25 1.45 12.34 5.36 11.75L14.16 10.43L17.9 2.72C18.7 1.15 19.85.25 21.5.25Z"/></g></defs>
-<use href="#map-star-star" transform="translate(24.65 25.75) scale(.99)" fill="#262628" stroke="#262628" stroke-width="4.1"/>
+<use href="#map-star-star" transform="translate(24.65 25.3) scale(.99)" fill="#262628" stroke="#262628" stroke-width="4.1"/>
 <use href="#map-star-star" transform="translate(23.25 23.85) scale(1)" fill="#f5efdf" stroke="#262628" stroke-width="2.65"/>
 <use href="#map-star-star" transform="translate(23.25 23.85) scale(.445)" fill="#39393c" stroke="#262628" stroke-width="3.65"/>
 </svg>
