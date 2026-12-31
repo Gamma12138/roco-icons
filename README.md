@@ -55,7 +55,7 @@ npm pack
 在与 `roco-icons` 同级的目标项目中安装。以下文件名以当前版本为例，其他版本以 `npm pack` 输出为准
 
 ```sh
-npm install ../roco-icons/roco-icons-0.3.0.tgz
+npm install ../roco-icons/roco-icons-0.3.1.tgz
 ```
 
 | 框架 | 导入入口 | 运行要求 | 静态导入 | 动态加载 |

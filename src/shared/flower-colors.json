@@ -1,0 +1,20 @@
+{
+  "normal": { "bud": "#4489b2", "petals": "#2e4659" },
+  "grass": { "bud": "#55bb77", "petals": "#095c52" },
+  "fire": { "bud": "#de592b", "petals": "#99260f" },
+  "water": { "bud": "#68a9ff", "petals": "#324682" },
+  "light": { "bud": "#56c2ff", "petals": "#07679d" },
+  "earth": { "bud": "#987c48", "petals": "#5d3b2d" },
+  "ice": { "bud": "#65b0d9", "petals": "#115c87" },
+  "dragon": { "bud": "#e64c62", "petals": "#7a0103" },
+  "electric": { "bud": "#e5c801", "petals": "#926e26" },
+  "poison": { "bud": "#b867de", "petals": "#5e1f7b" },
+  "bug": { "bud": "#a1cc32", "petals": "#33631e" },
+  "martial": { "bud": "#ff9540", "petals": "#985d1f" },
+  "wing": { "bud": "#46c7c9", "petals": "#0e606e" },
+  "cute": { "bud": "#ff7eb0", "petals": "#91123b" },
+  "ghost": { "bud": "#914fe9", "petals": "#492d6d" },
+  "dark": { "bud": "#cf497b", "petals": "#77133a" },
+  "mechanical": { "bud": "#2fb9a3", "petals": "#0a6355" },
+  "illusion": { "bud": "#9cadfe", "petals": "#3d4575" }
+}

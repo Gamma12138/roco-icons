@@ -14,6 +14,8 @@ function emit(file, content) {
 }
 const records = JSON.parse(read('src/catalog/icons.json'))
 const palette = JSON.parse(read('src/shared/palette.json'))
+const flowerColors = JSON.parse(read('src/shared/flower-colors.json'))
+const flowerTemplate = read('src/shared/flowers.tpl')
 const offsets = JSON.parse(read('src/shared/offsets.json'))
 const plate = read('src/shared/bloodline-base.tpl')
 const inner = xml => xml.replace(/^<svg[^>]*>|<\/svg>$/g,'').trim()
@@ -67,7 +69,12 @@ for (const [id, [name,width,height,mono,template]] of Object.entries({...records
     const src = 'src/art/'+id
     if (existsSync(src+'.svg')) svg = read(src+'.svg')
     else {
-      const body=expandTemplate(template ?? read(src+'.tpl'))
+      let source = template
+      if (group === 'flowers' && flowerColors[key]) {
+        const {bud, petals} = flowerColors[key]
+        source = flowerTemplate.replaceAll('{{bud}}', bud).replace('{{petals}}', petals).replace('{{symbol}}', '{{types/'+key+'}}')
+      }
+      const body = expandTemplate(source ?? read(src+'.tpl'))
       svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'"'+(mono?' color="#fff" fill="currentColor"':'')+'>\n  '+body+'\n</svg>'
     }
   }
