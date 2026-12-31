@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="guluqiu-yuncai-lengjing-glass" x2="0" y2="1">
+      <stop stop-color="#7da5fb"/><stop offset=".32" stop-color="#c2dbf2"/><stop offset=".62" stop-color="#ffe992"/><stop offset="1" stop-color="#f6e5b7"/>
+    </linearGradient>
+    <linearGradient id="guluqiu-yuncai-lengjing-blue" x2="0" y2="1">
+      <stop stop-color="#247aff"/><stop offset=".49" stop-color="#3889ff"/><stop offset="1" stop-color="#dce4ed"/>
+    </linearGradient>
+    <g id="guluqiu-yuncai-lengjing-wing">
+      <path fill="#98acc9" d="M19.6 31Q27 32 32 38L27 47L29 51Q17 46 19.6 31Z"/>
+      <path fill="#dae5f1" d="M22 35L29 37L24 42Z"/>
+      <path fill="white" d="M23 38L26 39L24 41Z"/>
+      <path fill="#fff" d="M9 36C6 34 .6 36 .6 41C.6 46 5 48 11 47Q16 52 24 50L26 45C20 43 19 38 19 32Q13 32 9 36Z"/>
+    </g>
+  </defs>
+  <circle cx="32.2" cy="32" r="29.8" fill="url(#guluqiu-yuncai-lengjing-glass)"/>
+  <circle cx="32.2" cy="33.5" r="22.2" fill="url(#guluqiu-yuncai-lengjing-blue)" stroke="#fff" stroke-opacity=".54" stroke-width=".8"/>
+  <path fill="#ffeb00" d="M17 33Q16 27 26 26C31 16 34 17 39 26Q51 28 45 35L35 42H27Z"/>
+  <use href="#guluqiu-yuncai-lengjing-wing"/><use href="#guluqiu-yuncai-lengjing-wing" transform="translate(64 0) scale(-1 1)"/>
+  <path fill="#0072ff" d="M30.6 34.7Q32 32.6 33.4 34.7L36 38.8L40.4 41.2Q42.3 42.5 40.4 44L36 46.6L33.5 51Q32 53 30.5 51L28 46.6L23.6 44Q21.7 42.5 23.6 41.2L28 38.8Z"/>
+  <path fill="#75e5ff" d="M32 39L33.5 41.2L36 42.6L33.6 44.1L32 46.4L30.5 44.1L28.2 42.6L30.5 41.2Z"/>
+  <circle fill="#ffed00" cx="9.7" cy="24.6" r="1.8"/>
+  <circle fill="#ff9fe9" cx="36.5" cy="9.8" r="1.9"/>
+  <circle fill="#fda7ff" cx="25" cy="18.8" r="1.15"/>
+  <circle fill="#fff" cx="26" cy="8.8" r=".95"/>
+</svg>

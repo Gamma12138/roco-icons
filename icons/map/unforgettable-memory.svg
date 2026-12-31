@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57" height="66" viewBox="0 0 57 66">
+  <defs>
+    <linearGradient id="map-unforgettable-memory-lower"><stop stop-color="#ffabb8"/></linearGradient>
+    <linearGradient id="map-unforgettable-memory-coneColor"><stop stop-color="#d981e9"/></linearGradient>
+    <linearGradient id="map-unforgettable-memory-stripe"><stop stop-color="#894fcf"/></linearGradient>
+    <linearGradient id="map-unforgettable-memory-cream"><stop stop-color="#fff8ef"/></linearGradient>
+    <linearGradient id="map-unforgettable-memory-left"><stop stop-color="#b1d6e8"/></linearGradient>
+    <linearGradient id="map-unforgettable-memory-right"><stop stop-color="#b1d6e8"/></linearGradient>
+    <linearGradient id="map-unforgettable-memory-gold" x2="0" y2="1"><stop stop-color="#ee8700"/><stop offset="1" stop-color="#ffcb27"/></linearGradient>
+  </defs>
+  <g transform="translate(.5 0)"><defs>
+    <path id="map-unforgettable-memory-cone" d="M15 35L18 56Q19 61 22 57L35 38Z"/>
+    <clipPath id="map-unforgettable-memory-coneClip"><use href="#map-unforgettable-memory-cone"/></clipPath>
+    <path id="map-unforgettable-memory-scoop" d="M9 19Q10 14 14 11L12.5 5Q12.5 3 15 4.5L18 6.7L24 6.6C33 2 44 9 45.5 20C52 25 50 33 44 37C40 47 29 49 22 41C7 41-1 27 9 19Z"/>
+    <g id="map-unforgettable-memory-outline"><use href="#map-unforgettable-memory-cone"/><use href="#map-unforgettable-memory-scoop"/></g>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#map-unforgettable-memory-outline" x="2" y="3.3" stroke="#282626" stroke-width="7"/>
+    <use href="#map-unforgettable-memory-outline" stroke="#fffbe7" stroke-width="6.7"/>
+    <use href="#map-unforgettable-memory-cone" fill="url(#map-unforgettable-memory-coneColor)"/>
+    <path clip-path="url(#map-unforgettable-memory-coneClip)" fill="url(#map-unforgettable-memory-stripe)" d="M15 47L29 42L32 46L15 52ZM15 54L30 48V51L15 57Z"/>
+    <use href="#map-unforgettable-memory-cone" fill="none" stroke="#392429" stroke-width="1.1"/>
+    <use href="#map-unforgettable-memory-scoop" fill="url(#map-unforgettable-memory-cream)" stroke="#352228" stroke-width="1.15"/>
+    <path fill="#ffc325" stroke="#452819" stroke-width=".95" d="M13 5L17 7L22 6.8L16 11H14Z"/>
+    <path fill="url(#map-unforgettable-memory-lower)" d="M9 24C17 14 33 22 23 35Q14 42 9 34Q6 29 9 24Z"/>
+    <path fill="url(#map-unforgettable-memory-left)" d="M15 22C13 17 18 14 23 16Q20 14 22 12C27 6 37 10 40 16L31 23Q23 25 23 32Q14 32 15 22Z"/>
+    <path fill="url(#map-unforgettable-memory-right)" d="M23 34C24 27 31 26 35 29Q43 24 47 26Q49 33 42 36C40 45 23 46 23 34Z"/>
+    <path fill="url(#map-unforgettable-memory-gold)" stroke="#fff9e6" stroke-width="1.25" d="M30 23L36 22L42 17L42.5 24L46 29L39 30L34 35L34 28Z"/>
+  </g></g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279" height="154" viewBox="0 0 279 154">
+  <defs>
+    <path id="chroma-s6-card-base" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77S3 139 30 148C47 154.1 79 153 139.5 153S232 154.1 249 148C276 139 279 120 279 77S276 15 249 6C232-.1 200 1 139.5 1Z"/>
+  <path id="chroma-s6-card-wave" d="M139.5 1C79 1 47-.1 30 6C3 15 0 34 0 77C47 47 97 32 139 77C177 118 222 117 279 82V77C279 34 276 15 249 6C232-.1 200 1 139.5 1Z"/>
+    <pattern id="chroma-s6-card-dust" width="29" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(13)">
+    <g fill="#fff">
+      <circle cx="2" cy="4" r=".83"/><circle cx="18" cy="11" r="1"/><circle cx="9" cy="21" r=".82"/>
+      <circle cx="12" cy="7" r=".43"/><circle cx="25" cy="1" r=".44"/><circle cx="24" cy="18" r=".54"/>
+    </g>
+    <path d="M7 2h.1M10 4h.1M3 6h.1M15 1h.1M6 17h.1M27 13h.1M21 16h.1M11 11h.1M26 7h.1M1 12h.1M26 4h.1M2 18h.1M8 9h.1M28 20h.1M17 4h.1M5 11h.1M10 16h.1M7 5h.1M14 19h.1M8 15h.1M17 22h.1M23 9h.1M19 5h.1M4 22h.1M22 12h.1M9 13h.1M3 15h.1M22 3h.1M17 15h.1M4 10h.1M12 9h.1M10 2h.1M14 13h.1M20 20h.1M13 16h.1M15 6h.1M27 16h.1M22 6h.1M12 20h.1" stroke="white" stroke-linecap="round" stroke-width="1.1" opacity=".7"/>
+  </pattern>
+  <pattern id="chroma-s6-card-mist" href="#chroma-s6-card-dust" patternTransform="rotate(-19) scale(.73)"/>
+    <clipPath id="chroma-s6-card-bounds"><use href="#chroma-s6-card-base"/></clipPath>
+    <linearGradient id="chroma-s6-card-sun" x2="0" y2="1"><stop stop-color="#fff08a"/><stop offset="1" stop-color="#fff4a9"/></linearGradient>
+    <linearGradient id="chroma-s6-card-haze" x2="0" y2="1"><stop stop-color="#efe8b8"/><stop offset="1" stop-color="#c2dff3"/></linearGradient>
+    <g id="chroma-s6-card-cloud" fill="white"><path d="M32 32C22 39 0 36 0 23C0 15 7 10 16 13C18 6 25 4 32 8C39-6 56 0 56 15C67 17 68 36 49 33C44 36 37 35 32 32Z"/></g>
+    <g id="chroma-s6-card-star" fill="#74a6fa"><path d="M28 3Q32-3 36 3L45 18L61 28Q67 32 61 36L45 46L36 61Q32 67 28 61L18 46L3 36Q-3 32 3 28L18 18Z"/></g>
+    <path id="chroma-s6-card-puff" fill="white" d="M0 17Q0 4 17 7C22-5 39-2 41 9C51 7 55 27 35 26Q30 26 24 24C15 28 0 27 0 17Z"/>
+  </defs>
+  <use href="#chroma-s6-card-base" fill="#aedafa"/>
+  <g clip-path="url(#chroma-s6-card-bounds)">
+    <path fill="#c2dff0" d="M0 105Q61 60 139 105Q211 146 279 84V0H0Z"/>
+    <path fill="url(#chroma-s6-card-haze)" d="M0 86Q60 40 142 96Q210 133 279 74V0H0Z"/>
+    <defs><path id="chroma-s6-card-light" d="M0 63C22 41 73 43 108 58S155 99 194 94Q246 93 279 59V0H0Z"/></defs>
+    <use href="#chroma-s6-card-light" fill="url(#chroma-s6-card-sun)"/>
+    <use href="#chroma-s6-card-light" fill="url(#chroma-s6-card-dust)"/>
+  </g>
+  <use href="#chroma-s6-card-cloud" transform="translate(39 28) scale(.69 .65)"/>
+  <use href="#chroma-s6-card-cloud" transform="translate(84 49) scale(1.18 1.11)"/>
+  <use href="#chroma-s6-card-cloud" transform="translate(187 26) scale(1.02 .96)"/>
+  <use href="#chroma-s6-card-cloud" transform="translate(169 79) scale(.7 .65)"/>
+  <use href="#chroma-s6-card-puff" transform="translate(38 94) scale(.97 1.1)"/>
+  <use href="#chroma-s6-card-puff" transform="translate(208 110) scale(.83 .91)"/>
+  <g transform="scale(.25)">
+    <use href="#chroma-s6-card-star" x="104" y="280"/><use href="#chroma-s6-card-star" x="378" y="74"/>
+    <use href="#chroma-s6-card-star" x="630" y="115"/><use href="#chroma-s6-card-star" x="945" y="308"/>
+    <use href="#chroma-s6-card-star" x="432" y="412"/><use href="#chroma-s6-card-star" x="630" y="495"/>
+  </g>
+</svg>

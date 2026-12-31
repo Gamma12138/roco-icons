@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 49 50">
+  <g stroke-linejoin="round">
+    <use href="#plate" stroke="#282828" fill="#282828" stroke-width="3" x="2" y="2.7"/>
+    <use href="#plate" stroke="#f4ecdf" stroke-width="3"/>
+  </g>
+  <use href="#lines" fill="none" stroke="#f4ecdf" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <use href="#hub" fill="#f4ecdf"/>
+</svg>

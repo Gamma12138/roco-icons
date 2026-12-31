@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61" height="57" viewBox="0 0 61 57">
+  <g transform="translate(.9 .75) scale(.97 1)">
+  <defs><path id="map-ancient-furnace-locked-plate" d="M12 21V16L25 3Q29 0 33 3L47 16V21H51L57 28Q58 30 56 33L39 51H20L2 33Q.5 30 3 27L8 21Z"/>
+  <path id="map-ancient-furnace-locked-lines" d="M36 19A6.5 6.5 0 1 1 23 19A6.5 6.5 0 1 1 36 19ZM10 22H22L20 28L29.5 36L39 28L37 22H49M21 25H38M7 29H14Q17 38 26 41M52 29H45Q42 38 33 41M29.5 39A3.2 3.2 0 1 0 29.6 39Z"/>
+  <circle id="map-ancient-furnace-locked-hub" cx="29.5" cy="19" r="2.4"/></defs>
+    <g fill="#878885"><g stroke-linejoin="round">
+    <use href="#map-ancient-furnace-locked-plate" stroke="#282828" fill="#282828" stroke-width="3" x="2" y="2.7"/>
+    <use href="#map-ancient-furnace-locked-plate" stroke="#f4ecdf" stroke-width="3"/>
+  </g>
+  <use href="#map-ancient-furnace-locked-lines" fill="none" stroke="#f4ecdf" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <use href="#map-ancient-furnace-locked-hub" fill="#f4ecdf"/></g>
+</g>
+</svg>

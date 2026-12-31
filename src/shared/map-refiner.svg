@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 49 50">
+  <rect id="plate" x="2" y="2" width="42.8" height="42.8" rx="4"/>
+  <path id="lines" d="M31.4 23.6A7.8 7.8 0 1 1 15.8 23.6A7.8 7.8 0 1 1 31.4 23.6ZM2 23.6H15.8M31.4 23.6H44M23.6 2V15.8M23.6 31.4V44M28 17L34 11L39 18M9 24Q10 30 13.5 33M15 33A2.4 2.4 0 1 0 15.1 33Z"/>
+  <circle id="hub" cx="23.6" cy="23.6" r="2.85"/>
+</svg>

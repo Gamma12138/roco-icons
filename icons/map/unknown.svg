@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="57" viewBox="0 0 56 57">
+  <defs><circle id="map-unknown-shape" cx="26.9" cy="26.9" r="24.8"/></defs>
+  <g stroke-linejoin="round" stroke-width="3.6">
+    <use href="#map-unknown-shape" x="1.9" y="2.8" stroke="#282828" fill="#282828"/>
+    <use href="#map-unknown-shape" stroke="#f6efe0" fill="#423e82"/>
+  </g>
+  <path fill="#f6efe0" d="M19 14Q19 13 20 13H33Q35 13 35 15V20Q35 21 34 22L30.5 27V30Q30.5 31 29 31H24Q23 31 23 30V27Q23 25 24 24L27 20H20Q19 20 19 19Z"/>
+  <rect x="23" y="33.5" width="8" height="8" rx="2" fill="#f6efe0"/>
+</svg>

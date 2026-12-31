@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="49" height="50" viewBox="0 0 49 50">
+  <defs><rect id="map-ancient-refiner-plate" x="2" y="2" width="42.8" height="42.8" rx="4"/>
+  <path id="map-ancient-refiner-lines" d="M31.4 23.6A7.8 7.8 0 1 1 15.8 23.6A7.8 7.8 0 1 1 31.4 23.6ZM2 23.6H15.8M31.4 23.6H44M23.6 2V15.8M23.6 31.4V44M28 17L34 11L39 18M9 24Q10 30 13.5 33M15 33A2.4 2.4 0 1 0 15.1 33Z"/>
+  <circle id="map-ancient-refiner-hub" cx="23.6" cy="23.6" r="2.85"/></defs>
+  <g fill="#423f83"><g stroke-linejoin="round">
+    <use href="#map-ancient-refiner-plate" stroke="#282828" fill="#282828" stroke-width="3" x="2" y="2.7"/>
+    <use href="#map-ancient-refiner-plate" stroke="#f4ecdf" stroke-width="3"/>
+  </g>
+  <use href="#map-ancient-refiner-lines" fill="none" stroke="#f4ecdf" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <use href="#map-ancient-refiner-hub" fill="#f4ecdf"/></g>
+</svg>

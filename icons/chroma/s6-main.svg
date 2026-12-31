@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <defs><radialGradient id="chroma-s6-main-sky" gradientUnits="userSpaceOnUse" cx="44" cy="48" r="40" gradientTransform="rotate(33 44 48) scale(1 .86) translate(0 7.8)">
+    <stop stop-color="#ffda70"/><stop offset=".43" stop-color="#ffe88e"/><stop offset=".69" stop-color="#bddfe9"/><stop offset="1" stop-color="#9ed0f8"/>
+  </radialGradient>
+  <path id="chroma-s6-main-crown" d="M24 32.8C24.5 19 26.8 6.6 31.1 7.2C35.8 7.6 44 14.8 50.4 22.5C59 17.6 67.4 14.9 69.6 18.1C77 28.3 65.2 59.4 55.1 71.9C53.9 73.4 51.8 72.9 49 72.2C34.2 68 7 51.8 7 41C7 37 13.8 34.4 24 32.8Z"/>
+  <path id="chroma-s6-main-gem" d="M38 33Q39 30 42 32L48 37.5L57.8 39Q61.5 40 59 43.2L52.9 50.3L51.5 59.5Q50.8 64 47 61L40.5 55.1L31.2 53.9Q27 53 30 49.5L36.2 42.5Z"/>
+  <g id="chroma-s6-main-glints" fill="#ffffeb">
+    <circle cx="37.5" cy="60" r="1"/><circle cx="45.5" cy="65" r=".85"/><circle cx="55" cy="59" r="1.25"/><circle cx="57" cy="52.5" r=".7"/><circle cx="31" cy="58" r=".65"/><circle cx="61" cy="48" r=".9"/><circle cx="40" cy="63" r=".55"/>
+  </g>
+  <g id="chroma-s6-main-badge">
+    <use href="#chroma-s6-main-crown" fill="url(#chroma-s6-main-sky)"/>
+    <use href="#chroma-s6-main-gem" fill="#fff7ef"/>
+    <use href="#chroma-s6-main-gem" fill="#73a3ff" transform="translate(44.5 46.5) scale(.57) translate(-44.5 -46.5)"/>
+    <use href="#chroma-s6-main-glints"/>
+  </g>
+  <path id="chroma-s6-main-orbit" d="M14 56C4 60-2 67 9 69.6Q17 71 31 67L45 72.3Q48 73.5 50 70Q57 59 60.6 50C83 36 85 24 62 31.8C79 30.5 58 48.2 40 56.6C24 64.1 6 65.5 16 57Z"/></defs>
+  <mask id="chroma-s6-main-opening" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="80">
+    <use href="#chroma-s6-main-crown" fill="white"/><use href="#chroma-s6-main-gem" fill="black"/>
+  </mask>
+  <use href="#chroma-s6-main-crown" fill="url(#chroma-s6-main-sky)" mask="url(#chroma-s6-main-opening)"/>
+  <use href="#chroma-s6-main-gem" fill="#73a3ff" transform="translate(44.5 46.5) scale(.57) translate(-44.5 -46.5)"/>
+  <use href="#chroma-s6-main-glints"/>
+</svg>

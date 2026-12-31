@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="rim" x2=".2" y2="1">
+      <stop stop-color="#e6efd9"/><stop offset=".5" stop-color="#cfe6ed"/><stop offset=".51" stop-color="#735791"/><stop offset="1" stop-color="#463559"/>
+    </linearGradient>
+    <clipPath id="edge"><circle cx="31.5" cy="31.5" r="31.4"/></clipPath>
+    <g id="facet">
+      <path fill="#dad9d6" d="M8 20L20 9L32 18V42H15Z"/>
+      <path fill="#bababc" d="M2 31L8 20L19 31L9 43Z"/>
+      <path fill="#454445" d="M9 43L18 31L32 40V58L19 55L12 49Z"/>
+      <path fill="#181919" d="M17 52L31.5 41V59L27 60Z"/>
+    </g>
+    <path id="emblem" d="M31 14.5Q34 14.5 37 22C50 21 50 23 44 32C50 42 49 43 38 43Q31 59 24 43C12 43 12 41 18 32C11 22 13 21 25 22Q28 15 31 14.5Z"/>
+    <clipPath id="inside"><use href="#emblem"/></clipPath>
+  </defs>
+  <circle cx="31.5" cy="31.5" r="31.4" fill="url(#rim)"/>
+  <g clip-path="url(#edge)">
+    <path fill="#e2dfde" d="M31 0H58L31 22Z"/>
+    <path fill="#c3d6df" d="M39 12L51 3L66 18V35L60 32Z"/>
+    <path fill="#497365" d="M25 64L61 30L65 32L55 64Z"/>
+    <path fill="#2e6a6d" d="M26 64L31 58L40 56L46 59L42 64Z"/>
+    <path fill="#c8c6c9" d="M31.5 3L47 12L31.5 25L16 12Z"/>
+    <use href="#facet"/><use href="#facet" transform="translate(63 0) scale(-1 1)"/>
+    <path fill="#503a70" d="M3 50L9 42L16 51L21 50L27 60L26 64H6Z"/>
+    <path fill="#335654" d="M41 53L52 41L59 50L48 57L42 56Z"/>
+    <path fill="#0c1314" d="M20 52L31.5 43L43 53L38 58L29 60Z"/>
+    <path d="M14 42L18 32L21 43L32 48L42 41L44 32L49 42L42 46L31 53L20 44Z" fill="#1c1b20"/>
+    <g fill="#686666"><circle cx="18" cy="48" r="1.6"/><circle cx="48" cy="47" r="2"/><circle cx="45" cy="51" r=".9"/></g>
+    <circle fill="#070e10" cx="20.8" cy="50.5" r="1.8"/><circle fill="#334446" cx="24" cy="53.5" r="1.4"/>
+  </g>
+  <use href="#emblem" fill="#e7fbea"/>
+  <g clip-path="url(#inside)">
+    <path fill="#ffe6f5" d="M9 32H31V52H9Z"/>
+    <path fill="#d6faf2" d="M31 32H52V52H31Z"/>
+    <use href="#emblem" fill="none" stroke="white" stroke-width="1.8"/>
+  </g>
+  <path fill="#fff" stroke="#252326" stroke-width="1.8" stroke-linejoin="round" d="M23.4 29.2H38.6L31 41.2Z"/>
+  <path fill="#e8eeeb" d="M28 31H32V37Z"/>
+  <g fill="white">
+    <circle cx="41.4" cy="15.5" r="1.1"/><circle cx="10" cy="32.7" r="1.2"/>
+    <circle cx="11.6" cy="38" r="2.2"/><circle cx="50.6" cy="38" r="1.5"/>
+    <circle cx="43.7" cy="49.4" r="1"/><circle cx="37.9" cy="55.5" r="2.3"/>
+    <circle opacity=".8" cx="27.6" cy="57" r="3.2"/><circle opacity=".76" cx="12.8" cy="49.5" r="2.7"/>
+  </g>
+</svg>

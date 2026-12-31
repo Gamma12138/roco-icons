@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="63" viewBox="0 0 52 63">
+  <defs>
+    <path id="map-starlight-shelter-lantern-moon" d="M23 3C41 3 53 18 49 35Q46 50 27 50Q9 49 2.5 34C32 44 43 17 23 3Z"/>
+  <path id="map-starlight-shelter-lantern-smallStar" d="M16 8Q19 5 21 10L22 13L26 15Q31 17 27 20L24 23V27Q23 31 19 29L15 27L10 28Q6 29 7 24L8 20L6 16Q5 12 10 12H13Z"/>
+    <g id="map-starlight-shelter-lantern-lantern">
+      <path d="M32 33L38 28L44 33ZM33 51H43V58H33Z"/>
+      <rect x="31" y="34" width="14" height="15" rx="3"/>
+    </g>
+    <g id="map-starlight-shelter-lantern-shape"><use href="#map-starlight-shelter-lantern-moon" transform="scale(.92 .97)"/><use href="#map-starlight-shelter-lantern-smallStar"/><use href="#map-starlight-shelter-lantern-lantern"/></g>
+  </defs>
+  <g stroke-linejoin="round" stroke-width="3.6">
+    <use href="#map-starlight-shelter-lantern-shape" x="1.9" y="2.8" stroke="#282828" fill="#282828"/>
+    <use href="#map-starlight-shelter-lantern-shape" stroke="#f6efe0" fill="#423e82"/>
+  </g>
+  <use href="#map-starlight-shelter-lantern-lantern" stroke="#f6efe0" stroke-width="2.5" stroke-linejoin="round" fill="#423e82"/>
+</svg>

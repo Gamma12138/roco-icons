@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="54" viewBox="0 0 52 54">
+  <defs><path id="map-ancient-miner-locked-plate" d="M2 47Q2 40 4 37C-4 16 15-4 32 4L39 7Q46 7 45 15C54 36 35 49 24 49H3Z"/>
+  <path id="map-ancient-miner-locked-lines" d="M32 4V17L45 15M35 25A9.5 9.5 0 1 1 16 25A9.5 9.5 0 1 1 35 25ZM19.45 19.45L25.5 25L21.65 32.45M3 39Q10 34 17 42"/>
+  <g id="map-ancient-miner-locked-hub"><path d="M32 4L41 8Q46 9 45 15L32 17Z"/><circle cx="25" cy="25" r="3.5"/><circle cx="34" cy="34" r="3"/><circle cx="9" cy="43" r="2.3"/></g>
+  <g id="map-ancient-miner-locked-joint">
+    <path d="M32 5.7L38.8 10.5L37.5 12.5L32 8.5Z"/>
+    <circle cx="39" cy="12" r="3.7"/><circle cx="39" cy="12" r="1.4" fill="#f4ecdf"/>
+  </g></defs>
+  <g fill="#878885"><g stroke-linejoin="round">
+    <use href="#map-ancient-miner-locked-plate" stroke="#282828" fill="#282828" stroke-width="3" x="2" y="2.7"/>
+    <use href="#map-ancient-miner-locked-plate" stroke="#f4ecdf" stroke-width="3"/>
+  </g>
+  <use href="#map-ancient-miner-locked-lines" fill="none" stroke="#f4ecdf" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <use href="#map-ancient-miner-locked-hub" fill="#f4ecdf"/>
+    <use href="#map-ancient-miner-locked-joint"/>
+  </g>
+</svg>

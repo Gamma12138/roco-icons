@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="58" height="56" viewBox="0 0 58 56">
+  <defs>
+    <path id="map-starlight-shelter-moon" d="M23 3C41 3 53 18 49 35Q46 50 27 50Q9 49 2.5 34C32 44 43 17 23 3Z"/>
+  <path id="map-starlight-shelter-smallStar" d="M16 8Q19 5 21 10L22 13L26 15Q31 17 27 20L24 23V27Q23 31 19 29L15 27L10 28Q6 29 7 24L8 20L6 16Q5 12 10 12H13Z"/>
+    <path id="map-starlight-shelter-cloud" d="M28 39Q29 36 33 36Q40 28 47 36C56 37 55 51 46 49Q40 51 36 48C25 50 22 42 28 39Z"/>
+    <g id="map-starlight-shelter-shape"><use href="#map-starlight-shelter-moon"/><use href="#map-starlight-shelter-smallStar"/><use href="#map-starlight-shelter-cloud"/></g>
+  </defs>
+  <g stroke-linejoin="round" stroke-width="3.6">
+    <use href="#map-starlight-shelter-shape" x="1.9" y="2.8" stroke="#282828" fill="#282828"/>
+    <use href="#map-starlight-shelter-shape" stroke="#f6efe0" fill="#423e82"/>
+  </g>
+</svg>

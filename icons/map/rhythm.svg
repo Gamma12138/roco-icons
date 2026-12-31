@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="63" viewBox="0 0 59 63">
+  <defs>
+    <path id="map-rhythm-shape" d="M2.6 4.4Q2.2 1.5 4.8 3.3C10.6 8.1 16.6 11.5 21 13.3Q22.6 14 24.2 13.3L48.6 2.7Q52 1.6 52.4 5.7L55 36C55 45 42 53 36 46C30.5 39 41 31 48 31.4L47 25L32 31.5L33.3 44C35 54 16 63 12.2 53C9.1 45.6 18 38.6 26 39.3L25.8 36Q15 36 12 29Q8 26 7 21Q4.1 20 3.8 17Z"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-width="3.6">
+    <use href="#map-rhythm-shape" x="1.9" y="2.8" stroke="#282828" fill="#282828"/>
+    <use href="#map-rhythm-shape" stroke="#f6efe0" fill="#423e82"/>
+  </g>
+  <path fill="#f6efe0" d="M33 32L46 27L46.5 30Q39 31 34 37Z"/>
+  <path d="M29 22L46 15L46.6 18.8L29.6 26Z" fill="#f6efe0"/>
+  <path d="M22.8 14L26.5 38M4.7 18Q12.6 21.9 24 22.4M10 27Q17.5 30.5 25.2 29" stroke="#f6efe0" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+</svg>

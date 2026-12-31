@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="72" viewBox="0 0 67 72">
+  <defs>
+    <linearGradient id="map-celebration-memory-lower"><stop stop-color="#ffda56"/></linearGradient>
+    <linearGradient id="map-celebration-memory-coneColor"><stop stop-color="#fff2dc"/></linearGradient>
+    <linearGradient id="map-celebration-memory-stripe"><stop stop-color="#ee8152"/></linearGradient>
+    <linearGradient id="map-celebration-memory-cream"><stop stop-color="#fff3bd"/></linearGradient>
+    <linearGradient id="map-celebration-memory-left" x2=".3" y2="1"><stop stop-color="#ffb477"/><stop offset="1" stop-color="#ffe049"/></linearGradient>
+    <linearGradient id="map-celebration-memory-right"><stop stop-color="#ffbe41"/></linearGradient>
+    <linearGradient id="map-celebration-memory-gold" x2="0" y2="1"><stop stop-color="#ff8253"/><stop offset="1" stop-color="#ffdb34"/></linearGradient>
+    <path id="map-celebration-memory-horns" d="M10 22C-5 18 11-6 24 9L19 16Q13 10 15 18ZM42 15C55 6 69 28 54 33L50 27Q58 24 48 22Z"/>
+  </defs>
+  <use href="#map-celebration-memory-horns" x="2" y="3" stroke="#282626" stroke-width="7"/>
+  <use href="#map-celebration-memory-horns" stroke="#fffbe7" stroke-width="6"/>
+  <use href="#map-celebration-memory-horns" fill="#ff8461" stroke="#452527" stroke-width="1.3"/>
+  <g transform="translate(1 6)"><defs>
+    <path id="map-celebration-memory-cone" d="M15 35L18 56Q19 61 22 57L35 38Z"/>
+    <clipPath id="map-celebration-memory-coneClip"><use href="#map-celebration-memory-cone"/></clipPath>
+    <path id="map-celebration-memory-scoop" d="M9 19Q10 14 14 11L12.5 5Q12.5 3 15 4.5L18 6.7L24 6.6C33 2 44 9 45.5 20C52 25 50 33 44 37C40 47 29 49 22 41C7 41-1 27 9 19Z"/>
+    <g id="map-celebration-memory-outline"><use href="#map-celebration-memory-cone"/><use href="#map-celebration-memory-scoop"/></g>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#map-celebration-memory-outline" x="2" y="3.3" stroke="#282626" stroke-width="7"/>
+    <use href="#map-celebration-memory-outline" stroke="#fffbe7" stroke-width="6.7"/>
+    <use href="#map-celebration-memory-cone" fill="url(#map-celebration-memory-coneColor)"/>
+    <path clip-path="url(#map-celebration-memory-coneClip)" fill="url(#map-celebration-memory-stripe)" d="M15 47L29 42L32 46L15 52ZM15 54L30 48V51L15 57Z"/>
+    <use href="#map-celebration-memory-cone" fill="none" stroke="#392429" stroke-width="1.1"/>
+    <use href="#map-celebration-memory-scoop" fill="url(#map-celebration-memory-cream)" stroke="#352228" stroke-width="1.15"/>
+    <path fill="#ffc325" stroke="#452819" stroke-width=".95" d="M13 5L17 7L22 6.8L16 11H14Z"/>
+    <path fill="url(#map-celebration-memory-lower)" d="M9 24C17 14 33 22 23 35Q14 42 9 34Q6 29 9 24Z"/>
+    <path fill="url(#map-celebration-memory-left)" d="M15 22C13 17 18 14 23 16Q20 14 22 12C27 6 37 10 40 16L31 23Q23 25 23 32Q14 32 15 22Z"/>
+    <path fill="url(#map-celebration-memory-right)" d="M23 34C24 27 31 26 35 29Q43 24 47 26Q49 33 42 36C40 45 23 46 23 34Z"/>
+    <path fill="url(#map-celebration-memory-gold)" stroke="#fff9e6" stroke-width="1.25" d="M30 23L36 22L42 17L42.5 24L46 29L39 30L34 35L34 28Z"/>
+  </g></g>
+  <path d="M14 46Q20 53 34 52L30 56Q15 57 14 46Z" fill="white" stroke="#492824"/><path fill="#ffcd50" stroke="#553421" d="M7 14L11 13L12 19Q6 19 7 14ZM53 26L56 22L59 26L56 29Z"/>
+</svg>

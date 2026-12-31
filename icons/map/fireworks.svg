@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="55" viewBox="0 0 56 55">
+  <defs>
+    <g id="map-fireworks-petal"><path d="M19 18L24.5 10Q26.5 7 28.5 10L34 18L32 29L21 29Z"/><ellipse cx="19" cy="6.8" rx="3.3" ry="4.4" transform="rotate(-24 19 6.8)"/></g>
+    <g id="map-fireworks-pair"><use href="#map-fireworks-petal"/><use href="#map-fireworks-petal" transform="rotate(45 26.5 25.7)"/></g>
+    <g id="map-fireworks-shape"><use href="#map-fireworks-pair"/><use href="#map-fireworks-pair" transform="rotate(90 26.5 25.7)"/><use href="#map-fireworks-pair" transform="rotate(180 26.5 25.7)"/><use href="#map-fireworks-pair" transform="rotate(270 26.5 25.7)"/></g>
+  </defs>
+  <use href="#map-fireworks-shape" fill="#282828" stroke="#282828" stroke-width="4" x="2" y="2.8"/>
+  <circle cx="26.5" cy="25.7" r="21" fill="#f6efe0"/>
+  <use href="#map-fireworks-shape" stroke="#f6efe0" stroke-width="4" fill="#f6efe0"/>
+  <use href="#map-fireworks-shape" fill="#423e82"/>
+  <g fill="none" stroke="#f6efe0" stroke-width="2.6"><path id="map-fireworks-ray" d="M15 10L21 14L22 8"/><use href="#map-fireworks-ray" transform="rotate(45 26.5 25.7)"/><use href="#map-fireworks-ray" transform="rotate(90 26.5 25.7)"/><use href="#map-fireworks-ray" transform="rotate(135 26.5 25.7)"/><use href="#map-fireworks-ray" transform="rotate(180 26.5 25.7)"/><use href="#map-fireworks-ray" transform="rotate(225 26.5 25.7)"/><use href="#map-fireworks-ray" transform="rotate(270 26.5 25.7)"/><use href="#map-fireworks-ray" transform="rotate(315 26.5 25.7)"/></g>
+  <path fill="#f6efe0" d="M21 20L26.5 22L32 20L30 25.5L32 31L26.5 29L21 31L23 25.5Z"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <g id="ring">
+    <use href="#crown" x="-6"/>
+    <use href="#orbit"/>
+  </g>
+  <g id="ringBadge">
+    <use href="#ring" transform="translate(4 5)" stroke="black" stroke-width="11" stroke-linejoin="round" opacity=".65"/>
+    <use href="#ring" fill="#fff8e9" stroke="#fff8e9" stroke-width="11" stroke-linejoin="round"/>
+    <use href="#badge" x="-6"/>
+    <use href="#orbit" fill="#f6be5a"/>
+  </g>
+</svg>
