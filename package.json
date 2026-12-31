@@ -1,6 +1,6 @@
 {
   "name": "roco-icons",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "《洛克王国：世界》非官方 SVG 图标库，收录 574 张重绘图标，支持 Vue、React、Preact、Solid 和 Svelte 组件",
   "private": false,
   "license": "MIT",
