@@ -95,6 +95,8 @@
   "bloodline-labels/pollution": ["污染血脉标签", 99, 39, false],
   "bloodline-labels/shenshou": ["神兽血脉标签", 99, 39, false],
   "flowers/seed": ["花种", 68, 54, false],
+  "flowers/mingding-label": ["命定花种角标", 54, 28, false],
+  "flowers/yitai-label": ["异态花种角标", 77, 40, false],
   "marks/chroma": ["炫彩", 80, 80, false],
   "marks/nightmare": ["噩梦污染", 80, 80, false],
   "marks/shiny-nightmare": ["异色污染", 80, 80, false],

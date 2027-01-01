@@ -12,6 +12,24 @@ const files = readdirSync('icons',{recursive:true}).filter(x=>x.endsWith('.svg')
 assert.deepEqual(targets,files)
 assert.deepEqual(Object.keys(icons).sort(),entries.map(i=>i.component).sort())
 assert.deepEqual(Object.keys(loaders).sort(),entries.map(i=>i.id).sort())
+const flowerTypes = entries.filter(i=>i.id.startsWith('types/')).map(i=>i.id.split('/')[1])
+for (const [tag, types, size] of [
+  ['mingding', flowerTypes, [54,28]],
+  ['yitai', ['water','cute','martial','grass','wing'], [77,40]]
+]) {
+  const prefix = 'flowers/'+tag+'-'
+  const tagged = entries.filter(i=>i.id.startsWith(prefix))
+  assert.deepEqual(tagged.map(i=>i.id).sort(), ['label',...types].map(key=>prefix+key).sort())
+  for (const {id,file,width,height,mono} of tagged) {
+    const label = id === prefix+'label'
+    assert.deepEqual([width,height],label ? size : [108,100],id)
+    assert.equal(mono,false,id)
+    const xml = readFileSync(file,'utf8')
+    assert(!xml.includes('<text') && xml.includes('-ribbon"'),id)
+    assert.doesNotMatch(xml,/<(?:animate|set\b|style\b)|animation\s*:/i,id)
+    assert.equal(xml.includes('-flower-bud"'),!label,id)
+  }
+}
 const cards = entries.filter(item => item.id.startsWith('chroma-cards/'))
 const pollution = entries.find(item => item.id === 'chroma/pollution-card')
 assert(pollution && !pollution.mono)

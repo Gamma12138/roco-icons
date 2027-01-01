@@ -13,6 +13,7 @@ import catalog from '../catalog.json'
 import logo from './logo.svg'
 
 type Entry = typeof catalog[number]
+const isTaggedFlower = (i: Entry) => /^flowers\/(mingding|yitai)-/.test(i.id) && !i.id.endsWith('-label')
 const sections = [
   ['精灵图鉴', [
     ['types','精灵属性',Leaf],['bloodlines','血脉',Dna],['bloodline-labels','血脉标签',Tag],
@@ -226,7 +227,10 @@ onUnmounted(()=>{window.removeEventListener('hashchange',fromHash);window.remove
     <div v-if="!results.length" class="empty"><Search/><strong>{{ group==='saved'&&!query?'暂无收藏':'未找到图标' }}</strong><button @click="selectGroup('all')">查看全部</button></div>
     <div class="grid" :class="{dense}">
       <button v-for="i in results" :key="i.id" :id="'tile-'+i.id" class="tile" :aria-pressed="i.id===current.id" :title="i.name+' · '+i.id" @click="select(i)">
-        <div class="thumbnail"><img :class="{mono:i.mono, darkArt:isDarkIcon(i)}" loading="lazy" :src="url(i.file)" :alt="i.name"></div>
+        <div class="thumbnail">
+          <RocoIcon v-if="isTaggedFlower(i)" class="tagged-flower" :name="i.id as IconName" :label="i.name"/>
+          <img v-else :class="{mono:i.mono, darkArt:isDarkIcon(i)}" loading="lazy" :src="url(i.file)" :alt="i.name">
+        </div>
         <span>{{ i.name }}</span>
         <i v-if="current.id===i.id"><Check/></i>
         <Heart v-else-if="saved.includes(i.id)" class="liked" fill="currentColor"/>
@@ -240,7 +244,7 @@ onUnmounted(()=>{window.removeEventListener('hashchange',fromHash);window.remove
     <button class="mini close" aria-label="关闭" @click="mobileDetail=false"><X/></button>
   </div>
   <div class="stage" :class="surface">
-    <RocoIcon :name="current.id as IconName" :size="detailSize" :color="color" :label="current.name"/>
+    <RocoIcon :class="{'tagged-flower':isTaggedFlower(current)}" :name="current.id as IconName" :size="detailSize" :color="color" :label="current.name"/>
     <button class="mini reset" aria-label="重置" @click="reset"><RotateCcw/></button>
   </div>
   <div class="params">

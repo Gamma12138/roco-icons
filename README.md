@@ -1,6 +1,6 @@
 # roco-icons
 
-[![SVG 574](https://img.shields.io/badge/SVG-574-4c1?style=flat&logo=svg&logoColor=white)](icons/)
+[![SVG 599](https://img.shields.io/badge/SVG-599-4c1?style=flat&logo=svg&logoColor=white)](icons/)
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
 [![React >=18 <20](https://img.shields.io/badge/React-%3E%3D18%20%3C20-61dafb?style=flat&logo=react&logoColor=20232a)](package.json)
 [![Preact >=10.11 <12](https://img.shields.io/badge/Preact-%3E%3D10.11%20%3C12-673ab8?style=flat&logo=preact&logoColor=white)](package.json)
@@ -9,7 +9,7 @@
 [![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
 [![Vite 8.4.6](https://img.shields.io/badge/Vite-8.4.6-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
-《洛克王国：世界》非官方图标库，收录 23 类、574 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
+《洛克王国：世界》非官方图标库，收录 23 类、599 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
 
 | 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 首领血脉标签 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -55,7 +55,7 @@ npm pack
 在与 `roco-icons` 同级的目标项目中安装。以下文件名以当前版本为例，其他版本以 `npm pack` 输出为准
 
 ```sh
-npm install ../roco-icons/roco-icons-0.3.2.tgz
+npm install ../roco-icons/roco-icons-0.3.3.tgz
 ```
 
 | 框架 | 导入入口 | 运行要求 | 静态导入 | 动态加载 |
@@ -268,6 +268,18 @@ import catalog from 'roco-icons/catalog.json'
 import grassUrl from 'roco-icons/icons/types/grass.svg?url'
 ```
 
+### 花种角标
+
+[花种目录](icons/flowers/) 保留无角标版本。18 系花种均有命定版，异态版仅收录水、萌、武、草、翼五系。组合图为 108 × 100，左侧为角标预留 8 像素
+
+| 图标 | ID | 组件 |
+| --- | --- | --- |
+| 草系花种 | `flowers/grass` | `FlowerGrass` |
+| 草系命定花种 | `flowers/mingding-grass` | `FlowerMingdingGrass` |
+| 草系异态花种 | `flowers/yitai-grass` | `FlowerYitaiGrass` |
+| 命定角标 | `flowers/mingding-label` | `FlowerMingdingLabel` |
+| 异态角标 | `flowers/yitai-label` | `FlowerYitaiLabel` |
+
 ### 炫彩粒子与色卡
 
 [炫彩目录](icons/chroma/) 中的 16 个单独粒子的 ID 以 `-particle` 结尾。四角星、爱心、方块和镂空五角星另有 `-pattern` 透明粒子层，可叠加在自定义底色上。两种图形均支持 `color`
@@ -316,7 +328,7 @@ npm test
 npm run site:build
 ```
 
-`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、574 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
+`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、599 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
 
 ## 素材说明
 

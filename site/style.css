@@ -51,6 +51,14 @@ h1 span{font-size:13px;background:var(--line);color:var(--muted);border-radius:2
 .tile span{font-size:13px;line-height:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95%;color:var(--muted)}
 .tile[aria-pressed=true] span{color:var(--accent);font-weight:600}
 .thumbnail{height:50px;display:grid;place-items:center;width:100%}
+.thumbnail .tagged-flower{height:100%;width:auto;max-height:inherit}
+@media (prefers-reduced-motion:no-preference){
+  .tagged-flower>g:last-child{animation:flower-label 1s cubic-bezier(.333333,0,.666667,1) infinite}
+}
+@keyframes flower-label{
+  0%,100%{translate:0 -6px}
+  50%{translate:0 0}
+}
 .thumbnail img{height:100%;width:100%;max-height:50px;max-width:90px;object-fit:contain}
 .dark img.darkArt{background:#dce1ec;border-radius:10px;padding:4px}
 :root:not(.dark) img.mono{filter:brightness(.24) sepia(.2) hue-rotate(198deg)}

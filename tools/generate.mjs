@@ -29,6 +29,32 @@ function expandTemplate(source) {
   })
 }
 
+function flowerBody(key) {
+  const {bud, petals} = flowerColors[key]
+  return flowerTemplate.replaceAll('{{bud}}', bud).replace('{{petals}}', petals).replace('{{symbol}}', '{{types/'+key+'}}')
+}
+
+function taggedFlowers() {
+  const combinations = {
+    mingding: Object.keys(flowerColors),
+    yitai: ['water', 'cute', 'martial', 'grass', 'wing']
+  }
+  const flowers = {}
+  for (const [tag, keys] of Object.entries(combinations)) {
+    const label = 'flowers/'+tag+'-label'
+    const [name, width, height] = records[label]
+    const badge = '<g transform="translate(0 15) scale('+54/width+' '+28/height+')">{{art/'+label+'}}</g>'
+    for (const key of keys) {
+      const id = 'flowers/'+tag+'-'+key
+      if (Object.hasOwn(records,id) || Object.hasOwn(flowers,id)) throw Error('重复花种 '+id)
+      const title = records['flowers/'+key][0].replace('花种', name.replace('角标',''))
+      const body = '<g transform="translate(8 0)">\n  '+flowerBody(key)+'\n  </g>\n  '+badge
+      flowers[id] = [title, 108, 100, false, body]
+    }
+  }
+  return flowers
+}
+
 function buildChromaCards({colors, pairs, particles}) {
   const template = read('src/shared/chroma-regular.tpl')
   const patterns = Object.entries(particles).map(([key, name]) => ({
@@ -52,7 +78,7 @@ function buildChromaCards({colors, pairs, particles}) {
 
 const cards = buildChromaCards(JSON.parse(read('src/catalog/chroma-cards.json')))
 const list = []
-for (const [id, [name,width,height,mono,template]] of Object.entries({...records, ...cards})) {
+for (const [id, [name,width,height,mono,template]] of Object.entries({...records, ...taggedFlowers(), ...cards})) {
   if (!/^[a-z][a-z0-9-]*\/[a-z0-9-]+$/.test(id)) throw Error(id)
   const [group,key] = id.split('/')
   const file = 'icons/'+id+'.svg'
@@ -70,10 +96,7 @@ for (const [id, [name,width,height,mono,template]] of Object.entries({...records
     if (existsSync(src+'.svg')) svg = read(src+'.svg')
     else {
       let source = template
-      if (group === 'flowers' && flowerColors[key]) {
-        const {bud, petals} = flowerColors[key]
-        source = flowerTemplate.replaceAll('{{bud}}', bud).replace('{{petals}}', petals).replace('{{symbol}}', '{{types/'+key+'}}')
-      }
+      if (group === 'flowers' && flowerColors[key]) source = flowerBody(key)
       const body = expandTemplate(source ?? read(src+'.tpl'))
       svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'"'+(mono?' color="#fff" fill="currentColor"':'')+'>\n  '+body+'\n</svg>'
     }
