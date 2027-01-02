@@ -1,1 +1,1 @@
-<g fill="#79786a" stroke="#272734" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">{{hud/leaves}}</g>
+<g fill="#3d3d3d" color="#79786f">{{hud/leaves}}</g>

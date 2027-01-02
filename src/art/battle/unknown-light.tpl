@@ -1,3 +1,2 @@
-<circle cx="32" cy="32" r="31" fill="#151515"/>
-  <circle cx="32" cy="32" r="27" fill="#f4eedf"/>
-  <g fill="#858070">{{hud/question}}</g>
+<circle cx="15" cy="15" r="13" fill="#f4eee1" stroke="#000" stroke-opacity=".46" stroke-width="3.8" paint-order="stroke"/>
+  <g fill="#797770" transform="translate(10 7.1)">{{hud/question}}</g>

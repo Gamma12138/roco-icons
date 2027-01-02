@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <circle cx="32" cy="32" r="31" fill="none"/>
-  <circle cx="16" cy="28" r="11" fill="#ff4945"/>
-  <circle cx="48" cy="28" r="11" fill="#ff4945"/>
-  <rect x="13" y="12" width="38" height="42" rx="17" fill="#f4eedf"/>
-  <circle cx="23" cy="26" r="3.8" fill="#151515"/>
-  <circle cx="41" cy="26" r="3.8" fill="#151515"/>
-  <path d="M22 38Q32 47 42 38" fill="none" stroke="#151515" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="32" cy="35" r="4" fill="#ff4945"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="41" viewBox="0 0 43 41">
+  <defs>
+    <g id="social-clown-hair"><path d="M17.15 51C17.15 40.45 23.8 35.55 29.8 34.05C36.6 32.5 36.6 21.5 51.8 21.5C65.55 21.5 65.55 32.25 73.45 34.2C81.7 36.1 86.4 42.35 86.4 51.55C86.4 62.4 76.6 63.3 74.45 70.55C72.2 79.3 63.6 86.55 51.8 86.55C39.9 86.55 30.65 79.65 28.8 70.6C27.2 63.75 17.15 62.6 17.15 51Z"/></g>
+    <mask id="social-clown-smile" maskUnits="userSpaceOnUse" x="0" y="0" width="103" height="104">
+      <rect width="103" height="104" fill="#fff"/>
+      <g fill="#191919"><rect x="39.6" y="49.5" width="6.4" height="12.65" rx="3.2"/>
+  <rect x="57.6" y="49.5" width="6.4" height="12.65" rx="3.2"/></g>
+      <path stroke="#222" stroke-width="3.5" stroke-linecap="round" fill="none" d="M37.7 72.6Q51.5 84.6 65.8 72.6"/>
+    </mask>
+  </defs>
+  <g transform="translate(-7.1 -9.22) scale(.552 .549)">
+    <use href="#social-clown-hair" stroke="#000" stroke-width="5.6" opacity=".55"/>
+    <g mask="url(#social-clown-smile)">
+      <use href="#social-clown-hair" fill="#f24747"/>
+      <path fill="#f4eee1" d="M28.3 67.6C30.2 48.9 35 28.7 43 37.6Q51.55 47.9 60.8 37.1C69.2 29.9 74 49.7 75 67.6C73.8 78.9 63 86.6 51.8 86.6S29.5 79 28.3 67.6Z"/>
+      <circle cx="51.7" cy="66.6" r="6.35" fill="#f24747"/>
+      <path d="M37.3 72.7Q51.6 85.3 66.1 72.7" fill="none" stroke="#f24747" stroke-width="7.7" stroke-linecap="round"/>
+    </g>
+  </g>
 </svg>

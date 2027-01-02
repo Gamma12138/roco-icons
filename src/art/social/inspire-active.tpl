@@ -1,5 +1,4 @@
-<circle cx="32" cy="32" r="31" fill="#151515"/>
-  <g transform="rotate(-13 32 32)">
-  <g fill="#c6c4b7">{{hud/globe}}</g>
-  <path d="M7 27 3 26M45 9 49 5M56 15 59 13M40 56 43 60" fill="none" stroke="#fff398" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  </g>
+<g transform="translate(.3 .7) scale(.76 .765)" fill="#151515">{{hud/menu-base}}</g>
+  <g fill="#c7c7c7" color="#fff">{{hud/globe}}</g>
+  <g fill="#fff8a4" color="#fff8a4">{{hud/globe-light}}</g>
+  <g fill="#535353" color="#d99957">{{hud/globe-tip}}</g>

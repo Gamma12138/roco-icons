@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <filter id="aura" filterUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <feGaussianBlur stdDeviation="10"/>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncA type="table" tableValues="0 .235 .445 .46 .46"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <g filter="url(#aura)" fill="#9cffff"><use href="#symbol"/></g>
+  <use href="#symbol" fill="#f4eee1"/>
+</svg>

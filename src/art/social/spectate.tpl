@@ -1,6 +1,2 @@
-<circle cx="32" cy="32" r="31" fill="#151515"/>
-  <circle cx="28" cy="17" r="11" fill="#c6c4b7"/>
-  <path d="M5 47Q17 27 40 32L26 53Z" fill="#c6c4b7"/>
-  <g transform="translate(23 20) scale(0.64)">
-  <g fill="#c6c4b7" stroke="#272734" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{{hud/eye}}</g>
-  </g>
+<g transform="translate(.2 .2) scale(.756 .766)" fill="#151515">{{hud/menu-base}}</g>
+  <g transform="translate(15.55 9.8) scale(1.33)" fill="#c4c2b6">{{hud/eye}}</g>

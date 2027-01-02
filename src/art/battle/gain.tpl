@@ -1,3 +1,1 @@
-<g transform="rotate(180 32 32)">
-  <g fill="#c44848">{{hud/gain}}</g>
-  </g>
+<g fill="#b03c3b" transform="rotate(180 13 13)">{{hud/gain}}</g>

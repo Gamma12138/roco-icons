@@ -1,13 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-  <radialGradient id="battle-weather-nightmare-aura">
-  <stop stop-color="#7deafa" stop-opacity=".66"/>
-  <stop offset="1" stop-color="#75eafa" stop-opacity="0"/>
-  </radialGradient>
+    <g id="battle-weather-nightmare-symbol" transform="translate(44 36.8) scale(1.32)"><path d="M21.6 1L28.4 .15Q30.9 9.5 28.45 18L22.9 29.6L12.5 34L14.8 38.1L9.2 41.8L2.4 31.6C-1.5 25 .3 14.2 5.3 9.2C8.1 6.7 13.1 5.5 20.35 4.7L20.9 11.1C15.4 12.1 11.6 12.8 9.4 15.9C7.1 19 6.6 24.7 8.25 28.9Q12.4 26.2 18 24.2L22 16.1Q23.35 9.7 21.6 1Z"/>
+  <circle cx="14.1" cy="19.55" r="4.53"/></g>
   </defs>
-  <circle cx="32" cy="32" r="32" fill="url(#battle-weather-nightmare-aura)"/>
-  <g transform="translate(18.42857142857143 13) scale(0.9047619047619048)">
-  <g fill="#fff8e7"><path d="M21 1H28L29 18 23 30 13 34 15 38 9 42C-8 21 2.3 5 20 6V13Q3 14 9 30C17 24 26 23 21 1Z"/>
-  <circle cx="13.1" cy="19.5" r="4.7"/></g>
-  </g>
+  <defs>
+    <filter id="battle-weather-nightmare-aura" filterUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <feGaussianBlur stdDeviation="10"/>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncA type="table" tableValues="0 .235 .445 .46 .46"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <g filter="url(#battle-weather-nightmare-aura)" fill="#9cffff"><use href="#battle-weather-nightmare-symbol"/></g>
+  <use href="#battle-weather-nightmare-symbol" fill="#f4eee1"/>
 </svg>

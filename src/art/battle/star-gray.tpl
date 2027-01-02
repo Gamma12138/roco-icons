@@ -1,5 +1,2 @@
-<g transform="rotate(-13 32 32)">
-  <g transform="translate(4 4) scale(0.87)">
-  <g fill="#858474" stroke="#28292d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">{{hud/soft-star}}</g>
-  </g>
-  </g>
+<g fill="#929086" stroke="#000" stroke-opacity=".47" stroke-width="4" paint-order="stroke">{{hud/soft-star}}</g>
+  <g transform="translate(9.5 9.3) scale(.5)" fill="#6e6d60">{{hud/soft-star}}</g>

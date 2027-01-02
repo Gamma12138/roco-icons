@@ -1,12 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-  <radialGradient id="battle-weather-fog-aura">
-  <stop stop-color="#7deafa" stop-opacity=".66"/>
-  <stop offset="1" stop-color="#75eafa" stop-opacity="0"/>
-  </radialGradient>
+    <g id="battle-weather-fog-symbol" transform="translate(39 45) scale(1.317)"><path d="M.3 .9H20.95Q20 5.1 20.85 9.15H.3ZM30.1 .7H37.9V9.1H30.2Q31 4.9 30.1 .7ZM.2 11H12.35Q11.7 15 12.4 19.15H.2ZM21.85 11H37.9V19H21.95Q22.6 15 21.85 11Z"/>
+  <rect x="21.8" y=".25" width="7.55" height="8.95" rx="3.5"/>
+  <rect x="13.35" y="10.85" width="7.6" height="8.2" rx="3.6"/>
+  <rect x=".2" y="21" width="37.7" height="8.8" rx=".45"/></g>
   </defs>
-  <circle cx="32" cy="32" r="32" fill="url(#battle-weather-fog-aura)"/>
-  <g transform="translate(13 17) scale(1)">
-  <g fill="#fff8e7"><path d="M0 1H21V9H0ZM22 5A4 4 0 1 1 30 5 4 4 0 0 1 22 5ZM31 1H38V9H31Z M0 11H12V19H0Z M13 15A4 4 0 1 1 21 15 4 4 0 0 1 13 15ZM22 11H38V19H22ZM0 21H38V29H0Z"/></g>
-  </g>
+  <defs>
+    <filter id="battle-weather-fog-aura" filterUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <feGaussianBlur stdDeviation="10"/>
+      <feComponentTransfer color-interpolation-filters="sRGB">
+        <feFuncA type="table" tableValues="0 .235 .445 .46 .46"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <g filter="url(#battle-weather-fog-aura)" fill="#9cffff"><use href="#battle-weather-fog-symbol"/></g>
+  <use href="#battle-weather-fog-symbol" fill="#f4eee1"/>
 </svg>

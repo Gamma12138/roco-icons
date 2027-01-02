@@ -1,8 +1,3 @@
-<g transform="translate(4 4) scale(0.86)">
-  <g transform="rotate(-8 32 32)">
-  <g fill="#f4eedf" stroke="#272734" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{{hud/note}}</g>
-  <g transform="translate(7 8) scale(0.78)">
-  <g fill="#ffad30" stroke="#d67717" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">{{hud/boss}}</g>
-  </g>
-  </g>
-  </g>
+<path fill="#000" opacity=".8" d="M4.2 8L31 3.3L34.4 26L40.7 36.9Q33 33 25 33.6L5.8 35.8Z"/>
+  <path fill="#fff9e6" d="M.4 6.5L9.4 2Q11.2 1 14.2 2.7L18.2 2.4Q22.6-.2 27.3 1Q30 1.1 30.9 5.7L32.9 26.3L38.6 33.9Q32 31.2 24.5 31.8L4.7 33.2L3.5 25.8L1.4 24.5L.7 14.7Z"/>
+  <g transform="translate(38.2 0) scale(-.975 1)">{{hud/boss}}</g>

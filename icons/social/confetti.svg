@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <path d="M6 54 14 14 46 48Z" fill="#ffbd43" stroke="#151515" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M22 34Q19 17 31 19T29 30M36 30Q53 19 57 27M39 36Q47 32 53 40" fill="none" stroke="#ffbd43" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="40" viewBox="0 0 44 40">
+  <g transform="translate(-5.8 -3.2) scale(.497 .493)">
+    <defs><g id="social-confetti-streamers"><path d="M37.4 31.6C30.4 28.2 25.7 55.1 20.4 75.1Q17.2 76.3 19.9 80Q23 84.1 25.8 80C44.2 77.3 65.8 74.5 70.2 70Q72.3 67.9 70.1 64.2C62.8 74.3 34.7 52.4 39.8 33Z"/>
+  <path d="M37.8 23.9L37.4 14.5C42.7 10.3 48.7 15.6 49.3 20.2C51.4 33.5 50.6 36.9 44.6 44.45C39.3 31.1 49.9 32.4 48.6 25.1Q44.4 20.3 37.8 23.9Z"/>
+  <path fill-rule="evenodd" d="M51 49.6Q61.6 49 65.8 44.3C53.8 48.5 49.5 42.3 55 31C59.6 22.3 68.6 26.7 72.3 34.5Q76.6 29.1 76.8 20.7L81.8 26.6Q81.1 32.5 73.9 39.4Q68.8 53.5 54.2 55.8ZM58.8 37.4Q63.4 39.5 68 37.5Q62.9 29.2 58.8 37.4Z"/>
+  <path d="M79.1 45.3Q79.9 41.4 87 39.2L91.1 46.5ZM64.15 60.4C67.3 55.2 88.8 45.3 96 63.1L88.95 65.2C86.05 55.4 75 51.8 70.6 59.2Z"/></g></defs>
+    <use href="#social-confetti-streamers" stroke="#000" stroke-linejoin="round" stroke-width="7.5" opacity=".5"/>
+    <use href="#social-confetti-streamers" fill="#ffc65f"/>
+  </g>
 </svg>

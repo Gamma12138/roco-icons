@@ -1,2 +1,1 @@
-<g fill="#9a2e2e">{{hud/ribbon}}</g>
-  <path d="M32 3H74L71 8 75 13 73 18 77 29H22Q25 22 32 23Q45 25 36 15L29 7Z" fill="#a93630"/>
+<g transform="translate(.2 .8)" fill="#9c2b2a" color="#b13c3b">{{hud/ribbon}}</g>

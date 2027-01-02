@@ -1,7 +1,4 @@
-<g fill="#c6c4b7">{{hud/bat-wing}}</g>
-  <g transform="translate(0 23) scale(0.58)">
-  <g fill="#c6c4b7" stroke="#272734" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">{{hud/heart}}</g>
-  </g>
-  <g transform="translate(8 31) scale(0.32)">
-  <g fill="#c6c4b7">{{hud/heart}}</g>
+<g transform="translate(3.5 2.9) scale(.89 .893)">
+    <g stroke="#000" opacity=".4" stroke-width="6.6" stroke-linejoin="round">{{hud/bat-wing}}{{hud/cheer-heart}}</g>
+    <g fill="#c4c2b6">{{hud/bat-wing}}{{hud/cheer-heart}}</g>
   </g>

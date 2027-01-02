@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="44" viewBox="0 0 42 44">
+  <defs>
+    <path id="body" d="M3.4 14.1Q2.3 10.9 5.5 10.9L15.5 11L23.1 4Q25.6 1.9 26.5 5.1L29 14.9L37.6 20Q40.3 21.8 37.8 23.7L29.4 29.6L27.9 38.9Q27.5 42.3 24.4 40.1L16.4 34.9L6 35.9Q2.6 36.2 3.6 32.9L6.6 23.2Z"/>
+    <clipPath id="inside"><use href="#body"/></clipPath>
+  </defs>
+  <use href="#body" stroke="#000" stroke-opacity=".51" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke"/>
+  <g fill="currentColor" clip-path="url(#inside)">
+    <path d="M23.8 1.9Q24.9 8.2 21.3 13.1Q19.4 17.7 22.2 16.9L30.1 14.8L27.3 1ZM2.3 28.7C6.5 36.3 10.9 27.5 15.7 29Q18.6 29.3 20.5 33.2Q31.9 19.2 40.2 21.4L40.1 42.7H1Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M9.3 28.4C9.6 25.2 13.5 24.9 14.3 28.7M21.1 23C21.9 18 27 18.1 27.7 22.5"/>
+  </g>
+</svg>

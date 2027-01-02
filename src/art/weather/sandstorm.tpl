@@ -1,1 +1,1 @@
-<g fill="#987a43">{{hud/weather-sandstorm}}</g>
+<g fill="#967a46">{{hud/weather-sandstorm}}</g>

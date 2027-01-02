@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <path d="M9 35Q11 3 37 8Q54 10 53 34C70 37 61 44 52 47L56 58 37 51 14 60 17 48Q-9 39 9 35Z" fill="#55267a" stroke="#2d164f" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M4 39 20 33 56 29Q66 33 47 42Q35 62 15 43Z" fill="#e4b18f"/>
-  <path d="M14 37 24 49 17 35M46 31 43 45 50 32" fill="#994e2f"/><path d="M35 14V2L42 8 48 3 52 10 61 8 56 22Z" fill="#ffbd43" stroke="#402737" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M21 33 24 41M44 32 38 37 45 37" fill="none" stroke="#202325" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M30 43Q33 46 36 42" fill="none" stroke="#202325" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="104" viewBox="0 0 115 104">
+  <path fill="#522c7c" d="M28.4 61.3L46.9 84.7Q45.4 98.9 24 103.5Q28.9 85 28.4 61.3ZM74 83L91 69.5Q98.6 78 100.1 94Q84.6 93.2 74 83Z"/>
+  <path fill="#522c7c" d="M17 58.3C17 25.2 36.3 8.8 62.5 10.1Q89 9.8 96.5 48.1C120.4 50 122.3 57.6 93.1 73.5C76.9 84.3 39.5 87.4 17.3 80.2Q1.5 75.9 1.1 70Q.6 67 17 58.3Z"/>
+  <path fill="#e6bc99" d="M6 69.7Q11.2 65.6 18.9 62.1Q20.7 71.7 27.6 78Q11.2 76.3 6 69.7ZM96.2 51.7Q112.6 52.5 109.4 57Q104.9 62.5 90.4 70.9Q95.7 62.4 96.2 51.7Z"/>
+  <path fill="#522c7c" d="M18.8 58Q58.5 40 96.3 48Q96.5 87.8 55.4 91Q25.2 91.8 18.8 58Z"/>
+  <defs><path id="battle-victory-face" d="M23 59.5Q57.5 45.8 91.1 50.3C91.5 74.2 77.5 86.7 55.7 87C38.3 87.4 25 74 23 59.5Z"/>
+    <clipPath id="battle-victory-cheeks"><use href="#battle-victory-face"/></clipPath></defs>
+  <use href="#battle-victory-face" fill="#e6bc99"/>
+  <g fill="#e0a377" clip-path="url(#battle-victory-cheeks)">
+    <ellipse cx="35.8" cy="73.8" rx="8.2" ry="8.2"/>
+    <ellipse cx="83" cy="69.6" rx="8.4" ry="8.5"/>
+  </g>
+  <path fill="#ffc755" stroke="#522c7c" stroke-width="2.8" stroke-linejoin="round" d="M58.9 28.5L59.3 10.6C54.2 7.3 58 .6 62.5 2.1Q67.7 3.8 65 9.1L70.9 12.9L77.7 9Q75 1.9 81.3 1.5C87.3 1.3 88.8 8.6 83.7 11.3L87.6 16.8L94.4 15.7C94.8 9 103.1 9.2 104.3 14.2Q105.4 19.8 99.7 20.5L90.5 36.7Q74.9 35.4 58.9 28.5Z"/>
+  <path fill="#202020" d="M32.9 52.5L38.1 50L45.2 70.7L39.7 72.3ZM63.8 62.5L81.7 49.6L85.1 55.3L72 62.7L84.4 60.1L84.7 61.5L66.6 66.1Z"/>
+  <path d="M53.1 76.9Q60 80.5 66.7 74.2" fill="none" stroke="#202020" stroke-width="1.9"/>
 </svg>

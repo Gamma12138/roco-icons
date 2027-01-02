@@ -1,2 +1,8 @@
-{{hud/mage}}<path d="M37 10Q47 16 46 3M53 14 58 6M38 24Q46 10 54 23" fill="none" stroke="#c44848" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M18 36H27M38 35 46 32M28 45 40 41" fill="none" stroke="#151515" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(0 -4)">{{hud/mage}}</g>
+  <g fill="#c94747" stroke="#522c7c" stroke-width="5.4" stroke-linejoin="round" paint-order="stroke">
+    <path d="M66 13.9L69.2 8.2L76.1 11.1L76.5 3.1H83.3C83.5 19.2 79.8 19.4 66 13.9Z"/>
+    <path d="M94.6 2.9L98.2 8.5C85.5 17.2 90.4 19.9 102.6 25.4L100.2 31.4C83.7 25.9 77 15.5 94.6 2.9Z"/>
+    <path d="M63.1 18.9Q89.3 17.9 68.6 39L64 34.6L71.7 26.2L63.1 25.3Z"/>
+    <path d="M76 42C76.6 25.7 83.9 25.1 96.4 32L93.3 37.1Q84.8 32.4 83.7 35.4L82.7 42Z"/>
+  </g>
+  <path fill="#202020" d="M29.1 54.2L51.1 56.4V60.1H29.1ZM63 55.5L84.1 48.2L85.1 54.6L64 59.1ZM46.1 71.3L69 62.2L71 66L48.1 76.3Z"/>

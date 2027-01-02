@@ -1,2 +1,4 @@
-<g transform="translate(.4 .2) scale(.762 .776)" fill="#151515">{{hud/menu-base}}</g>
-  <g transform="translate(16.5 6.3) scale(1.309)" fill="#c1bcb2">{{hud/door}}</g>
+<g opacity=".7">
+    <g transform="translate(.25 .25) scale(1.035 1.035)" fill="#272727">{{hud/menu-base}}</g>
+    <g transform="translate(27.6 18.4) scale(1.31 1.36)" fill="#f4eee1">{{hud/door}}</g>
+  </g>

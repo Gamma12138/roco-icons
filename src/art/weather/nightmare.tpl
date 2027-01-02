@@ -1,1 +1,1 @@
-<g fill="#984ee0">{{hud/weather-nightmare}}</g>
+<g fill="#944eea">{{hud/weather-nightmare}}</g>

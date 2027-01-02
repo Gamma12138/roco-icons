@@ -1,9 +1,8 @@
-<rect x="0" y="11" width="82" height="30" rx="15" fill="#222"/>
-  <g transform="translate(10 8) scale(0.51)">
-  <path d="M3 7H16L19 20H61L50 45H22L13 15H3Z" fill="#ffbd43"/>
-  <circle cx="25" cy="53" r="5" fill="#ffbd43"/>
-  <circle cx="47" cy="53" r="5" fill="#ffbd43"/>
-  <g transform="translate(28 17) scale(0.44)">
-  <g fill="#272734">{{hud/star}}</g>
+<path fill="#1f1f1f" d="M40 21H113C143 21 157 27 157 48C157 68 144 77 118 77H40Q0 77 0 49Q0 21 40 21Z"/>
+  <g fill="#d89832" stroke="#151515" stroke-width="4" stroke-linejoin="round">
+    <path d="M32 21L32.2 9.3Q32.2 5.3 36.5 5.9L43 8.5L48 6.5Q54 5.6 53.2 11L53 19Z"/>
+    <path d="M52 18Q55.2 7.2 65 8.4Q65.3 .1 71 3.4Q77.5 6.1 72.9 10.6Q76.5 11 78.8 18Z"/>
+    <path fill-rule="evenodd" d="M12.5 10.7L23.6 10Q27 9.8 28.4 13.3L30 18.7L77.4 14.4Q83.3 14.4 83 20.6L80.3 46.9L40.2 50.2L40.3 51.7L75 49L74.3 59L47.6 61.2A10.6 10.6 0 1 1 28.9 54.7L18.1 22.3L12.5 22.7C5.6 23.2 5 11.3 12.5 10.7ZM53.4 24.3L56.7 29.4L62.3 30L58.6 34.8L59.6 40.2L54.8 38.3L50 41L50.1 35.5L45.9 31.6L51.2 30Z"/>
+    <circle cx="80.1" cy="57.2" r="16.2"/>
   </g>
-  </g>
+  <path fill="none" stroke="#151515" stroke-width="1.7" stroke-linejoin="round" d="M70.9 56L75.4 53.6L78.2 48.3L82.5 52.1L87.9 52.6L85.5 57.2L86.5 63.1L81 62.7L75.9 65.6L75.1 59.9ZM75.4 53.6L78.6 57.5L75.1 59.9"/>

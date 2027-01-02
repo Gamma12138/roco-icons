@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" color="#fff" fill="currentColor">
-  <path d="M12 17Q14 6 32 7C54 6 56 22 38 28Q28 31 28 39" fill="none" stroke="currentColor" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="28" cy="54" r="6" fill="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="25" height="33" viewBox="0 0 25 33" color="#6a5845" fill="currentColor">
+  <path d="M3.7 11.1C1.4 2.4 20.9 .2 21.2 8.6C21.5 14.5 12.5 14 13 20.2" fill="none" stroke="currentColor" stroke-width="6.1" stroke-linecap="round"/>
+  <ellipse cx="15.4" cy="28.4" rx="4.4" ry="3.5" transform="rotate(-14 15.4 28.4)"/>
 </svg>

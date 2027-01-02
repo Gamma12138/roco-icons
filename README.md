@@ -1,6 +1,6 @@
 # roco-icons
 
-[![SVG 887](https://img.shields.io/badge/SVG-887-4c1?style=flat&logo=svg&logoColor=white)](icons/)
+[![SVG 892](https://img.shields.io/badge/SVG-892-4c1?style=flat&logo=svg&logoColor=white)](icons/)
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
 [![React >=18 <20](https://img.shields.io/badge/React-%3E%3D18%20%3C20-61dafb?style=flat&logo=react&logoColor=20232a)](package.json)
 [![Preact >=10.11 <12](https://img.shields.io/badge/Preact-%3E%3D10.11%20%3C12-673ab8?style=flat&logo=preact&logoColor=white)](package.json)
@@ -9,7 +9,7 @@
 [![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
 [![Vite 8.4.6](https://img.shields.io/badge/Vite-8.4.6-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
-《洛克王国：世界》非官方图标库，收录 29 类、887 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
+《洛克王国：世界》非官方图标库，收录 29 类、892 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
 
 | 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 首领血脉标签 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -55,7 +55,7 @@ npm pack
 在与 `roco-icons` 同级的目标项目中安装。以下文件名以当前版本为例，其他版本以 `npm pack` 输出为准
 
 ```sh
-npm install ../roco-icons/roco-icons-0.3.3.tgz
+npm install ../roco-icons/roco-icons-0.4.0.tgz
 ```
 
 | 框架 | 导入入口 | 运行要求 | 静态导入 | 动态加载 |
@@ -343,7 +343,7 @@ npm test
 npm run site:build
 ```
 
-`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、887 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
+`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、892 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
 
 ## 素材说明
 
