@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="94" viewBox="0 0 90 94">
+  <defs>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="#e3faff"/>
+      <stop offset=".12" stop-color="#aff8ff"/>
+      <stop offset="1" stop-color="#44e6ff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.6"/>
+    </filter>
+    <path id="mark" d="M14 35Q24 13 43.4 13C77.7 13 83 44.3 56 53Q48.5 55.4 48.5 63H33.6C33.6 45.4 46.2 47.6 54 40.6C62 33.3 54 21 41.5 21Q28.8 21 21 34L27.6 39 23.4 43ZM41 66.4 49.4 75 41 83.5 32.4 75Z"/>
+  </defs>
+  <use href="#mark" fill="#009efb" stroke="#009efb" stroke-width="4" filter="url(#glow)"/>
+  <use href="#mark" fill="url(#ice)" stroke="url(#ice)" stroke-width="1" stroke-linejoin="round"/>
+</svg>

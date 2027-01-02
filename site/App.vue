@@ -7,7 +7,7 @@ import {
   Sparkles, BookOpen, MapPin, Orbit, CircleDot, PawPrint, Zap, Activity,
   Sword, Shield, HeartPulse, WandSparkles, CloudSun, Compass, SlidersHorizontal,
   Star, RotateCcw, Copy, Download, Check, Menu,
-  Palette, Layers, Grid2X2, Grid3X3, SwatchBook
+  Palette, Layers, Grid2X2, Grid3X3, SwatchBook, PanelsTopLeft, CalendarDays, HeartCrack, ScrollText, Hand, MessagesSquare
 } from '@lucide/vue'
 import catalog from '../catalog.json'
 import logo from './logo.svg'
@@ -25,6 +25,10 @@ const sections = [
     ['map','地图导航',MapPin],
     ['management','精灵管理',SlidersHorizontal]
   ]],
+  ['世界与交互', [
+    ['hud','主界面功能',PanelsTopLeft],['season','赛季入口',CalendarDays],['health','生命值',HeartCrack],
+    ['quests','任务标记',ScrollText],['interaction','世界交互',Hand],['social','社交互动',MessagesSquare]
+  ]],
   ['战斗',[
     ['symbols','属性符号',Orbit],['enhance','属性强化',Zap],['resist','属性抗性',Shield],
     ['energy','发光属性',WandSparkles],['battle','战斗属性',Sword],['skills','技能分类',Layers],
@@ -36,7 +40,7 @@ const groupName = (id:string) => groups.find(([key])=>key===id.split('/')[0])?.[
 const front=['types/grass','types/fire','types/water','types/light','types/electric','types/ice',
 'types/dragon','types/poison','types/earth','types/bug','types/wing','types/cute',
 'types/ghost','types/dark','types/normal','types/martial','types/mechanical','types/illusion']
-const order = ['types','bloodlines','guluqiu','marks','chroma','chroma-cards','flowers','energy','map','weather','status','commands','skills','handbook','bloodline-labels','management','profile','stats','partners','symbols','enhance','resist','battle']
+const order = ['types','bloodlines','guluqiu','marks','chroma','chroma-cards','flowers','hud','season','health','quests','interaction','social','energy','map','weather','status','commands','skills','handbook','bloodline-labels','management','profile','stats','partners','symbols','enhance','resist','battle']
 const groupOf=(item:Entry)=>item.id.split('/')[0]
 const rank = (item:Entry)=>order.indexOf(groupOf(item))*100+front.indexOf(item.id)
 const all = [...catalog].sort((a,b)=>rank(a)-rank(b))
@@ -108,7 +112,8 @@ const surfaces=[['grid','透明'],['white','白色'],['gray','浅灰'],['ink','�
 const supported=computed(()=>current.value.mono)
 const isDarkIcon = (i:Entry) => /^profile\/.+-dark$/.test(i.id)
 const detailSize=computed(()=>Math.min(size.value,244*current.value.height/current.value.width))
-const displayedColor=computed(()=>supported.value&&color.value!=='#ffffff'?' color="'+color.value+'"':'')
+const defaultColor=computed(()=>current.value.defaultColor ?? '#ffffff')
+const displayedColor=computed(()=>supported.value&&color.value!==defaultColor.value?' color="'+color.value+'"':'')
 const isDynamic=computed(()=>format.value==='category'||format.value==='dynamic')
 const snippet=computed(()=>{
   const i=current.value
@@ -138,7 +143,7 @@ const code=computed(()=>{
   return (framework.value==='React'&&isDynamic.value?"'use client'\n\n":'')+'import { '+component+" } from '"+entry+"'\n\nexport function IconExample() {\n  return "+snippet.value+'\n}'
 })
 function reset() {
-  size.value=96;color.value='#ffffff';surface.value=supported.value?'ink':isDarkIcon(current.value)?'gray':'grid'
+  size.value=96;color.value=defaultColor.value;surface.value=supported.value?'ink':isDarkIcon(current.value)?'gray':'grid'
 }
 watch(current,reset,{immediate:true})
 let timer:number

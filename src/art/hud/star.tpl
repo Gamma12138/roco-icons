@@ -1,0 +1,1 @@
+<path fill="#ffc65f" stroke="#292929" stroke-width="4.4" stroke-linejoin="round" paint-order="stroke" d="M11.5 3.5Q12.7 1 14.1 3.3L17.4 7.1L21.1 7.2Q24.1 7.4 22.4 10.1L20 13.7L20.9 18.4Q21.5 20.8 19 20.3L14.1 19L9.1 21.6Q6.7 22.4 6.8 19.8L6.9 15.1L3.5 12Q1.5 9.6 4.2 8.8L9 7.8Z"/>

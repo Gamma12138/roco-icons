@@ -13,7 +13,7 @@ export function scopeBody(body, instance) {
   return body.replace(/(\bid="|url\(#|href="#)([\w.-]+)/g, (_, start, id) => start + prefix + id)
 }
 
-export function renderIcon({ width, height, mono, body, size, color, label, attrs = {}, instance }) {
+export function renderIcon({ width, height, defaultColor, body, size, color, label, attrs = {}, instance }) {
   const box = dimensions(width, height, size)
   const accessibleName = label ?? attrs['aria-label']
   return {
@@ -22,7 +22,7 @@ export function renderIcon({ width, height, mono, body, size, color, label, attr
       width: box.width,
       height: box.height,
       viewBox: '0 0 ' + width + ' ' + height,
-      ...(mono ? { color: color ?? '#fff', fill: 'currentColor' } : {}),
+      ...(defaultColor ? { color: color ?? defaultColor, fill: 'currentColor' } : {}),
       ...(accessibleName ? { role: 'img', 'aria-label': accessibleName } : { 'aria-hidden': 'true' }),
       ...attrs,
     },

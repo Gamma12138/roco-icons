@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="63" height="63" viewBox="0 0 63 63">
   <circle cx="31.5" cy="31.35" r="31.2" fill="#dd572a"/>
   <circle cx="32" cy="31.5" r="20.15" fill="#ff9c42"/>
-  <g fill="#4d2725">
+  <g fill="#32191b">
     <rect x="47.6" y="5.6" width="10" height="10" rx=".75" stroke="#dd572a"/>
     <rect x="5.6" y="47.5" width="10" height="10" rx=".75" stroke="#dd572a"/>
     <rect x="47.6" y="47.5" width="10" height="10" rx=".75" stroke="#dd572a"/>
-    <path d="M1.5 9.25 30.15 19.2 37.75 10.55Q39.4 8.8 40.15 11.25L43.25 22.95 54.3 28.65
+    <g fill="#4d2725">
+      <rect x="49.5" y="7.5" width="6.2" height="6.2" rx=".5"/>
+      <rect x="7.5" y="49.4" width="6.2" height="6.2" rx=".5"/>
+      <rect x="49.5" y="49.4" width="6.2" height="6.2" rx=".5"/>
+    </g>
+    <path fill="#4d2725" d="M1.5 9.25 30.15 19.2 37.75 10.55Q39.4 8.8 40.15 11.25L43.25 22.95 54.3 28.65
       Q56.1 29.75 54.3 31.25L44.25 38.25 43.35 50Q43.15 52.35 41.1 51.15
       L30.3 44.05 19.45 46.15Q17.3 46.5 18 44.2L21.95 33.05 1 11.65Q-.95 9 1.5 9.25Z"/>
   </g>
-  <rect x="29.25" y="26.6" width="10.5" height="10.5" rx="1.2" transform="rotate(-29 34.5 31.85)" fill="#ea3e19"/>
+  <rect x="29.7" y="27.05" width="9.6" height="9.6" rx="1.2" transform="rotate(-29 34.5 31.85)" fill="#ea3e19"/>
 </svg>

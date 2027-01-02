@@ -13,12 +13,12 @@ const save=(path,lines)=>writeFileSync(out+path,lines.join('\n')+'\n')
 copyFileSync('src/vue/runtime.js',out+'runtime.js')
 copyFileSync('src/vue/dynamic.js',out+'create-dynamic.js')
 const exportsList=[], types=[]
-for(const {file,component,width,height,mono} of catalog){
+for(const {file,component,width,height,mono,defaultColor} of catalog){
   const svg=readFileSync(file,'utf8').trim()
   const body=svg.replace(/^<svg[^>]*>|<\/svg>$/g,'').trim()
   const path='icons/'+component+'.js'
   save(path,["import { icon } from '../runtime.js'",
-    'export default /* @__PURE__ */ icon('+[component,width,height,mono,body].map(x=>JSON.stringify(x)).join(',')+')'])
+    'export default /* @__PURE__ */ icon('+[component,width,height,mono ? defaultColor ?? "#fff" : null,body].map(x=>JSON.stringify(x)).join(',')+')'])
   exportsList.push("export {default as "+component+"} from './"+path+"'")
   types.push("export declare const "+component+": DefineComponent<IconProps>")
 }

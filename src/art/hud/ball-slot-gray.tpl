@@ -1,0 +1,2 @@
+<path fill="#fff" opacity=".72" stroke="#fff" stroke-width=".58" stroke-linejoin="round" fill-rule="evenodd" d="M16 .9A15.1 15.1 0 1 1 16 31.1A15.1 15.1 0 1 1 16 .9ZM13.8 8.7Q16 5.6 18.2 8.7L19.7 11.3L23.1 12.3Q26 13.3 23.8 16L21.9 18.1L22.1 21.9Q22.4 25.4 19.1 24.1L16 22.7L12.9 24.1Q9.6 25.4 9.9 21.9L10.1 18.1L8.2 16Q6 13.3 8.9 12.3L12.3 11.3Z"/>
+  <circle cx="16" cy="16" r="14.7" stroke="#fff" stroke-opacity=".62" stroke-width=".8" fill="none"/>

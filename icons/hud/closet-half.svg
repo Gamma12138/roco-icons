@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="94" viewBox="0 0 84 94">
+  <defs>
+    <path id="hud-closet-half-side" d="M11.1 35.3Q23.4 22.3 34.4 14.8C38 26.8 59 29.7 66.8 17.1L73.8 23.8Q60.6 23.1 48.5 35.7L45.6 32L42.1 39.2H33.5L39.1 45.2L31.3 56L31.5 63.8Q40.3 71.5 47.1 73.8L47.4 82.1Q29.6 81.7 20.6 77.7Q22 52.3 28.1 29.9Q24.4 40.9 21.5 46.2ZM36 13Q40 9.9 59.1 12.8Q64 13.6 65.6 16.1C57 26.5 40.9 24.6 36 13ZM40.5 13.1Q48.7 22.7 59.8 14.3Z" fill-rule="evenodd"/>
+    <filter id="hud-closet-half-halo" x="-24%" y="-22%" width="148%" height="144%"><feGaussianBlur stdDeviation="3.7"/></filter>
+    <mask id="hud-closet-half-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="84" height="94">
+      <rect width="84" height="94" fill="#fff"/>
+      <use href="#hud-closet-half-side" fill="#000"/>
+    </mask>
+  </defs>
+  <use href="#hud-closet-half-side" fill="#fae068" stroke="#fae068" stroke-width="3.8" stroke-linejoin="round" mask="url(#hud-closet-half-outside)" filter="url(#hud-closet-half-halo)"/>
+  <use href="#hud-closet-half-side" fill="#fff" opacity=".77"/>
+</svg>

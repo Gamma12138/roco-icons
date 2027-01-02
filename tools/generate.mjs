@@ -20,7 +20,7 @@ const offsets = JSON.parse(read('src/shared/offsets.json'))
 const plate = read('src/shared/bloodline-base.tpl')
 const inner = xml => xml.replace(/^<svg[^>]*>|<\/svg>$/g,'').trim()
 const cap = word => word[0].toUpperCase() + word.slice(1)
-const prefixes = {'chroma-cards':'chroma-card',types:'type',bloodlines:'bloodline', 'bloodline-labels':'bloodline-label',
+const prefixes = {quests:'quest','chroma-cards':'chroma-card',types:'type',bloodlines:'bloodline', 'bloodline-labels':'bloodline-label',
  stats:'stat',partners:'partner',flowers:'flower',symbols:'symbol',skills:'skill',commands:'command',marks:'mark'}
 function expandTemplate(source) {
   return source.replace(/\{\{([\w/-]+)\}\}/g, (_,part) => {
@@ -78,8 +78,9 @@ function buildChromaCards({colors, pairs, particles}) {
 
 const cards = buildChromaCards(JSON.parse(read('src/catalog/chroma-cards.json')))
 const list = []
-for (const [id, [name,width,height,mono,template]] of Object.entries({...records, ...taggedFlowers(), ...cards})) {
+for (const [id, [name,width,height,mono,template,defaultColor]] of Object.entries({...records, ...taggedFlowers(), ...cards})) {
   if (!/^[a-z][a-z0-9-]*\/[a-z0-9-]+$/.test(id)) throw Error(id)
+  if (defaultColor && (!mono || !/^#[a-f0-9]{6}$/.test(defaultColor))) throw Error(id)
   const [group,key] = id.split('/')
   const file = 'icons/'+id+'.svg'
   const component = (prefixes[group]??group).split('-').concat(key.split('-')).map(cap).join('')
@@ -98,14 +99,14 @@ for (const [id, [name,width,height,mono,template]] of Object.entries({...records
       let source = template
       if (group === 'flowers' && flowerColors[key]) source = flowerBody(key)
       const body = expandTemplate(source ?? read(src+'.tpl'))
-      svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'"'+(mono?' color="#fff" fill="currentColor"':'')+'>\n  '+body+'\n</svg>'
+      svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'"'+(mono?' color="'+(defaultColor ?? '#fff')+'" fill="currentColor"':'')+'>\n  '+body+'\n</svg>'
     }
   }
   if (/\{\{|undefined|<image\b|<script\b|<foreignObject/i.test(svg)) throw Error(id)
   const prefix = id.replace('/','-')+'-'
   svg = svg.replace(/\bid="([^"]+)"/g,(_,s)=>'id="'+prefix+s+'"').replace(/(url\(#|href="#)([\w.-]+)/g,(_,p,s)=>p+prefix+s)
   emit(file,svg+'\n')
-  list.push({id,name,component,file,width,height,mono,pinyin:pinyin(name,{toneType:'none',separator:''}).replace(/[^a-z0-9]/gi,'')})
+  list.push({id,name,component,file,width,height,mono,defaultColor,pinyin:pinyin(name,{toneType:'none',separator:''}).replace(/[^a-z0-9]/gi,'')})
 }
 for(const prop of ['id','component','file']) if(new Set(list.map(x=>x[prop].toLowerCase())).size!==list.length) throw Error(prop)
 emit('catalog.json','[\n'+list.map(x=>'  '+JSON.stringify(x)).join(',\n')+'\n]\n')

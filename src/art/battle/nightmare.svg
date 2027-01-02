@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+  <radialGradient id="dark">
+  <stop stop-color="#100517"/>
+  <stop offset=".8" stop-color="#3d0011"/>
+  <stop offset="1" stop-color="#7c132c"/>
+  </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#dark)"/>
+  <circle cx="9" cy="22" r="8" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="20" cy="10" r="4" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="22" cy="18" r="5" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="42" cy="18" r="4" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="50" cy="31" r="7" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="34" cy="44" r="4" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="26" cy="33" r="3" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="16" cy="40" r="3" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="32" cy="9" r="3" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="42" cy="51" r="5" fill="#180419" stroke="#5c0b26" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="43" cy="28" r="2" fill="#c92750"/>
+  <circle cx="24" cy="17" r="1" fill="#ad1630"/>
+</svg>

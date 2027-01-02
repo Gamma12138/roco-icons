@@ -29,7 +29,7 @@ function verify(html, item, props, framework) {
   assert.equal(attrs.role,props.label ? 'img' : undefined,framework+':'+id)
   assert.equal(attrs['aria-label'],props.label,framework+':'+id)
   assert.equal(attrs['aria-hidden'],props.label ? undefined : 'true',framework+':'+id)
-  assert.equal(attrs.color,mono ? (props.color ?? '#fff') : undefined,framework+':'+id)
+  assert.equal(attrs.color,mono ? (props.color ?? item.defaultColor ?? '#fff') : undefined,framework+':'+id)
   assert.equal(attrs.fill,mono ? 'currentColor' : undefined,framework+':'+id)
   for(const ref of refs(html)) assert(ids(html).includes(ref),framework+':'+id+':'+ref)
   return attrs

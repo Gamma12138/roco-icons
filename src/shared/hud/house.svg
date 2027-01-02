@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="54" viewBox="0 0 54 54">
+  <defs>
+    <path id="outline" d="M6 23.8C9.1 17.1 16.8 9.1 20 8.9Q22.5 8.9 29.8 14L29.8 11Q26.7 8.4 32.5 8Q38.9 7.9 35.9 11L35.9 13.9C40.8 14.7 44.9 18.5 46.3 24H43.2L42.2 37.8C46.8 37.7 47.9 41.9 42.3 42H10.8Q4.3 40.3 10.8 37.7L9.7 24Z"/>
+    <g id="house" stroke-linejoin="round">
+      <use href="#outline" fill="#f4eee1" stroke="#f4eee1" stroke-width="4"/>
+      <use href="#outline" fill="#433f84"/>
+      <path d="M8 25H11.7Q12.9 25 14.1 23.8L20.5 16.4Q21.1 15.7 22 16.5L28.7 24Q29.7 25 31.3 25H44.7" fill="none" stroke="#f4eee1" stroke-width="2.1" stroke-linejoin="round"/>
+      <path fill="#f4eee1" d="M14.8 30.8V27.4a2.2 2.2 0 0 1 4.4 0V30.8ZM22.4 30.8V27.4a2.2 2.2 0 0 1 4.4 0V30.8Z"/>
+    </g>
+    <use id="shade" href="#outline" fill="#242424" stroke="#242424" stroke-width="5" stroke-linejoin="round" transform="translate(1.4 2.3)"/>
+  </defs>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57" height="48" viewBox="0 0 57 48">
+  <defs>
+    <mask id="battle-leader-diamond">
+      <rect width="57" height="48" fill="#fff"/>
+      <path d="M30.8 26L34.5 28.4L31.9 32L28.2 29.5Z" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#battle-leader-diamond)">
+    <g fill="#af3d3d" stroke="#af3d3d" stroke-width="5.4" stroke-linejoin="round" transform="translate(.15 1.1)"><path fill-rule="evenodd" d="M6.6 18.8C1.8 19 1.9 12.5 5.7 12.5Q9.8 12.5 8.7 17.1L19.6 19.7L25.6 10.8C19.5 9.9 21.4 2.1 25.7 2.6C30.4 2.5 32.2 8.7 27.9 10.3L37.8 17.2L45.6 10.7C42.1 7.5 47.6 3.2 50.2 6.7Q52.2 10.6 47.5 11.5L47.6 36.8Q33 36.9 13.9 43.7Z" transform="translate(0 1) scale(1.04 .96)"/></g>
+    <g fill="#f4eee1"><path fill-rule="evenodd" d="M6.6 18.8C1.8 19 1.9 12.5 5.7 12.5Q9.8 12.5 8.7 17.1L19.6 19.7L25.6 10.8C19.5 9.9 21.4 2.1 25.7 2.6C30.4 2.5 32.2 8.7 27.9 10.3L37.8 17.2L45.6 10.7C42.1 7.5 47.6 3.2 50.2 6.7Q52.2 10.6 47.5 11.5L47.6 36.8Q33 36.9 13.9 43.7Z" transform="translate(0 1) scale(1.04 .96)"/></g>
+    <path fill="#af3d3d" d="M30.1 22L37.8 27L32.6 34.9L24.7 29.8Z"/>
+  </g>
+</svg>

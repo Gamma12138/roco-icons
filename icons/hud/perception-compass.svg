@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="68" viewBox="0 0 68 68">
+  <defs>
+    <radialGradient id="hud-perception-compass-aura"><stop offset=".5" stop-color="#10eaff" stop-opacity=".49"/><stop offset=".72" stop-color="#00f4ff" stop-opacity=".29"/><stop offset="1" stop-color="#00eaff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="34" cy="34" r="34" fill="url(#hud-perception-compass-aura)"/>
+  <circle cx="34" cy="34" r="23.2" fill="#419eb1" stroke="#e3ffff" stroke-width="1.4"/>
+  <circle cx="34" cy="34" r="18.3" fill="#fff"/>
+  <g fill="#419eb1">
+    <path d="M21.3 33.6 34.6 40.8 38.5 26.3" stroke="#419eb1" stroke-width="1.8" fill="none"/>
+    <circle cx="21.3" cy="33.6" r="3.3"/><circle cx="34.6" cy="40.8" r="3.6"/><circle cx="38.5" cy="26.3" r="6"/>
+    <circle cx="28" cy="29.3" r="1.25"/><circle cx="45" cy="36.9" r="2.65"/>
+  </g>
+</svg>

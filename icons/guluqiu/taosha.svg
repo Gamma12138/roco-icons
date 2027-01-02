@@ -4,17 +4,17 @@
   </defs>
   <g clip-path="url(#guluqiu-taosha-rim)">
     <path fill="#694f88" d="M0 0H63V63H0Z"/>
-    <path fill="#7f594e" d="M26 55Q53 48.7 63 32V63H26Z"/>
-    <path fill="#977c48" d="M0 28Q4.5 40 21.7 46.7 26.4 48.55 32.7 56.9L37.6 52.25Q55 54.8 63 40V63H0Z"/>
+    <path fill="#7f594e" d="M26 55Q50 51 63 30V63H26Z"/>
+    <path fill="#977c48" d="M0 28Q5.2 42 23.8 47.3C28.4 48.4 29 56.2 32.6 56.2Q34.2 56.2 37.3 52.9Q53.5 51.6 63 40.3V63H0Z"/>
   </g>
-  <g fill="#ffd779">
+  <g fill="#ffd779" stroke="#503877" stroke-width="1.6" paint-order="stroke">
     <circle cx="21" cy="14.5" r="2.05"/>
     <circle cx="15.45" cy="22.55" r="1.65"/>
-    <circle cx="22.3" cy="52.55" r="1.15"/>
-    <circle cx="50.95" cy="41.6" r="1.45"/>
-    <path fill-rule="evenodd" d="M30.5 12Q32.95 8 35.4 12L40.95 23.15 52 29Q55 31.4 52 33.8L41.25 39.25 35.4 50
+    <circle stroke="none" cx="22.3" cy="52.55" r="1.15"/>
+    <circle stroke="none" cx="50.95" cy="41.6" r="1.45"/>
+    <path stroke="#503877" stroke-width="2.1" paint-order="stroke" stroke-linejoin="round" fill-rule="evenodd" d="M30.5 12Q32.95 8 35.4 12L40.95 23.15 52 29Q55 31.4 52 33.8L41.25 39.25 35.4 50
       Q32.95 54 30.5 50L25 39.35 13.85 33.7Q10.4 31.35 13.85 29L25 23.05Z
-      M32.95 20.5 43 31.35 32.95 41.35 22.95 31.35Z"/>
-    <path d="M32.95 23.75 39.8 31.35 32.95 38.25 26.1 31.35Z"/>
+      M32.6 21 42.6 31.35 32.6 41.35 22.6 31.35Z"/>
+    <path stroke="none" d="M32.6 23.6 40.35 31.35 32.6 39 24.85 31.35Z"/>
   </g>
 </svg>

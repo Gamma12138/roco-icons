@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <g transform="translate(4 12.7) scale(.845)">
+    <g fill="none" stroke="#212121" stroke-opacity=".17" stroke-width="3.8" stroke-linejoin="round"><path fill-rule="evenodd" d="M1 47C0 14 23 -2 52 1Q47 6 51 10Q55 13 59 11Q63 9 56 4Q69 1 79 9Q64 11 64 24Q65 27 76 27C75 31 64 36 65 42Q66 44 72 39C70 58 32 79 9 52Q1 51 1 47ZM14 36.5a20 20 0 1 0 40 0 20 20 0 1 0-40 0Z"/>
+  <path d="M68 23Q71 14 77 15Q82 16.5 85 12Q84 23 76 21.5Q71 20 68 23Z"/></g>
+    <g fill="#f4eee1">
+      <path fill-rule="evenodd" d="M1 47C0 14 23 -2 52 1Q47 6 51 10Q55 13 59 11Q63 9 56 4Q69 1 79 9Q64 11 64 24Q65 27 76 27C75 31 64 36 65 42Q66 44 72 39C70 58 32 79 9 52Q1 51 1 47ZM14 36.5a20 20 0 1 0 40 0 20 20 0 1 0-40 0Z"/>
+  <path d="M68 23Q71 14 77 15Q82 16.5 85 12Q84 23 76 21.5Q71 20 68 23Z"/>
+      <path d="M23.5 47.1A14.92 14.92 0 1 1 28.3 50.29" fill="none" stroke="#f4eee1" stroke-linecap="round" stroke-width="4"/>
+      <path d="M31 21.8H34.8V25Q33 28 31 25ZM48.5 33V37H45Q42 35 45 33ZM37 51H33V47.7Q35 44.7 37 47.7ZM19.5 40V36H23Q26 38 23 40Z"/>
+      <g transform="translate(15.8 16.2) scale(.547)"><path fill-rule="evenodd" d="M43 21.4C48.1 19.5 48.3 24.1 44.7 33.4L41.6 40C36 51 20 43 26.5 33.7Q31.5 27.2 43 21.4ZM30.3 38A3 3 0 1 0 36.3 38A3 3 0 1 0 30.3 38Z"/></g>
+    </g>
+  </g>
+</svg>

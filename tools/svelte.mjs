@@ -9,10 +9,10 @@ const types=[], imports=[]
 for(const mode of ['client','server']){
   const directory=out+mode+'/'
   mkdirSync(directory,{recursive:true})
-  for(const {id,file,component,width,height,mono} of catalog){
+  for(const {id,file,component,width,height,mono,defaultColor} of catalog){
     const svg=readFileSync(file,'utf8').trim()
     const body=svg.replace(/^<svg[^>]*>|<\/svg>$/g,'').trim()
-    const definitions={width,height,mono,body}
+    const definitions={width,height,defaultColor:mono ? defaultColor ?? "#fff" : null,body}
     const source='<script>\nimport { renderIcon } from "../../core/runtime.js"\nlet { size, color, label, ...attrs } = $props()\nconst instance = $props.id()\nconst rendered = $derived(renderIcon({ ...'+JSON.stringify(definitions)+', size, color, label, attrs, instance }))\n</script>\n<svg {...rendered.attributes}>{@html rendered.body}</svg>\n'
     const compiled=compile(source,{generate:mode,filename:component+'.svelte',dev:false})
     writeFileSync(directory+component+'.js',compiled.js.code+'\n')

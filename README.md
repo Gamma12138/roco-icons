@@ -1,6 +1,6 @@
 # roco-icons
 
-[![SVG 599](https://img.shields.io/badge/SVG-599-4c1?style=flat&logo=svg&logoColor=white)](icons/)
+[![SVG 887](https://img.shields.io/badge/SVG-887-4c1?style=flat&logo=svg&logoColor=white)](icons/)
 [![Vue ^3.5.0](https://img.shields.io/badge/Vue-%5E3.5.0-42b883?style=flat&logo=vuedotjs&logoColor=white)](package.json)
 [![React >=18 <20](https://img.shields.io/badge/React-%3E%3D18%20%3C20-61dafb?style=flat&logo=react&logoColor=20232a)](package.json)
 [![Preact >=10.11 <12](https://img.shields.io/badge/Preact-%3E%3D10.11%20%3C12-673ab8?style=flat&logo=preact&logoColor=white)](package.json)
@@ -9,7 +9,7 @@
 [![TypeScript 7.1.2](https://img.shields.io/badge/TypeScript-7.1.2-3178c6?style=flat&logo=typescript&logoColor=white)](tsconfig.json)
 [![Vite 8.4.6](https://img.shields.io/badge/Vite-8.4.6-646cff?style=flat&logo=vite&logoColor=white)](site/vite.config.ts)
 
-《洛克王国：世界》非官方图标库，收录 23 类、599 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
+《洛克王国：世界》非官方图标库，收录 29 类、887 张重绘的 SVG。可以直接复制单张文件，也可以在 Vue、React、Preact、Solid、Svelte 中按需导入组件
 
 | 草系 | 草系血脉 | 普通咕噜球 | 炫彩 | 首领血脉标签 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -268,6 +268,21 @@ import catalog from 'roco-icons/catalog.json'
 import grassUrl from 'roco-icons/icons/types/grass.svg?url'
 ```
 
+### 主界面与世界交互
+
+主界面功能、赛季入口、生命值、任务标记、世界交互和社交互动对应 `hud`、`season`、`health`、`quests`、`interaction` 和 `social`。同一图形在不同场景出现时优先沿用已有 ID
+
+| 图标 | ID | 组件 |
+| --- | --- | --- |
+| 魔法师手册 | `hud/magic-manual` | `HudMagicManual` |
+| S6 共绘祈愿 | `season/s6` | `SeasonS6` |
+| 完整爱心 | `health/heart` | `HealthHeart` |
+| 半颗爱心 | `health/heart-half` | `HealthHeartHalf` |
+| 空爱心 | `health/heart-empty` | `HealthHeartEmpty` |
+| 主线任务 | `quests/main` | `QuestMain` |
+| 收集 | `interaction/collect` | `InteractionCollect` |
+| 聊天 | `social/chat` | `SocialChat` |
+
 ### 花种角标
 
 [花种目录](icons/flowers/) 保留无角标版本。18 系花种均有命定版，异态版仅收录水、萌、武、草、翼五系。组合图为 108 × 100，左侧为角标预留 8 像素
@@ -328,7 +343,7 @@ npm test
 npm run site:build
 ```
 
-`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、599 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
+`npm run build` 写入 `dist/vue/`、`dist/react/`、`dist/solid/`、`dist/svelte/` 和 `dist/core/`，这些目录不提交到 Git。`npm test` 校验独立 SVG、887 张图标的各框架导出、TypeScript 类型、服务端渲染及浏览器端行为
 
 ## 素材说明
 

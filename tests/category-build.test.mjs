@@ -27,6 +27,6 @@ async function checkCategory(framework, category) {
   }
 }
 for (const framework of ['vue','react']) {
-  for (const group of ['guluqiu','chroma','chroma-cards']) await checkCategory(framework, group)
+  for (const group of ['guluqiu','chroma','chroma-cards','hud','season','health','quests','interaction','social']) await checkCategory(framework, group)
 }
-console.log('Vue 和 React 咕噜球、炫彩、常规色卡分类入口均只生成一个图标分块')
+console.log('Vue 和 React 抽查的九个分类入口均只生成一个图标分块')

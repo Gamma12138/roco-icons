@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+  <radialGradient id="battle-weather-sun-aura">
+  <stop stop-color="#7deafa" stop-opacity=".66"/>
+  <stop offset="1" stop-color="#75eafa" stop-opacity="0"/>
+  </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="32" fill="url(#battle-weather-sun-aura)"/>
+  <g transform="translate(13 13) scale(0.8444444444444444)">
+  <g fill="#fff8e7"><path d="M14 10 8 6 1 12 10 18 10 25 2 24 4 33 11 30 15 33 9 38 15 42 19 35 21 35 20 44 29 44 27 34Q35 31 35 23L44 23 41 13 35 16 30 12 34 3 23 1 22 10 19 10 18 5 14 6 15 10ZM16 23A6 6 0 1 1 28 23 6 6 0 1 1 16 23ZM36 27 43 31 39 39 32 33Z" fill-rule="evenodd"/></g>
+  </g>
+</svg>

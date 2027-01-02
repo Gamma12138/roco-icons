@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56">
+  <defs><clipPath id="hud-downloaded-disc"><circle cx="28" cy="28" r="27.9"/></clipPath></defs>
+  <circle cx="28" cy="28" r="27.9" fill="#202020"/>
+  <g transform="translate(4 11)" fill="#c1bfb4"><path d="M10.7 30A10.5 10.5 0 1 1 12.5 9.15L21.3 11.1Q19.4 7.9 13 4.7C19.3-2.8 32.5-.9 35.7 9C41.4 9.2 45.9 13.8 45.9 19.5A10.5 10.5 0 0 1 35.4 30Z"/></g>
+  <path clip-path="url(#hud-downloaded-disc)" fill="#74c516" stroke="#202020" stroke-width="5.6" paint-order="stroke fill" d="M30.7 36.9C25.8 35 28.2 27.2 33.5 29.9Q36 31.1 38.2 33.1Q43 27.4 48.2 23.7C52.4 21 56.1 26.3 52.3 29.5Q45.8 35.3 40.9 41.3Q38 44.1 35.5 40.9Q33.5 38.2 30.7 36.9Z"/>
+</svg>

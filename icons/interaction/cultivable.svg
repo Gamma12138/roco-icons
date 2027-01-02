@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="57" viewBox="0 0 55 57">
+  <defs>
+    <g id="interaction-cultivable-tool">
+      <path d="M29.2 28L37.4 21.7C38.3 26.8 43.4 30.7 48.6 39.8C52 45.4 49.9 48.3 43.7 49.8Q39.2 51.2 38.1 48.9C35.4 42.6 33.7 34.7 28.4 27.1Z"/>
+      <path d="M3.8 32.8C7.5 26.4 14.9 21.8 20.4 17.3Q25 16.7 31.3 11.8L32 8Q38.4 5.6 43 7.3C45.9 8.8 46.7 11 41.4 14.5C34.5 19.5 29.5 22.3 23.4 30.4Q18.5 37.7 15.6 37.1L7.7 36.6Q2.4 36.2 3.8 32.8Z"/>
+      <path d="M17.1 8.6C16.8 6.6 21.6 3.2 24.6 3.3Q27.4 3 27.6 5.2L28.1 9.2Q28.2 10.8 24.6 12.8Q21.8 14.2 19.5 12Z"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round">
+    <use href="#interaction-cultivable-tool" transform="translate(1.2 2.7)" stroke="#222" stroke-width="5.4" fill="#222"/>
+    <use href="#interaction-cultivable-tool" stroke="#f4eee1" stroke-width="5" fill="#f4eee1"/>
+    <use href="#interaction-cultivable-tool" fill="#433f84"/>
+  </g>
+</svg>

@@ -7,6 +7,33 @@ import { RocoIcon } from 'roco-icons/vue/dynamic'
 import loaders from '../dist/vue/loaders.js'
 
 const entries = JSON.parse(readFileSync('catalog.json','utf8'))
+const byId = new Map(entries.map(entry => [entry.id, entry]))
+for (const season of ['s1','s2','s3','s4','s5','s6']) {
+  const id = 'season/'+season
+  assert.equal(byId.get(id)?.mono,false,id)
+  const template = readFileSync('src/art/'+id+'.tpl','utf8')
+  if (season === 's1') {
+    assert.match(template, /<path id="pages"/)
+    assert.match(template, /<use href="#pages"/)
+  } else {
+    assert.match(template, /\{\{hud\/book\}\}/)
+  }
+}
+const heart = byId.get('health/heart')
+for (const id of ['health/heart','health/heart-half','health/heart-empty']) {
+  const entry = byId.get(id)
+  assert.deepEqual([entry.width,entry.height,entry.mono],[heart.width,heart.height,false])
+  assert.match(readFileSync('src/art/'+id+'.tpl','utf8'), /\{\{hud\/health-heart\}\}/)
+  assert.doesNotMatch(readFileSync(entry.file,'utf8'), /<(?:animate|set)\b/)
+}
+for (const [name,w,h,mono] of [
+  ['collect',95,97,true], ['collect-shaded',95,97,true],
+  ['collect-dark',55,55,false], ['collect-map',52,52,false],
+  ['harvestable',54,54,false], ['harvest',34,31,false]
+]) {
+  const entry = byId.get('interaction/'+name)
+  assert.deepEqual([entry.width,entry.height,entry.mono],[w,h,mono],name)
+}
 const targets = entries.map(x => x.file).sort()
 const files = readdirSync('icons',{recursive:true}).filter(x=>x.endsWith('.svg')).map(x=>'icons/'+x.replaceAll('\\','/')).sort()
 assert.deepEqual(targets,files)
@@ -114,7 +141,7 @@ for (const item of entries) {
   for(const ref of refs(dynamic))assert(ids(dynamic).includes(ref),id)
   assert(direct.includes('height="32"'),id)
   assert.equal(direct.includes('color="#3488cc"'),mono,id)
-  if(mono)assert((await render(icons[component],{})).includes('color="#fff"'),id)
+  if(mono)assert((await render(icons[component],{})).includes('color="'+(item.defaultColor ?? '#fff')+'"'),id)
   assert.equal(names.length,ids(direct).length,id)
   for(const ref of refs(direct))assert(ids(direct).includes(ref),id)
 }

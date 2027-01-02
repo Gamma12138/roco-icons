@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="59" viewBox="0 0 64 59">
+  <g transform="translate(3.2 1.1) scale(.727 .747)">
+    <defs><g id="hud-chroma-mark"><defs>
+  <linearGradient id="hud-chroma-static-chroma" x1=".15" y1=".23" x2=".86" y2=".75">
+  <stop stop-color="#f6c54c"/>
+  <stop offset=".22" stop-color="#baca40"/>
+  <stop offset=".42" stop-color="#57b97a"/>
+  <stop offset=".65" stop-color="#349fd5"/>
+  <stop offset=".87" stop-color="#4d74e2"/>
+  <stop offset="1" stop-color="#9f88cb"/>
+  </linearGradient>
+  </defs>
+  <path fill="url(#hud-chroma-static-chroma)" d="M6.7 40.6C3.35 34.1 6.9 31.25 13.45 28.65L24.3 24 28.25 9.5Q31 1 38.45 3.6C43 6.65 50.35 14.1 48.3 19.65 40.3 9.85 35.15 10.75 33.05 26.5L24.65 30.5Q18.65 33.75 22.35 38C30.95 46.2 19 48.9 14.85 46.3ZM23.15 54.5C22.35 50 30.2 46.1 31.8 51.35Q33.95 60.7 39.15 56.55L47.35 50.25 57.5 51.65Q64.6 52.45 58.4 37.25L62.6 29.45C66.7 20 54.6 23.2 53.8 20.75 53 16.45 58.7 16.25 66.4 16.35Q77.25 17.5 72.35 27.2L65.35 40.35 70.8 54.95Q73.8 65.25 62.9 64.25L47.45 61.5 35 70.9Q26.2 76.15 24.1 66.9ZM29.8 37.8Q26 34.8 30.05 32.1L36.3 29.5 38.45 22.7Q39.8 18 43.6 21.6L48.05 26.15 55 26.25Q59.55 26.45 56.65 31.55L53.85 36.7 56.65 43.05Q58.35 47.25 53.65 46.75L47.2 45.6 41.15 50Q36.8 52.05 36.4 47.9L35.85 41.05Z"/></g></defs>
+    <use href="#hud-chroma-mark" stroke="#f9f2e5" stroke-width="8" stroke-linejoin="round"/>
+    <use href="#hud-chroma-mark"/>
+  </g>
+</svg>

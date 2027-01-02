@@ -1,0 +1,4 @@
+<g fill="currentColor" transform="rotate(-4.5 40 29.5)">
+    <path fill-rule="evenodd" d="M7 3H73Q78 3 78 8V51Q78 56 73 56H7Q2 56 2 51V8Q2 3 7 3ZM12 7Q6 7 6 13V46Q6 52 12 52H36Q42 52 42 46V13Q42 7 36 7ZM49 8Q47 8 47 10.4T49 13H70Q72 13 72 10.5T70 8ZM56 18Q54 18 54 20.5T56 23H70Q72 23 72 20.5T70 18Z"/>
+    <g transform="translate(4.6 9) scale(.724 .717)">{{hud/friend}}<path d="M7 16Q20 3 37 8L40 14Q22 9 9 21ZM1 32H8V38L1 36ZM42 27 53 28V32L43 36Z"/></g>
+  </g>
